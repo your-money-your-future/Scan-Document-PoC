@@ -21,9 +21,11 @@ test("Adobe-style send-a-copy uses feature-checked native PDF sharing", async ()
 });
 
 test("service worker caches the synthetic blank template and local app shell", async () => {
-  const worker = await read("sw.js");
+  const [worker, app] = await Promise.all([read("sw.js"), read("src/app.mjs")]);
   assert.match(worker, /templates\/dummy-blank-form\.pdf/);
   assert.match(worker, /vendor\/pdf-lib\.min\.js/);
+  assert.match(worker, /event\.request\.mode === "navigate"/);
+  assert.match(app, /updateViaCache: "none"/);
   assert.doesNotMatch(worker, /graph\.microsoft|login\.microsoft/);
 });
 
