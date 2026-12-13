@@ -1,4 +1,4 @@
-const CACHE = "scan-document-poc-shell-v2";
+const CACHE = "scan-document-poc-shell-v3";
 const SHELL = [
   "./", "./index.html", "./styles.css", "./manifest.webmanifest", "./config.js",
   "./vendor/pdf-lib.min.js", "./src/app.mjs", "./src/auth.mjs", "./src/core.mjs", "./src/document-catalog.mjs",
@@ -13,7 +13,7 @@ self.addEventListener("activate", event => {
 });
 self.addEventListener("fetch", event => {
   if (event.request.method !== "GET" || new URL(event.request.url).origin !== self.location.origin) return;
-  if (new URL(event.request.url).pathname.endsWith("/config.js")) {
+  if (event.request.mode === "navigate" || new URL(event.request.url).pathname.endsWith("/config.js")) {
     event.respondWith(fetch(event.request).then(response => {
       if (response.ok) caches.open(CACHE).then(cache => cache.put(event.request, response.clone()));
       return response;
