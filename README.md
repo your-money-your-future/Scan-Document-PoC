@@ -19,6 +19,7 @@ As a result, the app can demonstrate capture, retake, multi-page PDF creation, o
 
 - Phone live camera using `getUserMedia`, requesting the environment-facing camera. There is no file input, photo picker, save/download link or call to the Camera app.
 - Multi-page capture with preview, delete and retake, followed by one client-side PDF.
+- Grouped Cbus and Media Super form catalog sourced from the funds' public form indexes. The selector shows the printed form title and separately retains fund, section and source PDF filename. It does not download or cache the real forms.
 - Adobe-style **Send a copy** using the native phone share sheet. The PDF is passed as a `File` with the exact generated name, and the user can choose OneDrive and a destination folder. This mode reports handoff only; it cannot verify OneDrive completion or collision handling.
 - Exact filename: `member number - member name - document name.pdf`. Embedded hyphens are rejected to preserve three-part Power Automate parsing.
 - Delegated Microsoft work-account authorization-code flow with PKCE. The access token stays in JavaScript memory; only the short-lived PKCE verifier/state use `sessionStorage` across the sign-in redirect.
@@ -69,3 +70,12 @@ Microsoft documents the SPA authorization-code flow with PKCE and warns that sec
 - Service workers and camera APIs require a secure context. Offline capability begins only after one successful online load has cached the shell/template.
 
 See [docs/DEVICE-AND-TENANT-TEST-PLAN.md](docs/DEVICE-AND-TENANT-TEST-PLAN.md) and [docs/SECURITY-DESIGN.md](docs/SECURITY-DESIGN.md).
+
+## Form-title sources
+
+- [Cbus forms and fact sheets](https://www.cbussuper.com.au/advice-and-resources/documents-and-forms/forms-and-fact-sheets)
+- [Media Super forms and documents](https://www.mediasuper.com.au/advice-and-resources/forms-and-documents)
+
+The catalog intentionally contains member-facing forms, not every guide, fact sheet or disclosure document. Source filenames are provenance only. The physical form title is used as the document-name portion of the generated filename; ASCII hyphens are excluded so the existing three-part Power Automate split remains valid.
+
+Automatic edge detection and perspective correction are not enabled in this build. They are feasible with local in-browser image processing, but must be tuned on the supported phones against shadows, patterned backgrounds, glare and partially obscured pages before being trusted.
