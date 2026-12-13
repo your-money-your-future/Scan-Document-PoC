@@ -1,7 +1,7 @@
-const CACHE = "scan-document-poc-shell-v1";
+const CACHE = "scan-document-poc-shell-v2";
 const SHELL = [
   "./", "./index.html", "./styles.css", "./manifest.webmanifest", "./config.js",
-  "./vendor/pdf-lib.min.js", "./src/app.mjs", "./src/auth.mjs", "./src/core.mjs",
+  "./vendor/pdf-lib.min.js", "./src/app.mjs", "./src/auth.mjs", "./src/core.mjs", "./src/document-catalog.mjs",
   "./src/pdf.mjs", "./src/queue.mjs", "./templates/dummy-blank-form.pdf"
 ];
 
