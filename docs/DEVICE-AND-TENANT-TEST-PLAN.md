@@ -1,117 +1,104 @@
-# Dummy-data device and tenant test plan
+# Dummy-data device test plan
 
-Record screenshots and results without real member information. Use the synthetic identity `123456789 / Test Member` and a dummy document type.
-
-## Preconditions and stop gates
-
-Do not start a tenant-connected test until all are recorded:
-
-- target: Cbus, Media Super, or both;
-- approved OneDrive/SharePoint drive and folder item IDs;
-- authorized Entra SPA client and exact HTTPS redirect URI;
-- delegated permission and Conditional Access approval;
-- storage decision: memory-only or encrypted IndexedDB;
-- retention/deletion expectation for failed and ambiguous uploads.
+Use synthetic records only. Recommended identity: `123456789 / Test Member`. Record device, OS, browser version, managed/unmanaged state and whether the test runs in a normal tab or installed PWA.
 
 ## Device matrix
 
-Run every scenario in:
+1. Chrome on the managed Android phone.
+2. Chrome on the work iPhone.
+3. Managed Edge on the work iPhone if organization policy blocks Chrome or the OneDrive handoff.
+4. Installed PWA mode where permitted.
 
-1. Chrome on a managed Android phone;
-2. Chrome on the work iPhone;
-3. managed Edge on the work iPhone if Chrome sign-in, Graph access or App Protection is denied;
-4. installed PWA mode where organization policy allows it, in addition to normal browser mode.
+## 1. OneDrive readiness
 
-Record OS/browser versions, managed status, whether the test ran in browser or installed mode, and the Conditional Access correlation/request ID for failures.
+1. With OneDrive unopened or signed out, confirm the preparation gate prevents scanning.
+2. Open OneDrive, sign into the correct work account and return.
+3. Confirm **OneDrive access confirmed** unlocks the scanner and minimizes.
+4. Reopen the scanner the same day and confirm readiness remains minimized.
+5. Use **Change** and confirm the scanner locks again.
+6. On the following day, confirm a new readiness confirmation is required.
 
-## Scenarios
+## 2. Employee stamp settings
 
-### A. Two-page live capture
+1. Enter a synthetic employee name and phone number.
+2. Reload and confirm both remain editable and are retained only on that browser/device.
+3. Confirm the page shows website-server time verification.
+4. Build a synthetic scan, press **Save to OneDrive**, and inspect every PDF page.
+5. Confirm the footer reads:
 
-1. Open the HTTPS app and allow camera access.
-2. Confirm the preview is live and initially prefers the rear camera.
-3. Capture two sheets marked `DUMMY PAGE 1` and `DUMMY PAGE 2`.
-4. Preview both; retake page 1; confirm the replacement is in position 1.
-5. Build the PDF and verify two readable pages in the correct order after OneDrive upload.
-6. Confirm no Photos entry, Files entry, Downloads entry, camera-roll thumbnail, share sheet or external Camera app activity was created.
+   `Refer any issues to [employee] [phone] | DD/MM/YYYY HH:MM:SS AEST | Cbus Trustee Office`
 
-Pass: one readable two-page PDF, no device-library artifact, no member data transmitted anywhere except the approved upload.
+6. Compare the time with an independent Brisbane clock, allowing for the moment the save button was pressed.
+7. Block network access before initial time synchronization and confirm saving is stopped rather than using the phone wall clock.
 
-### B. Exact filename and workflow parsing
+## 3. Two-page camera and edge detection
 
-Expected name:
+1. Allow camera access and confirm a live rear-camera preview.
+2. Capture sheets labelled `DUMMY PAGE 1` and `DUMMY PAGE 2` against a contrasting background.
+3. Confirm edge detection removes the surrounding background.
+4. Repeat with glare, shadows, a patterned surface, skew and a partially hidden corner.
+5. Confirm uncertain detection keeps the full frame and reports that outcome.
+6. Preview, delete and retake pages; verify final order.
+7. Confirm no Camera app, Photos, Files or Downloads copy is created.
 
-`123456789 - Test Member - Dummy signed form.pdf`
+## 4. Form selection and filename
 
-1. Verify the two spaces around each of the two separator hyphens.
-2. Run the Power Automate test flow against the dummy file.
-3. Confirm the three parsed values exactly match the inputs.
-4. Enter `Test-Member`; confirm the app blocks it before camera/upload.
-5. Try leading/trailing and repeated spaces; confirm only internal whitespace normalization occurs.
+1. Test Cbus → Retirement → Income stream withdrawal or rollover form.
+2. Confirm the displayed provenance includes `sis-withdrawal-form.pdf` while the filename uses the physical title.
+3. Test Cbus and Media Super Super subgroups.
+4. Test Other with `Drivers licence`.
+5. Expected filename example:
 
-### B2. Adobe-style Send a copy
+   `123456789 - Test Member - Income stream withdrawal or rollover form.pdf`
 
-1. Build a two-page synthetic PDF and tap **Send a copy**.
-2. Confirm the native share sheet opens and OneDrive is offered on the managed phone.
-3. Select OneDrive, choose the dummy-test folder and confirm the exact filename is preserved.
-4. Confirm the web app reports only **Sent to the phone's share sheet**, never **Saved to OneDrive**.
-5. Cancel the share sheet and confirm the in-browser PDF remains available.
-6. Record whether the OS or OneDrive creates a temporary or recent-item trace under organizational policy.
+6. Confirm exactly two separator hyphens with a space on each side.
+7. Confirm an embedded hyphen or invalid OneDrive filename character is rejected.
+8. Run the dummy file through the Power Automate parsing test.
 
-### C. Duplicate and collision
+## 5. Share-sheet and OneDrive save
 
-1. Upload the expected dummy filename once.
-2. Build a different two-page PDF with the same metadata and upload it.
-3. Confirm the app reports a duplicate and the first file’s item ID, size and contents are unchanged.
-4. From two devices, release the same upload as close together as possible.
-5. Confirm at most one final file is present, neither client silently renames it, and no client reports success without an exact matching response.
+1. Press **Save to OneDrive** and confirm the native share sheet opens with one PDF attached.
+2. Confirm OneDrive is available after the app has been opened and signed in.
+3. Select the work OneDrive account, choose the dummy-test folder and save.
+4. Confirm the exact filename and readable page order in OneDrive.
+5. Confirm the webpage reports only that the PDF was handed to the share sheet.
+6. Cancel the share sheet and confirm the scan can be attempted again with a new save-time timestamp.
+7. Record whether OneDrive remembers its recent destination for subsequent scans.
 
-Any automatic rename or replacement is a fail and blocks integration.
+## 6. Duplicate handling
 
-### D. Failed and ambiguous upload
+1. Save the expected dummy filename once.
+2. Attempt to save a different scan with identical metadata.
+3. Record OneDrive's exact behavior: warning, replace prompt, automatic rename or failure.
+4. Do not approve production use until the organization accepts that behavior. The webpage cannot enforce no-overwrite through the share sheet.
 
-1. Begin upload, then remove connectivity before the upload-session request completes. Confirm **Queued on this phone** under the approved policy.
-2. Begin upload, then remove connectivity after bytes start transferring but before confirmation returns. Confirm **upload result uncertain**, not queued/retried automatically and not shown as saved.
-3. Inspect the folder before any manual retry. If the file exists, compare its exact name, size and readable page count; if not, retry once.
-4. Confirm no Photos, Files or Downloads copy exists after each failure.
+## 7. Queue and airplane mode
 
-### E. Airplane-mode reopen and sync
-
-Run twice, once per policy decision.
-
-Memory-only:
+### Memory-only default
 
 1. Load once online, enter airplane mode and reopen.
-2. Confirm camera and the cached dummy manual template work.
-3. Confirm Salesforce Paste is unavailable.
-4. Queue a PDF; fully close the browser/app; reopen and confirm the warning was accurate—the scan is not promised to survive.
+2. Confirm the cached scanner opens and camera capture works.
+3. Queue a scan and confirm **Queued on this phone**.
+4. Close the browser/app completely and confirm the warning was accurate: survival is not promised.
 
-Encrypted IndexedDB (only if approved):
+### Encrypted IndexedDB, only after approval
 
-1. Load once online, capture and queue offline, then fully close.
-2. Reopen offline and confirm the encrypted queued item can be listed.
-3. Restore service, sign in interactively, press retry and confirm **Saved to OneDrive**.
-4. Inspect IndexedDB and confirm the queue record was removed only after server confirmation.
-5. Clear browser/site data and confirm the app does not claim queued data is recoverable.
+1. Enable the approved policy in a controlled build.
+2. Capture and queue offline, then close and reopen.
+3. Confirm the encrypted item can be listed without exposing filename metadata in clear IndexedDB payloads.
+4. Restore service and use **Save to OneDrive**.
+5. Confirm the queued item remains until the employee verifies OneDrive and deliberately selects **Remove after saving**.
+6. Clear site data and confirm queued scans are irrecoverable.
 
-### F. Work authentication and managed Edge fallback
+## 8. Privacy and managed-device policy
 
-1. In iPhone Chrome, sign in with the approved work account.
-2. Record whether Conditional Access allows the SPA and Graph upload.
-3. Confirm the redirect returns to the exact HTTPS origin and no token is present in URL history.
-4. Fully close/reopen; confirm reauthentication is required rather than relying on background upload.
-5. If Chrome is blocked, repeat in managed Edge. Record the policy message and request/correlation ID.
-6. Ask the tenant admin to confirm the intended App Protection data-transfer rules, approved browser requirement, sign-in frequency and OneDrive/SharePoint target scope.
-
-### G. Security and privacy
-
-1. Use browser developer tools/network inspection on a synthetic run. Expected destinations are only the app origin, Microsoft sign-in, Microsoft Graph and the Graph-issued OneDrive/SharePoint upload URL.
-2. Confirm there are no analytics, remote fonts, logs containing form values, remote templates or external image requests.
-3. Deny camera permission. Confirm no photo picker fallback appears.
-4. Put the app in the background while the camera is open; return and verify camera state/permission behavior on each device.
-5. Lock/unlock the device with an in-memory and (if approved) queued scan; verify organizational expectations.
-6. Test browser storage eviction/clear-data behavior and document that encrypted queues are not backups.
+1. Inspect browser network traffic. Expected requests are only to the GitHub Pages origin; the PDF leaves via the operating-system share sheet.
+2. Confirm there are no analytics, remote templates, remote images, remote fonts or member-detail logs.
+3. Deny camera permission and confirm no photo/file-picker fallback appears.
+4. Test backgrounding, device lock/unlock and process eviction with an in-memory scan.
+5. Test Chrome on iPhone first and managed Edge fallback where Intune/App Protection requires it.
+6. Confirm organizational policy permits transferring the PDF from the browser to OneDrive through the share sheet.
 
 ## Acceptance boundary
 
-Passing local automated tests is not approval to integrate. Integration requires every mandatory physical-device scenario above, security sign-off on storage, tenant-admin confirmation, and explicit approval to change each live processor/repository/origin.
+Automated tests do not approve production use. Integration requires physical-device results, accepted duplicate behavior, storage-policy approval, privacy/security sign-off and explicit approval before changing the live United Docs Processor repository or origin.

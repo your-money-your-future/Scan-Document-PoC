@@ -1,10 +1,10 @@
 {
-  "name": "Scan Document Proof of Concept",
-  "short_name": "Scan PoC",
+  "name": "United Docs Processor — Scan Document",
+  "short_name": "Scan Document",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
-  "background_color": "#f7fafc",
-  "theme_color": "#123b65",
-  "description": "Dummy-data proof of concept for live camera scanning and approved OneDrive upload."
+  "background_color": "#ffffff",
+  "theme_color": "#0639d8",
+  "description": "Live multi-page document scanning with native OneDrive sharing."
 }

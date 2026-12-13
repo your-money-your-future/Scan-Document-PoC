@@ -3,101 +3,113 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-  <meta name="theme-color" content="#123b65">
+  <meta name="theme-color" content="#0639d8">
   <meta name="referrer" content="no-referrer">
-  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' blob: data:; media-src blob:; connect-src 'self' https://login.microsoftonline.com https://graph.microsoft.com https://*.up.1drv.com https://*.sharepoint.com; object-src 'none'; base-uri 'none'; frame-src 'none'; form-action 'none'; worker-src 'self'; manifest-src 'self'; upgrade-insecure-requests">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' blob: data:; media-src blob:; connect-src 'self'; object-src 'none'; base-uri 'none'; frame-src 'none'; form-action 'none'; worker-src 'self'; manifest-src 'self'; upgrade-insecure-requests">
   <meta http-equiv="Permissions-Policy" content="camera=(self), web-share=(self), microphone=(), geolocation=(), payment=(), usb=(), serial=(), bluetooth=()">
-  <title>Scan Document Proof of Concept</title>
+  <title>United Docs Processor — Scan Document</title>
   <link rel="manifest" href="manifest.webmanifest">
-  <link rel="stylesheet" href="styles.css?v=3">
+  <link rel="stylesheet" href="styles.css?v=8">
   <script src="config.js" defer></script>
   <script src="vendor/pdf-lib.min.js" defer></script>
-  <script type="module" src="src/app.mjs?v=3"></script>
+  <script type="module" src="src/app.mjs?v=8"></script>
 </head>
 <body>
-  <header>
-    <div>
-      <p class="eyebrow">Standalone proof of concept</p>
-      <h1>Scan Document</h1>
-      <p>Live camera → one PDF → approved work OneDrive folder</p>
+  <header class="hero">
+    <div class="hero-inner">
+      <div class="united-mark" aria-hidden="true"><span class="bars">▂▅▃▇</span><strong>UNITED</strong></div>
+      <div class="hero-copy">
+        <h1>UNITED DOCS PROCESSOR</h1>
+        <p>Scan documents quickly and accurately.</p>
+      </div>
+      <div class="hero-tag"><span>SCAN</span><span>DOCUMENT</span></div>
     </div>
-    <button id="sign-in" type="button">Connect work account</button>
   </header>
 
-  <aside class="guardrail">
-    <strong>Dummy data only.</strong> Do not use real member records until Cbus/Media Super scope, the OneDrive folder and the offline-storage policy are approved.
-    <span id="approval-state"></span>
-  </aside>
-
-  <nav aria-label="Proof of concept sections">
-    <button type="button" data-tab="scan-details" aria-selected="true">Scan document</button>
-    <button type="button" data-tab="manual">Offline manual entry</button>
-    <button type="button" data-tab="salesforce">Salesforce Paste</button>
-    <button type="button" data-tab="queue">Queued scans</button>
+  <nav aria-label="Scan sections">
+    <button type="button" data-tab="scan-details" aria-selected="true">SCAN DOCUMENT</button>
+    <button type="button" data-tab="queue">QUEUED SCANS</button>
   </nav>
 
-  <main>
+  <main class="workspace">
     <section data-panel="scan-details">
-      <h2>1. Document details</h2>
-      <div class="form-grid">
-        <label>Member number (synthetic)<input id="member-number" inputmode="numeric" autocomplete="off" value="123456789"></label>
-        <label>Member name (synthetic)<input id="member-name" autocomplete="off" value="Test Member"></label>
-        <label>Document type<select id="document-type"><option value="">Choose a document type</option></select></label>
+      <div class="readiness-card">
+        <div id="onedrive-setup">
+          <p>I have opened and logged into my OneDrive account</p>
+          <label class="readiness-check"><input id="onedrive-ready" type="checkbox">OneDrive access confirmed</label>
+          <button id="confirm-onedrive" class="primary" type="button" disabled>CONTINUE TO SCANNING</button>
+        </div>
+        <div id="onedrive-ready-status" class="ready-status" hidden>
+          <strong>✓ ONEDRIVE ACCESS CONFIRMED</strong>
+          <button id="reset-onedrive" type="button">CHANGE</button>
+        </div>
       </div>
-      <p id="document-context" class="document-context" hidden></p>
-      <p class="help">Hyphens inside any filename part are rejected so Power Automate always receives exactly three parts.</p>
-      <button id="scan-next" class="primary" type="button">Next: open live rear camera</button>
+      <fieldset id="document-workflow" disabled>
+        <div class="employee-stamp">
+          <div class="employee-stamp-head"><strong>EMPLOYEE STAMP DETAILS</strong><span id="employee-save-status">Saved only on this device</span></div>
+          <div class="form-grid">
+            <label>Cbus employee name<input id="employee-name" maxlength="60" autocomplete="off" placeholder="Enter employee name"></label>
+            <label>Cbus phone number<input id="employee-phone" type="tel" maxlength="30" autocomplete="off" placeholder="Enter phone number"></label>
+          </div>
+          <p id="server-time-status" class="time-status">Verifying website server time…</p>
+        </div>
+        <div class="section-head"><h2>1. DOCUMENT DETAILS</h2><span>Choose the fund and form, or enter another document type.</span></div>
+        <div class="form-grid">
+          <label>Member number<input id="member-number" inputmode="numeric" autocomplete="off" placeholder="Enter member number"></label>
+          <label>Member name<input id="member-name" autocomplete="off" placeholder="Enter member name"></label>
+        </div>
+        <div class="picker-grid" aria-label="Document selection">
+          <label>Fund or document group
+            <select id="fund-select"><option value="">Choose Cbus, Media Super or Other</option><option>Cbus</option><option>Media Super</option><option value="OTHER">Other</option></select>
+          </label>
+          <label id="area-field" hidden>Product area<select id="area-select"><option value="">Choose a product area</option></select></label>
+          <label id="section-field" hidden>Document group<select id="section-select"><option value="">Choose a document group</option></select></label>
+          <label id="document-field" hidden>PDF form<select id="document-type"><option value="">Choose a PDF form</option></select></label>
+          <label id="other-field" hidden>What is the document?<input id="other-document" autocomplete="off" placeholder="For example, Drivers licence"></label>
+        </div>
+        <p id="document-context" class="document-context" hidden></p>
+        <p class="help">The document name cannot contain a hyphen because Power Automate splits the filename into exactly three parts.</p>
+        <div class="section-actions"><button id="scan-next" class="primary" type="button">NEXT: OPEN CAMERA</button></div>
+      </fieldset>
     </section>
 
     <section data-panel="scan-camera" hidden>
-      <h2>2. Capture pages</h2>
+      <div class="section-head"><h2>2. CAPTURE PAGES</h2><span>Hold the page against a contrasting background.</span></div>
       <p class="filename">Filename: <strong id="filename-preview"></strong></p>
-      <div class="camera-shell"><video id="camera-feed" playsinline muted></video><div class="guide" aria-hidden="true"></div></div>
+      <div class="camera-shell">
+        <video id="camera-feed" playsinline muted></video>
+        <div class="guide" aria-hidden="true"></div>
+        <div class="edge-badge">AUTO EDGE DETECTION</div>
+      </div>
+      <p id="edge-result" class="edge-result">Edges will be detected and the background cropped when you capture.</p>
       <div class="actions">
         <button id="back-details" type="button">Back</button>
-        <button id="capture-page" class="primary" type="button">Capture page</button>
-        <button id="finish-scan" class="success" type="button" disabled>Build PDF</button>
+        <button id="capture-page" class="primary" type="button">CAPTURE PAGE</button>
+        <button id="finish-scan" class="success" type="button" disabled>BUILD PDF</button>
       </div>
       <div id="page-list" class="page-list" aria-live="polite"></div>
     </section>
 
     <section data-panel="review" hidden>
-      <h2>3. Ready to save</h2>
+      <div class="section-head"><h2>3. READY TO SAVE</h2></div>
       <div class="review-card"><strong id="prepared-name"></strong><span id="prepared-size"></span></div>
-      <p>The PDF exists only inside this browser until OneDrive confirms it or the configured queue accepts it. This page never invokes a download or file picker.</p>
+      <p>The PDF is ready inside this browser. The save button opens the phone’s share sheet with the correctly named PDF already attached.</p>
       <div class="actions">
-        <button id="send-copy" class="primary" type="button">Send a copy</button>
-        <button id="save-onedrive" class="success" type="button" disabled>Save to approved OneDrive</button>
-        <button id="queue-prepared" type="button">Queue on this phone</button>
+        <button id="share-onedrive" class="success" type="button">SAVE TO ONEDRIVE</button>
+        <button id="queue-prepared" type="button">QUEUE ON THIS PHONE</button>
       </div>
-      <p class="help"><strong>Send a copy</strong> opens the phone’s native share sheet. Choose OneDrive and a folder there. The browser can confirm handoff to the share sheet, but cannot confirm that OneDrive completed the save.</p>
-    </section>
-
-    <section data-panel="manual" hidden>
-      <h2>Offline manual-entry demonstration</h2>
-      <p>This uses a cached synthetic blank template. It is deliberately not a real Cbus or Media Super form.</p>
-      <div class="form-grid">
-        <label>Dummy reference<input id="dummy-reference" value="SYNTHETIC-001" autocomplete="off"></label>
-        <label>Dummy note<input id="dummy-note" value="Airplane mode manual-entry test" autocomplete="off"></label>
-      </div>
-      <button id="manual-generate" class="primary" type="button">Generate dummy PDF offline</button>
-    </section>
-
-    <section data-panel="salesforce" hidden>
-      <h2>Salesforce Paste — online only</h2>
-      <p>This standalone repository intentionally does not copy or persist the live processor’s Salesforce parser. In a later approved integration, this tab must be disabled whenever <code>navigator.onLine</code> is false and must remain in-memory only.</p>
-      <textarea disabled aria-label="Salesforce Paste unavailable in standalone proof of concept">Not connected in this proof of concept.</textarea>
+      <p class="help"><strong>Save to OneDrive</strong> opens the phone’s native share sheet. Choose OneDrive, select the folder and tap Save. OneDrive may remember its recent location, but this browser cannot read, display or confirm the selected OneDrive path.</p>
     </section>
 
     <section data-panel="queue" hidden>
-      <h2>Queued scans</h2>
+      <div class="section-head"><h2>QUEUED SCANS</h2></div>
       <p id="queue-policy"></p>
       <p id="queue-empty">Nothing is queued on this phone.</p>
       <ul id="queue-list"></ul>
     </section>
   </main>
 
-  <div id="status" role="status" aria-live="polite">Starting proof of concept…</div>
-  <footer>No analytics · no remote templates · no Photos, Files or Downloads workflow · no background-upload promise</footer>
+  <div id="status" role="status" aria-live="polite" hidden></div>
+  <footer>Scans stay in this browser until you send, save or queue them.</footer>
 </body>
 </html>

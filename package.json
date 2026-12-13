@@ -7,6 +7,7 @@
     "test": "node --test",
     "build:template": "node scripts/make-dummy-template.mjs",
     "verify:pdf": "node scripts/make-populated-sample.mjs",
+    "verify:stamp": "node scripts/make-stamped-sample.mjs",
     "serve": "node scripts/serve.mjs"
   },
   "engines": {

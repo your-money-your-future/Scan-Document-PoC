@@ -2,41 +2,44 @@
 
 ## Data flow
 
-1. Synthetic metadata stays in DOM memory.
-2. `getUserMedia` supplies a live browser camera stream; frames are copied to an in-memory canvas and JPEG `Blob`.
-3. pdf-lib creates a PDF `Blob` in-browser.
-4. With an access token held in memory, the browser checks the fixed approved folder path, creates a fail-on-conflict upload session, then sends the PDF to the Microsoft-issued upload URL.
-5. The app displays **Saved to OneDrive** only when the final response includes an item ID and the exact requested name.
+1. Member details remain in page memory.
+2. `getUserMedia` supplies a live camera stream. Captured frames are processed locally for edge detection and retained as JPEG blobs.
+3. At save time, the browser obtains or refreshes same-origin server time, creates one PDF locally, and renders the employee/time footer into every page.
+4. The Web Share API hands the named PDF to the phone's native share sheet.
+5. The user selects OneDrive, chooses the destination and completes the save inside OneDrive.
 
-There is no app server, analytics endpoint, remote template fetch, file input, download link, filesystem API or Photos API. The optional **Send a copy** path is the sole Web Share call: after a user button press, it passes the completed PDF to the phone's native share sheet. That path may expose non-OneDrive targets and cannot prove the receiving app completed a save. It is a convenience path, not equivalent to the confirmed Graph upload path.
+The website has no analytics, app server, remote templates, remote fonts, file picker, download link, Photos API or filesystem API. Its Content Security Policy permits network connections only to the same origin.
 
-## Trust boundaries
+## Share-sheet boundary
 
-- App shell origin: must be a dedicated HTTPS origin, not the current processor origin. Its service worker scope and IndexedDB are therefore isolated.
-- Entra ID: authenticates the staff member through authorization code + PKCE. Browser apps must never contain a client secret.
-- Microsoft Graph / OneDrive: receives the PDF under delegated user authority. Tenant policy determines whether the browser/app is accepted.
-- Device browser storage: optional and untrusted until organization policy explicitly permits it.
+The operating system controls the share sheet. The website cannot:
 
-## Storage modes
+- guarantee that OneDrive is selected;
+- inspect or display the OneDrive account or folder;
+- confirm the save completed;
+- detect an existing filename or prevent OneDrive from offering rename/replace behavior;
+- delete a queued scan automatically based on OneDrive confirmation.
 
-`memory-only` is the default and safest unapproved posture. Queued blobs live in a JavaScript `Map`, so navigation, process eviction or closing can destroy them.
+The UI therefore reports a handoff, not **Saved to OneDrive**. Staff must verify OneDrive before manually removing a queued copy.
 
-`encrypted-indexeddb` stores one non-extractable AES-GCM key as a structured-cloned `CryptoKey`. Each record gets a random 96-bit IV. Filename, timestamp and PDF bytes are encrypted together; the clear record contains only a random UUID, creation time, IV and ciphertext. It prevents casual plaintext inspection but cannot resist same-origin script execution or a compromised device/session.
+## Local browser data
 
-No service-worker background sync is registered. A staff member must reopen, restore connectivity, sign in and retry. Deletion occurs only after an exact successful OneDrive response.
+- Member number, member name and captured pages are not written to ordinary local storage.
+- Cbus employee name and phone are stored in localStorage so one employee can reuse the device. They remain editable.
+- OneDrive readiness stores only the current local calendar date.
+- `memory-only` queues disappear when the browser process or app closes.
+- `encrypted-indexeddb` stores queued page bytes and metadata encrypted with a non-extractable AES-GCM key. It is disabled by default and requires written policy approval.
 
-## Upload collision handling
+Encrypted browser storage mitigates casual plaintext inspection. It does not protect against same-origin script compromise, an unlocked compromised device, browser-data deletion or organizational backup/forensic access.
 
-- Exact-path GET prevents ordinary accidental replacement.
-- Upload-session creation requests `@microsoft.graph.conflictBehavior: fail`.
-- `409`/`nameAlreadyExists` is displayed as a duplicate; the client neither replaces nor renames.
-- A network loss during the final PUT is ambiguous. The client does not call it success and does not blindly auto-retry, because the server might already have committed the bytes.
-- Concurrent-device atomicity and lost-response reconciliation are tenant test items; Microsoft’s public method page does not provide a complete formal concurrency contract.
+## Time source
 
-## Content Security Policy
+The page sends a same-origin, no-cache HEAD request and reads the web server's `Date` response. It anchors that value to `performance.now()` and formats the footer in `Australia/Brisbane` time. Saving is blocked if no server time has been verified. The server header has network-latency and response-resolution limits and is not a cryptographic trusted timestamp.
 
-The page blocks arbitrary scripts, frames, objects, base URLs, form submissions, microphone and unrelated device capabilities. Connections are restricted to same-origin, Microsoft sign-in, Graph and Microsoft upload hosts. Tenant testing must capture the real upload host; narrow the wildcard list if the tenant provides stable hostnames.
+## Offline behavior
 
-## Integration constraints
+The service worker caches the local app shell, form catalog, PDF library and edge detector. Camera capture can continue offline after initial setup. A final stamped save requires previously synchronized server time no older than 12 hours; otherwise reconnection is required. No background sync or iPhone background upload is registered.
 
-Never place a persistent scan queue on the existing United Docs Processor GitHub Pages origin. If approved later, deploy this module under a dedicated reviewed origin or retain memory-only mode. Do not import real forms or member mappings until the target processor is confirmed.
+## Origin isolation
+
+This repository uses a dedicated GitHub Pages origin and must not create a persistent scan queue on the existing United Docs Processor origin. Integration or publication to another origin requires explicit approval.
