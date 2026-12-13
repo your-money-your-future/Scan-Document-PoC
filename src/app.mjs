@@ -2,6 +2,7 @@ import { AmbiguousUploadError, buildFilename, DuplicateFileError, OneDriveUpload
 import { WorkAccountAuth } from "./auth.mjs";
 import { imagesToPdf, fillDummyTemplate } from "./pdf.mjs";
 import { ScanQueue } from "./queue.mjs";
+import { catalogGroups, documentCatalog } from "./document-catalog.mjs";
 
 const config = window.SCAN_CONFIG;
 const auth = new WorkAccountAuth(config);
@@ -204,7 +205,25 @@ async function refreshQueue() {
 }
 
 async function initialize() {
-  config.allowedDocumentTypes.forEach(name => $("#document-type").add(new Option(name, name)));
+  const documentType = $("#document-type");
+  if (config.allowedDocumentTypes?.length) {
+    const dummyGroup = document.createElement("optgroup");
+    dummyGroup.label = "Synthetic test documents";
+    config.allowedDocumentTypes.forEach(name => dummyGroup.append(new Option(name, name)));
+    documentType.append(dummyGroup);
+  }
+  for (const [label, documents] of catalogGroups()) {
+    const group = document.createElement("optgroup");
+    group.label = label;
+    for (const document of documents) {
+      const option = new Option(document.title, document.title);
+      option.dataset.fund = document.fund;
+      option.dataset.section = document.section;
+      option.dataset.sourceFile = document.sourceFile;
+      group.append(option);
+    }
+    documentType.append(group);
+  }
   $("#approval-state").textContent = `Target: ${config.targetProcessor}; storage: ${config.storagePolicy}; OneDrive: ${uploadConfigured() ? "configured" : "locked"}.`;
   uploader = config.driveId && config.folderItemId ? new OneDriveUploader(config) : null;
   await queue.init();
@@ -219,6 +238,16 @@ async function initialize() {
   if ("serviceWorker" in navigator) await navigator.serviceWorker.register("./sw.js");
   if (!auth.accessToken) setStatus("Ready for synthetic testing. OneDrive upload is locked pending approval and configuration.");
 }
+
+$("#document-type").addEventListener("change", event => {
+  const option = event.target.selectedOptions[0];
+  const context = $("#document-context");
+  const isCatalogDocument = documentCatalog.some(document => document.title === option?.value);
+  context.hidden = !isCatalogDocument;
+  context.textContent = isCatalogDocument
+    ? `${option.dataset.fund} · ${option.dataset.section} · Source: ${option.dataset.sourceFile}`
+    : "";
+});
 
 $$('[data-tab]').forEach(button => button.addEventListener("click", () => switchPanel(button.dataset.tab)));
 $("#scan-next").addEventListener("click", () => prepareScan().catch(error => setStatus(error.message, "error")));
