@@ -235,7 +235,7 @@ async function initialize() {
     $("#save-onedrive").disabled = !prepared;
     setStatus("Work account connected for this tab only.", "success");
   }
-  if ("serviceWorker" in navigator) await navigator.serviceWorker.register("./sw.js");
+  if ("serviceWorker" in navigator) await navigator.serviceWorker.register("./sw.js?v=3", { updateViaCache: "none" });
   if (!auth.accessToken) setStatus("Ready for synthetic testing. OneDrive upload is locked pending approval and configuration.");
 }
 
