@@ -33,3 +33,20 @@ test("safe defaults lock upload and disable persistent storage", async () => {
   assert.match(config, /storagePolicy: "memory-only"/);
   assert.match(config, /tenantId: ""/);
 });
+
+test("official form catalog is grouped and uses physical form titles", async () => {
+  const { catalogGroups, documentCatalog } = await import("../src/document-catalog.mjs");
+  assert.ok(documentCatalog.length >= 70);
+  assert.ok(catalogGroups().has("Cbus — Retirement"));
+  assert.ok(catalogGroups().has("Media Super — Withdrawals and payments"));
+  assert.deepEqual(
+    documentCatalog.find(item => item.sourceFile === "sis-withdrawal-form.pdf"),
+    {
+      fund: "Cbus",
+      section: "Retirement",
+      sourceFile: "sis-withdrawal-form.pdf",
+      title: "Income stream withdrawal or rollover form"
+    }
+  );
+  assert.ok(documentCatalog.every(item => !item.title.includes("-")));
+});
