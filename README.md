@@ -1,6 +1,8 @@
 # Scan Document proof of concept
 
-Standalone, unpublished, dummy-data-only proof of concept for a future **Scan Document** module. It does not modify or share an origin with United Docs Processor.
+Standalone, publicly hosted, dummy-data-only proof of concept for a future **Scan Document** module. It does not modify or share an origin with United Docs Processor.
+
+Phone test URL: <https://your-money-your-future.github.io/Scan-Document-PoC/>
 
 ## Safety state
 
@@ -43,7 +45,7 @@ Open `http://localhost:4173`. Localhost is a secure-context exception for deskto
 SCAN_TLS_CERT=/absolute/path/to/cert.pem SCAN_TLS_KEY=/absolute/path/to/key.pem npm run serve
 ```
 
-Do not expose a tenant-configured build through a public tunnel. The repository has no remote and has not been published.
+Do not add tenant IDs, client IDs, approved-folder identifiers or real member data to the public build. A tenant-configured version needs a separate controlled deployment approved by the organisation.
 
 ## Approved tenant configuration
 
