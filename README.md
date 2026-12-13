@@ -1,1 +1,69 @@
-¨¥yÛhr·šµë-­æ¦}Ó©z¶­Š‰ç¢Ú^®h­µçEj)^vÚ­æ­zËky©Ÿtê^­«b¢yè¶—«š+myÑZŠW¶‡+y«^²ÚŞjgİ:—«jØ¨z-¥êæŠÛ^tŒM…¸½Õµ•¹ĞÁÉ½½˜½˜½¹•ÁĞ()MÑ…¹‘…±½¹”°Õ¹ÁÕ‰±¥Í¡•°‘Õµµäµ‘…Ñ„µ½¹±äÁÉ½½˜½˜½¹•ÁĞ™½È„™ÕÑÕÉ”€¨©M…¸½Õµ•¹Ğ¨¨µ½‘Õ±”¸%Ğ‘½•Ì¹½Ğµ½‘¥™ä½ÈÍ¡…É”…¸½É¥¥¸İ¥Ñ U¹¥Ñ•½ÌAÉ½•ÍÍ½È¸((ŒŒM…™•ÑäÍÑ…Ñ”()Q¡”¡•­•µ¥¸½¹™¥ÕÉ…Ñ¥½¸‘•±¥‰•É…Ñ•±äÍ•ÑÌè((´Ñ…É•ĞÁÉ½•ÍÍ½ÈÑ¼U9=9%I5€ì(´İ½É¬Ñ•¹…¹Ğ°MA±¥•¹Ğ°‘É¥Ù”…¹™½±‘•È¥‘•¹Ñ¥™¥•ÉÌÑ¼‰±…¹¬ì(´Ñ•µÁ½É…ÉäÍÑ½É…”Ñ¼µ•µ½Éäµ½¹±å€ì(´Íå¹Ñ¡•Ñ¥Œ‘½Õµ•¹ĞÑåÁ•Ì…¹Í…µÁ±”Ù…±Õ•Ì½¹±ä¸()Ì„É•ÍÕ±Ğ°Ñ¡”…ÁÀ…¸‘•µ½¹ÍÑÉ…Ñ”…ÁÑÕÉ”°É•Ñ…­”°µÕ±Ñ¤µÁ…”AÉ•…Ñ¥½¸°½™™±¥¹”…¡¥¹œ…¹µ•µ½Éäµ½¹±äÅÕ•Õ¥¹œ°‰ÕĞ…¹¹½ĞÕÁ±½…¸¼¹½Ğ•¹Ñ•ÈÉ•…°µ•µ‰•È‘…Ñ„Õ¹Ñ¥°Ñ¡”½İ¹•È½¹™¥ÉµÌ€¨©‰ÕÌ°5•‘¥„MÕÁ•È½È‰½Ñ ¨¨°Ñ¡”•á…Ğ…ÕÑ¡½É¥é•=¹•É¥Ù”™½±‘•È°…¹İ¡•Ñ¡•È•¹ÉåÁÑ•‰É½İÍ•ÈÍÑ½É…”¥ÌÁ•Éµ¥ÑÑ•¸((ŒŒ]¡…Ğ¥Ì¥µÁ±•µ•¹Ñ•((´A¡½¹”±¥Ù”…µ•É„ÕÍ¥¹œ•ÑUÍ•É5•‘¥…€°É•ÅÕ•ÍÑ¥¹œÑ¡”•¹Ù¥É½¹µ•¹Ğµ™…¥¹œ…µ•É„¸Q¡•É”¥Ì¹¼™¥±”¥¹ÁÕĞ°Á¡½Ñ¼Á¥­•È°Í…Ù”½‘½İ¹±½…±¥¹¬½È…±°Ñ¼Ñ¡”…µ•É„…ÁÀ¸(´5Õ±Ñ¤µÁ…”…ÁÑÕÉ”İ¥Ñ ÁÉ•Ù¥•Ü°‘•±•Ñ”…¹É•Ñ…­”°™½±±½İ•‰ä½¹”±¥•¹ĞµÍ¥‘”A¸(´‘½‰”µÍÑå±”€¨©M•¹„½Áä¨¨ÕÍ¥¹œÑ¡”¹…Ñ¥Ù”Á¡½¹”Í¡…É”Í¡••Ğ¸Q¡”A¥ÌÁ…ÍÍ•…Ì„¥±•€İ¥Ñ Ñ¡”•á…Ğ•¹•É…Ñ•¹…µ”°…¹Ñ¡”ÕÍ•È…¸¡½½Í”=¹•É¥Ù”…¹„‘•ÍÑ¥¹…Ñ¥½¸™½±‘•È¸Q¡¥Ìµ½‘”É•Á½ÉÑÌ¡…¹‘½™˜½¹±äì¥Ğ…¹¹½ĞÙ•É¥™ä=¹•É¥Ù”½µÁ±•Ñ¥½¸½È½±±¥Í¥½¸¡…¹‘±¥¹œ¸(´á…Ğ™¥±•¹…µ”èµ•µ‰•È¹Õµ‰•È€´µ•µ‰•È¹…µ”€´‘½Õµ•¹Ğ¹…µ”¹Á‘™€¸µ‰•‘‘•¡åÁ¡•¹Ì…É”É•©•Ñ•Ñ¼ÁÉ•Í•ÉÙ”Ñ¡É•”µÁ…ÉĞA½İ•ÈÕÑ½µ…Ñ”Á…ÉÍ¥¹œ¸(´•±•…Ñ•5¥É½Í½™Ğİ½É¬µ…½Õ¹Ğ…ÕÑ¡½É¥é…Ñ¥½¸µ½‘”™±½Üİ¥Ñ A-¸Q¡”…•ÍÌÑ½­•¸ÍÑ…åÌ¥¸)…Ù…MÉ¥ÁĞµ•µ½Éäì½¹±äÑ¡”Í¡½ÉĞµ±¥Ù•A-Ù•É¥™¥•È½ÍÑ…Ñ”ÕÍ”Í•ÍÍ¥½¹MÑ½É…•€…É½ÍÌÑ¡”Í¥¸µ¥¸É•‘¥É•Ğ¸(´=¹•É¥Ù”ÁÉ•™±¥¡ĞÁ±ÕÌ…¸ÕÁ±½…Í•ÍÍ¥½¸½¹™¥ÕÉ•İ¥Ñ µ¥É½Í½™Ğ¹É…Á ¹½¹™±¥Ñ	•¡…Ù¥½Èè™…¥±€¸á¥ÍÑ¥¹œ™¥±•Ì…É”¹•Ù•È‘•±¥‰•É…Ñ•±äÉ•Á±…•½ÈÉ•¹…µ•¸(´Qİ¼•áÁ±¥¥Ñ±ä‘¥™™•É•¹Ğ½ÕÑ½µ•Ìè€¨©EÕ•Õ•½¸Ñ¡¥ÌÁ¡½¹”¨¨…¹€¨©M…Ù•Ñ¼=¹•É¥Ù”¨¨¸(´A½±¥äµ½‘•Ìè(€€´µ•µ½Éäµ½¹±å€€¡‘•™…Õ±Ğ¤èÅÕ•Õ•AÌ‘¥Í…ÁÁ•…Èİ¡•¸Ñ¡”Á…”½…ÁÀ¥Ì±½Í•…¹Ñ¡”U$İ…É¹Ì…‰½ÕĞÑ¡…Ğ±½ÍÌÉ¥Í¬¸(€€´•¹ÉåÁÑ•µ¥¹‘•á•‘‘‰€è„¹½¸µ•áÑÉ…Ñ…‰±”Lµ4­•ä…¹•¹ÉåÁÑ•Á…å±½……É”ÍÑ½É•¥¸%¹‘•á•‘¸¥±•¹…µ”µ•Ñ…‘…Ñ„¥Ì¥¹Í¥‘”Ñ¡”¥Á¡•ÉÑ•áĞ¸ÅÕ•Õ•É•½É¥Ì‘•±•Ñ•½¹±ä…™Ñ•È…¸•á…ĞÍÕ•ÍÍ™Õ°=¹•É¥Ù”É•ÍÁ½¹Í”¸(´A]Í¡•±°…¹Íå¹Ñ¡•Ñ¥Œ‰±…¹¬A…¡•™½È½™™±¥¹”…µ•É„½µ…¹Õ…°µ•¹ÑÉäÕÍ”¸M…±•Í™½É”A…ÍÑ”¥ÌÙ¥Í¥‰±ä½¹±¥¹”µ½¹±ä…¹¥¹Ñ•¹Ñ¥½¹…±±ä¹½Ğ½Á¥•™É½´Ñ¡”±¥Ù”…ÁÀ¸(´9¼‰…­É½Õ¹Íå¹Œ±…¥´¸I•½Á•¸°É•½¹¹•Ğ°Í¥¸¥¸…¹•áÁ±¥¥Ñ±äÉ•ÑÉä½¸¥A¡½¹”¸((ŒŒ1½…°Ñ•ÍĞ()I•ÅÕ¥É•Ì9½‘”€ÈÀ½È±…Ñ•È¸()‰…Í )¹Á´Ñ•ÍĞ)¹Á´ÉÕ¸Í•ÉÙ”)€()=Á•¸¡ÑÑÀè¼½±½…±¡½ÍĞèĞÄÜÍ€¸1½…±¡½ÍĞ¥Ì„Í•ÕÉ”µ½¹Ñ•áĞ•á•ÁÑ¥½¸™½È‘•Í­Ñ½À…µ•É„Ñ•ÍÑÌ¸Á¡½¹”É•ÅÕ¥É•Ì…¸!QQALÑ•ÍĞ½É¥¥¸…¹„•ÉÑ¥™¥…Ñ”ÑÉÕÍÑ•‰äÑ¡…ĞÁ¡½¹”¸Q¼ÕÍ”„±½…°!QQAL•ÉÑ¥™¥…Ñ”è()‰…Í )M9}Q1M}IPô½…‰Í½±ÕÑ”½Á…Ñ ½Ñ¼½•ÉĞ¹Á•´M9}Q1M}-dô½…‰Í½±ÕÑ”½Á…Ñ ½Ñ¼½­•ä¹Á•´¹Á´ÉÕ¸Í•ÉÙ”)€()¼¹½Ğ•áÁ½Í”„Ñ•¹…¹Ğµ½¹™¥ÕÉ•‰Õ¥±Ñ¡É½Õ „ÁÕ‰±¥ŒÑÕ¹¹•°¸Q¡”É•Á½Í¥Ñ½Éä¡…Ì¹¼É•µ½Ñ”…¹¡…Ì¹½Ğ‰••¸ÁÕ‰±¥Í¡•¸((ŒŒÁÁÉ½Ù•Ñ•¹…¹Ğ½¹™¥ÕÉ…Ñ¥½¸()=¹±ä…™Ñ•ÈÑ¡”Ñ¡É•”‰ÕÍ¥¹•ÍÌ‘•¥Í¥½¹Ì…É”É•½É‘•°•‘¥Ğ½¹™¥œ¹©Í€™É½´Ñ¡”Í¡…Á”¥¸½¹™¥œ¹•á…µÁ±”¹©Í€è((Ä¸I•¥ÍÑ•È„Í¥¹±”µÁ…”…ÁÁ±¥…Ñ¥½¸É•‘¥É•ĞUI$µ…Ñ¡¥¹œÑ¡”™¥¹…°!QQALÁÉ½½˜µ½˜µ½¹•ÁĞUI0•á…Ñ±ä¸(È¸UÍ”„Í¥¹±”µÑ•¹…¹Ğ±¥•¹Ğ%…¹‘•±•…Ñ•¥±•Ì¹I•…‘]É¥Ñ•€ì‘¼¹½Ğ…‘„±¥•¹ĞÍ•É•ĞÑ¼„‰É½İÍ•È…ÁÀ¸(Ì¸M•ĞÑ¡”…ÁÁÉ½Ù•‘É¥Ù”%…¹™½±‘•È¥Ñ•´%°¹½Ğ…¸•‘¥Ñ…‰±”…É‰¥ÑÉ…ÉäÁ…Ñ ¸(Ğ¸M•ĞÑ…É•ÑAÉ½•ÍÍ½É€Ñ¼	UM€°5%}MUAI€½È	=Q!€¸(Ô¸1•…Ù”ÍÑ½É…•A½±¥å€…Ìµ•µ½Éäµ½¹±å€Õ¹±•ÍÌÍ•ÕÉ¥Ñä½É•½É‘Ìµ…¹…•µ•¹Ğ…ÁÁÉ½Ù•Ì•¹ÉåÁÑ•µ¥¹‘•á•‘‘‰€¥¸İÉ¥Ñ¥¹œ¸()5¥É½Í½™Ğ‘½Õµ•¹ÑÌÑ¡”MA…ÕÑ¡½É¥é…Ñ¥½¸µ½‘”™±½Üİ¥Ñ A-…¹İ…É¹ÌÑ¡…ĞÍ•É•ÑÌ…¹¹½Ğ‰”Í•ÕÉ•±äÍÑ½É•¥¸‰É½İÍ•È…ÁÁÌèm=ÕÑ €È¸À…ÕÑ¡½É¥é…Ñ¥½¸½‘”™±½İt¡¡ÑÑÁÌè¼½±•…É¸¹µ¥É½Í½™Ğ¹½´½•¸µÕÌ½•¹ÑÉ„½¥‘•¹Ñ¥ÑäµÁ±…Ñ™½É´½ØÈµ½…ÕÑ Èµ…ÕÑ µ½‘”µ™±½Ü¤¸Q¡”Íµ…±°µ™¥±”ÕÁ±½…A$…•ÁÑÌ‰¥¹…Éä½¹Ñ•¹ĞÕÀÑ¼€ÈÔÀ5…¹É•ÅÕ¥É•Ì‘•±•…Ñ•¥±•Ì¹I•…‘]É¥Ñ•€èmUÁ±½…½ÈÉ•Á±…”‘É¥Ù•%Ñ•´½¹Ñ•¹Ñt¡¡ÑÑÁÌè¼½±•…É¸¹µ¥É½Í½™Ğ¹½´½•¸µÕÌ½É…Á ½…Á¤½‘É¥Ù•¥Ñ•´µÁÕĞµ½¹Ñ•¹ĞıÙ¥•ÜõÉ…Á µÉ•ÍĞ´Ä¸À¤¸Q¡¥ÌÁÉ½½˜½˜½¹•ÁĞ¥¹ÍÑ•…ÕÍ•Ì…¸ÕÁ±½…Í•ÍÍ¥½¸Í¼½¹™±¥Ñ	•¡…Ù¥½Èè™…¥±€¥Ì•áÁ±¥¥ĞèmÉ•…Ñ”…¸ÕÁ±½…Í•ÍÍ¥½¹t¡¡ÑÑÁÌè¼½±•…É¸¹µ¥É½Í½™Ğ¹½´½•¸µÕÌ½É…Á ½…Á¤½‘É¥Ù•¥Ñ•´µÉ•…Ñ•ÕÁ±½…‘Í•ÍÍ¥½¸ıÙ¥•ÜõÉ…Á µÉ•ÍĞ´Ä¸À¤¸((ŒŒ%µÁ½ÉÑ…¹Ğ±¥µ¥Ñ…Ñ¥½¹Ì((´Q¡¥Ì•¹Ù¥É½¹µ•¹Ğ…¹¹½ĞÙ•É¥™ä„Á¡åÍ¥…°É•…È…µ•É„°¥=L…µ•É„Á•Éµ¥ÍÍ¥½¸U`°¥¹ÍÑ…±±•µA]‰•¡…Ù¥½È°ÍÑ½É…”•Ù¥Ñ¥½¸°İ½É¬…½Õ¹Ğ½¹‘¥Ñ¥½¹…°•ÍÌ°%¹ÑÕ¹”ÁÀAÉ½Ñ•Ñ¥½¸°½ÈÑ¡”…ÁÁÉ½Ù•™½±‘•ËŠeÌÁ•Éµ¥ÍÍ¥½¹Ì¸(´9…Ñ¥Ù”Í¡…É¥¹œ•áÁ½Í•Ì•Ù•ÉäÍ¡…É”Ñ…É•Ğ…±±½İ•‰äÑ¡”Á¡½¹”°¹½Ğ½¹±ä=¹•É¥Ù”¸Q¡”É••¥Ù¥¹œ…ÁÀ½È½Á•É…Ñ¥¹œÍåÍÑ•´µ…äÍÑ…”„Ñ•µÁ½É…Éä½Áä°Í¼Ñ¡¥Ìµ½‘”…¹¹½ĞÁÉ½Ù¥‘”Ñ¡”½É¥¥¹…°‘¥É•ĞµÕÁ±½…ÁÉ¥Ù…äÕ…É…¹Ñ•”¸UÍ”Ñ¡”…ÕÑ¡•¹Ñ¥…Ñ•=¹•É¥Ù”Á…Ñ İ¡•¸Ñ¡½Í”Õ…É…¹Ñ••Ì…É”µ…¹‘…Ñ½Éä¸(´¡É½µ”…¹‘”½¸¥A¡½¹”ÕÍ”ÁÁ±—ŠeÌ‰É½İÍ•È•¹¥¹”°‰ÕĞ•¹Ñ•ÉÁÉ¥Í”½¹‘¥Ñ¥½¹…°•ÍÌ½ÁÀAÉ½Ñ•Ñ¥½¸…¸ÍÑ¥±°…±±½Ü½¹”µ…¹…•‰É½İÍ•È…¹‰±½¬…¹½Ñ¡•È¸¡É½µ”µÕÍĞ‰”ÑÉ¥•™¥ÉÍĞìµ…¹…•‘”¥ÌÑ¡”ÁÉ•ÍÉ¥‰•™…±±‰…¬¸5¥É½Í½™Ğ½¹™¥ÉµÌ…ÁÀµ‰…Í•…¹‘•Ù¥”µ‰…Í•½¹‘¥Ñ¥½¹…°•ÍÌ…É”½É…¹¥é…Ñ¥½¸µ½¹™¥ÕÉ•½¹ÑÉ½±Ìèm½¹‘¥Ñ¥½¹…°•ÍÌİ¥Ñ %¹ÑÕ¹•t¡¡ÑÑÁÌè¼½±•…É¸¹µ¥É½Í½™Ğ¹½´½•¸µÕÌ½¥¹ÑÕ¹”½‘•Ù¥”µÍ•ÕÉ¥Ñä½½¹‘¥Ñ¥½¹…°µ…•ÍÌµ¥¹Ñ•É…Ñ¥½¸½Í•¹…É¥½Ì¤¸(´	É½İÍ•ÈLµ4ÁÉ½Ñ•ÑÌÅÕ•Õ•‰åÑ•Ì…ĞÉ•ÍĞ™É½´…ÍÕ…°ÍÑ½É…”¥¹ÍÁ•Ñ¥½¸¸%Ğ‘½•Ì¹½ĞÁÉ½Ñ•ĞÑ¡•´™É½´µ…±¥¥½ÕÌÍÉ¥ÁĞÉÕ¹¹¥¹œ½¸Ñ¡”Í…µ”½É¥¥¸°„½µÁÉ½µ¥Í•Õ¹±½­•‘•Ù¥”½Í•ÍÍ¥½¸°‰É½İÍ•È‘…Ñ„‘•±•Ñ¥½¸°½È½É…¹¥é…Ñ¥½¹…°‰…­ÕÀ½™½É•¹Í¥Œ…•ÍÌ¸%Ğ¥Ì¹½Ğ„ÍÕ‰ÍÑ¥ÑÕÑ”™½È…¸½É…¹¥é…Ñ¥½¹…°‘…Ñ„µÁÉ½Ñ•Ñ¥½¸…ÍÍ•ÍÍµ•¹Ğ¸(´5¥É½Í½™ÓŠeÌµ•Ñ¡½‘½Õµ•¹Ñ…Ñ¥½¸‘•ÍÉ¥‰•ÌÕÁ±½……¹½¹™±¥ĞÍ•ÑÑ¥¹Ì°‰ÕĞ‘½•Ì¹½ĞÍÑ…Ñ”„™½Éµ…°É½ÍÌµ±¥•¹Ğ…Ñ½µ¥ŒÉ•…Ñ”µ¥˜µ…‰Í•¹ĞÕ…É…¹Ñ•”™½È•Ù•ÉäÉ…”½È±½ÍĞµÉ•ÍÁ½¹Í”…Í”¸Q¡¥Ì½‘”™…¥±Ì±½Í•½¸…¸•á¥ÍÑ¥¹œµ¹…µ”É•ÍÁ½¹Í”…¹ÑÉ•…ÑÌ„±½ÍĞ™¥¹…°É•ÍÁ½¹Í”…Ì€¨©…µ‰¥Õ½ÕÌ¨¨°¹•Ù•È…ÌÍÕ•ÍÌ…¹¹•Ù•È…Ì„É•…Í½¸Ñ¼…ÕÑ¼µÉ•ÑÉä¸Q•¹…¹Ğ½‘•Ù¥”½±±¥Í¥½¸Ñ•ÍÑÌÉ•µ…¥¸µ…¹‘…Ñ½Éä¸(´M•ÉÙ¥”İ½É­•ÉÌ…¹…µ•É„A%ÌÉ•ÅÕ¥É”„Í•ÕÉ”½¹Ñ•áĞ¸=™™±¥¹”…Á…‰¥±¥Ñä‰•¥¹Ì½¹±ä…™Ñ•È½¹”ÍÕ•ÍÍ™Õ°½¹±¥¹”±½…¡…Ì…¡•Ñ¡”Í¡•±°½Ñ•µÁ±…Ñ”¸()M•”m‘½Ì½Y%µ9µQ99PµQMPµA18¹µ‘t¡‘½Ì½Y%µ9µQ99PµQMPµA18¹µ¤…¹m‘½Ì½MUI%QdµM%8¹µ‘t¡‘½Ì½MUI%QdµM%8¹µ¤¸(
+# Scan Document proof of concept
+
+Standalone, unpublished, dummy-data-only proof of concept for a future **Scan Document** module. It does not modify or share an origin with United Docs Processor.
+
+## Safety state
+
+The checked-in configuration deliberately sets:
+
+- target processor to `UNCONFIRMED`;
+- work tenant, SPA client, drive and folder identifiers to blank;
+- temporary storage to `memory-only`;
+- synthetic document types and sample values only.
+
+As a result, the app can demonstrate capture, retake, multi-page PDF creation, offline caching and memory-only queuing, but cannot upload. Do not enter real member data until the owner confirms **Cbus, Media Super or both**, the exact authorized OneDrive folder, and whether encrypted browser storage is permitted.
+
+## What is implemented
+
+- Phone live camera using `getUserMedia`, requesting the environment-facing camera. There is no file input, photo picker, save/download link or call to the Camera app.
+- Multi-page capture with preview, delete and retake, followed by one client-side PDF.
+- Adobe-style **Send a copy** using the native phone share sheet. The PDF is passed as a `File` with the exact generated name, and the user can choose OneDrive and a destination folder. This mode reports handoff only; it cannot verify OneDrive completion or collision handling.
+- Exact filename: `member number - member name - document name.pdf`. Embedded hyphens are rejected to preserve three-part Power Automate parsing.
+- Delegated Microsoft work-account authorization-code flow with PKCE. The access token stays in JavaScript memory; only the short-lived PKCE verifier/state use `sessionStorage` across the sign-in redirect.
+- OneDrive preflight plus an upload session configured with `@microsoft.graph.conflictBehavior: fail`. Existing files are never deliberately replaced or renamed.
+- Two explicitly different outcomes: **Queued on this phone** and **Saved to OneDrive**.
+- Policy modes:
+  - `memory-only` (default): queued PDFs disappear when the page/app is closed and the UI warns about that loss risk.
+  - `encrypted-indexeddb`: a non-extractable AES-GCM key and encrypted payload are stored in IndexedDB. Filename metadata is inside the ciphertext. A queued record is deleted only after an exact successful OneDrive response.
+- PWA shell and synthetic blank PDF cached for offline camera/manual-entry use. Salesforce Paste is visibly online-only and intentionally not copied from the live app.
+- No background sync claim. Reopen, reconnect, sign in and explicitly retry on iPhone.
+
+## Local test
+
+Requires Node 20 or later.
+
+```bash
+npm test
+npm run serve
+```
+
+Open `http://localhost:4173`. Localhost is a secure-context exception for desktop camera tests. A phone requires an HTTPS test origin and a certificate trusted by that phone. To use a local HTTPS certificate:
+
+```bash
+SCAN_TLS_CERT=/absolute/path/to/cert.pem SCAN_TLS_KEY=/absolute/path/to/key.pem npm run serve
+```
+
+Do not expose a tenant-configured build through a public tunnel. The repository has no remote and has not been published.
+
+## Approved tenant configuration
+
+Only after the three business decisions are recorded, edit `config.js` from the shape in `config.example.js`:
+
+1. Register a single-page application redirect URI matching the final HTTPS proof-of-concept URL exactly.
+2. Use a single-tenant client ID and delegated `Files.ReadWrite`; do not add a client secret to a browser app.
+3. Set the approved drive ID and folder item ID, not an editable arbitrary path.
+4. Set `targetProcessor` to `CBUS`, `MEDIA_SUPER` or `BOTH`.
+5. Leave `storagePolicy` as `memory-only` unless security/records management approves `encrypted-indexeddb` in writing.
+
+Microsoft documents the SPA authorization-code flow with PKCE and warns that secrets cannot be securely stored in browser apps: [OAuth 2.0 authorization code flow](https://learn.microsoft.com/en-us/entra/identity-platform/v2-oauth2-auth-code-flow). The small-file upload API accepts binary content up to 250 MB and requires delegated `Files.ReadWrite`: [Upload or replace driveItem content](https://learn.microsoft.com/en-us/graph/api/driveitem-put-content?view=graph-rest-1.0). This proof of concept instead uses an upload session so `conflictBehavior: fail` is explicit: [Create an upload session](https://learn.microsoft.com/en-us/graph/api/driveitem-createuploadsession?view=graph-rest-1.0).
+
+## Important limitations
+
+- This environment cannot verify a physical rear camera, iOS camera permission UX, installed-PWA behavior, storage eviction, work account Conditional Access, Intune App Protection, or the approved folderâ€™s permissions.
+- Native sharing exposes every share target allowed by the phone, not only OneDrive. The receiving app or operating system may stage a temporary copy, so this mode cannot provide the original direct-upload privacy guarantee. Use the authenticated OneDrive path when those guarantees are mandatory.
+- Chrome and Edge on iPhone use Appleâ€™s browser engine, but enterprise Conditional Access/App Protection can still allow one managed browser and block another. Chrome must be tried first; managed Edge is the prescribed fallback. Microsoft confirms app-based and device-based Conditional Access are organization-configured controls: [Conditional Access with Intune](https://learn.microsoft.com/en-us/intune/device-security/conditional-access-integration/scenarios).
+- Browser AES-GCM protects queued bytes at rest from casual storage inspection. It does not protect them from malicious script running on the same origin, a compromised unlocked device/session, browser data deletion, or organizational backup/forensic access. It is not a substitute for an organizational data-protection assessment.
+- Microsoftâ€™s method documentation describes upload and conflict settings, but does not state a formal cross-client atomic create-if-absent guarantee for every race or lost-response case. This code fails closed on an existing-name response and treats a lost final response as **ambiguous**, never as success and never as a reason to auto-retry. Tenant/device collision tests remain mandatory.
+- Service workers and camera APIs require a secure context. Offline capability begins only after one successful online load has cached the shell/template.
+
+See [docs/DEVICE-AND-TENANT-TEST-PLAN.md](docs/DEVICE-AND-TENANT-TEST-PLAN.md) and [docs/SECURITY-DESIGN.md](docs/SECURITY-DESIGN.md).

@@ -1,1 +1,15 @@
-¨¥yÛhr·šµë-­æ¦}Ó©z¶­Š‰ç¢Ú^®h­µçEj)^vÚ­æ­zËky©Ÿtê^­«b¢yè¶—«š+myÑZŠW¶‡+y«^²ÚÞjgÝ:—«jØ¨žz-¥êæŠÛ^tŒQ¡¥ÉµÁ…ÉÑä¹½Ñ¥•Ì((ŒŒÁ‘˜µ±¥ˆ()Q¡¥ÌÉ•Á½Í¥Ñ½ÉäÙ•¹‘½ÉÌÙ•¹‘½È½Á‘˜µ±¥ˆ¹µ¥¸¹©Í€°½Á¥•™É½´Ñ¡”•á¥ÍÑ¥¹œU¹¥Ñ•½ÌAÉ½•ÍÍ½ÈÍ½±•±äÍ¼Ñ¡”ÁÉ½½˜½˜½¹•ÁÐ…¸‰Õ¥±AÌ½™™±¥¹”Ý¥Ñ¡½ÕÐ„8¸()Á‘˜µ±¥ˆ¥Ì…Ù…¥±…‰±”…Ð€ñ¡ÑÑÁÌè¼½¥Ñ¡Õˆ¹½´½!½Á‘¥¹œ½Á‘˜µ±¥ˆøÕ¹‘•ÈÑ¡”5%P1¥•¹Í”¸()½ÁåÉ¥¡Ð€¡Œ¤€ÈÀÄä¹‘É•Ü¥±±½¸()A•Éµ¥ÍÍ¥½¸¥Ì¡•É•‰äÉ…¹Ñ•°™É•”½˜¡…É”°Ñ¼…¹äÁ•ÉÍ½¸½‰Ñ…¥¹¥¹œ„½Áä½˜Ñ¡¥ÌÍ½™ÑÝ…É”…¹…ÍÍ½¥…Ñ•‘½Õµ•¹Ñ…Ñ¥½¸™¥±•Ì€¡Ñ¡”€‰M½™ÑÝ…É”ˆ¤°Ñ¼‘•…°¥¸Ñ¡”M½™ÑÝ…É”Ý¥Ñ¡½ÕÐÉ•ÍÑÉ¥Ñ¥½¸°¥¹±Õ‘¥¹œÝ¥Ñ¡½ÕÐ±¥µ¥Ñ…Ñ¥½¸Ñ¡”É¥¡ÑÌÑ¼ÕÍ”°½Áä°µ½‘¥™ä°µ•É”°ÁÕ‰±¥Í °‘¥ÍÑÉ¥‰ÕÑ”°ÍÕ‰±¥•¹Í”°…¹½½ÈÍ•±°½Á¥•Ì½˜Ñ¡”M½™ÑÝ…É”°…¹Ñ¼Á•Éµ¥ÐÁ•ÉÍ½¹ÌÑ¼Ý¡½´Ñ¡”M½™ÑÝ…É”¥Ì™ÕÉ¹¥Í¡•Ñ¼‘¼Í¼°ÍÕ‰©•ÐÑ¼Ñ¡”™½±±½Ý¥¹œ½¹‘¥Ñ¥½¹Ìè()Q¡”…‰½Ù”½ÁåÉ¥¡Ð¹½Ñ¥”…¹Ñ¡¥ÌÁ•Éµ¥ÍÍ¥½¸¹½Ñ¥”Í¡…±°‰”¥¹±Õ‘•¥¸…±°½Á¥•Ì½ÈÍÕ‰ÍÑ…¹Ñ¥…°Á½ÉÑ¥½¹Ì½˜Ñ¡”M½™ÑÝ…É”¸()Q!M=Q]I%LAI=Y%€‰L%Lˆ°]%Q!=UP]II9Qd=9d-%9°aAIML=H%5A1%°%91U%9	UP9=P1%5%QQ<Q!]II9Q%L=5I!9Q	%1%Qd°%Q9ML=HAIQ%U1HAUIA=M99=9%9I%959P¸%89<Y9PM!10Q!UQ!=IL=H=AeI%!P!=1IL	1%	1=H9d1%4°5L=H=Q!H1%	%1%Qd°]!Q!H%88Q%=8==9QIP°Q=IP=H=Q!I]%M°I%M%9I=4°=UP==H%8=99Q%=8]%Q Q!M=Q]I=HQ!UM=H=Q!H1%9L%8Q!M=Q]I¸(
+# Third-party notices
+
+## pdf-lib
+
+This repository vendors `vendor/pdf-lib.min.js`, copied from the existing United Docs Processor solely so the proof of concept can build PDFs offline without a CDN.
+
+pdf-lib is available at <https://github.com/Hopding/pdf-lib> under the MIT License.
+
+Copyright (c) 2019 Andrew Dillon
+
+Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the "Software"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.

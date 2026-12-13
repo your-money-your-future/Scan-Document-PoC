@@ -1,1 +1,15 @@
-¨¥yÛhr·šµë-­æ¦}Ó©z¶­Š‰ç¢Ú^®h­µçEj)^vÚ­æ­zËky©Ÿtê^­«b¢yè¶—«š+myÑZŠW¶‡+y«^²ÚŞjgİ:—«jØ¨z-¥êæŠÛ^t¼¼½ÁäÑ¡¥Ì™¥±”Ñ¼½¹™¥œ¹©Ì½¹±ä…™Ñ•ÈÑ¡”Ñ…É•Ğ°™½±‘•È…¹Á½±¥ä…É”…ÁÁÉ½Ù•¸(¼¼Q¡¥Ì™¥±”½¹Ñ…¥¹Ì¥‘•¹Ñ¥™¥•ÉÌ°¹•Ù•È„±¥•¹ĞÍ•É•Ğ¸)İ¥¹‘½Ü¹M9}=9%€ô=‰©•Ğ¹™É••é”¡ì(€Ñ•¹…¹Ñ%è€‰IA1}]%Q!}AAI=Y}Q99Q}%ˆ°(€±¥•¹Ñ%è€‰IA1}]%Q!}AAI=Y}MA}AA}1%9Q}%ˆ°(€‘É¥Ù•%è€‰IA1}]%Q!}AAI=Y}I%Y}%ˆ°(€™½±‘•É%Ñ•µ%è€‰IA1}]%Q!}AAI=Y}=1I}%Q5}%ˆ°(€Ñ…É•ÑAÉ½•ÍÍ½Èè€‰U9=9%I5ˆ°€¼¼5ÕÍĞ‰•½µ”	UL°5%}MUAH½È	=Q ¸(€ÍÑ½É…•A½±¥äè€‰µ•µ½Éäµ½¹±äˆ°€¼¼=È•¹ÉåÁÑ•µ¥¹‘•á•‘‘ˆ…™Ñ•ÈİÉ¥ÑÑ•¸…ÁÁÉ½Ù…°¸(€…±±½İ•‘½Õµ•¹ÑQåÁ•Ìèl(€€€€‰Õµµä¥‘•¹Ñ¥Ñä‘½Õµ•¹Ğˆ°(€€€€‰ÕµµäÍÕÁÁ½ÉÑ¥¹œ‘½Õµ•¹Ğˆ°(€€€€‰ÕµµäÍ¥¹•™½É´ˆ(€t)ô¤ì(
+// Copy this file to config.js only after the target, folder and policy are approved.
+// This file contains identifiers, never a client secret.
+window.SCAN_CONFIG = Object.freeze({
+  tenantId: "REPLACE_WITH_APPROVED_TENANT_ID",
+  clientId: "REPLACE_WITH_APPROVED_SPA_APP_CLIENT_ID",
+  driveId: "REPLACE_WITH_APPROVED_DRIVE_ID",
+  folderItemId: "REPLACE_WITH_APPROVED_FOLDER_ITEM_ID",
+  targetProcessor: "UNCONFIRMED", // Must become CBUS, MEDIA_SUPER or BOTH.
+  storagePolicy: "memory-only", // Or encrypted-indexeddb after written approval.
+  allowedDocumentTypes: [
+    "Dummy identity document",
+    "Dummy supporting document",
+    "Dummy signed form"
+  ]
+});

@@ -1,1 +1,30 @@
-¨¥yÛhr·šµë-­æ¦}Ó©z¶­Š‰ç¢Ú^®h­µçEj)^vÚ­æ­zËky©Ÿtê^­«b¢yè¶—«š+myÑZŠW¶‡+y«^²ÚÞjgÝ:—«jØ¨žz-¥êæŠÛ^u¥µÁ½ÉÐ¡ÑÑÀ™É½´€‰¹½‘”é¡ÑÑÀˆì)¥µÁ½ÉÐ¡ÑÑÁÌ™É½´€‰¹½‘”é¡ÑÑÁÌˆì)¥µÁ½ÉÐìÉ•…‘¥±”°ÍÑ…Ðô™É½´€‰¹½‘”é™Ì½ÁÉ½µ¥Í•Ìˆì)¥µÁ½ÉÐì•áÑ¹…µ”°É•Í½±Ù”°Í•Àô™É½´€‰¹½‘”éÁ…Ñ ˆì)¥µÁ½ÉÐì™¥±•UI1Q½A…Ñ ô™É½´€‰¹½‘”éÕÉ°ˆì()½¹ÍÐÉ½½Ð€ôÉ•Í½±Ù”¡™¥±•UI1Q½A…Ñ ¡¹•ÜUI0 ˆ¸¸ˆ°¥µÁ½ÉÐ¹µ•Ñ„¹ÕÉ°¤¤¤ì)½¹ÍÐÑåÁ•Ì€ôì€ˆ¹¡Ñµ°ˆè€‰Ñ•áÐ½¡Ñµ°ì¡…ÉÍ•ÐõÕÑ˜´àˆ°€ˆ¹©Ìˆè€‰Ñ•áÐ½©…Ù…ÍÉ¥ÁÐì¡…ÉÍ•ÐõÕÑ˜´àˆ°€ˆ¹µ©Ìˆè€‰Ñ•áÐ½©…Ù…ÍÉ¥ÁÐì¡…ÉÍ•ÐõÕÑ˜´àˆ°€ˆ¹ÍÌˆè€‰Ñ•áÐ½ÍÌì¡…ÉÍ•ÐõÕÑ˜´àˆ°€ˆ¹©Í½¸ˆè€‰…ÁÁ±¥…Ñ¥½¸½©Í½¸ˆ°€ˆ¹Ý•‰µ…¹¥™•ÍÐˆè€‰…ÁÁ±¥…Ñ¥½¸½µ…¹¥™•ÍÐ­©Í½¸ˆ°€ˆ¹Á‘˜ˆè€‰…ÁÁ±¥…Ñ¥½¸½Á‘˜ˆôì()…Íå¹Œ™Õ¹Ñ¥½¸¡…¹‘±•È¡É•ÅÕ•ÍÐ°É•ÍÁ½¹Í”¤ì(€ÑÉäì(€€€½¹ÍÐÁ…Ñ¡¹…µ”€ô‘•½‘•UI%½µÁ½¹•¹Ð¡¹•ÜUI0¡É•ÅÕ•ÍÐ¹ÕÉ°°€‰¡ÑÑÀè¼½±½…±¡½ÍÐˆ¤¹Á…Ñ¡¹…µ”¤ì(€€€±•Ð™¥±”€ôÉ•Í½±Ù”¡É½½Ð°€¸‘íÁ…Ñ¡¹…µ•õ€¤ì(€€€¥˜€ …™¥±”¹ÍÑ…ÉÑÍ]¥Ñ ¡€‘íÉ½½Ñô‘íÍ•Áõ€¤€˜˜™¥±”€„ôôÉ½½Ð¤Ñ¡É½Ü¹•ÜÉÉ½È ‰%¹Ù…±¥Á…Ñ ˆ¤ì(€€€¥˜€ ¡…Ý…¥ÐÍÑ…Ð¡™¥±”¤¤¹¥Í¥É•Ñ½Éä ¤¤™¥±”€ôÉ•Í½±Ù”¡™¥±”°€‰¥¹‘•à¹¡Ñµ°ˆ¤ì(€€€É•ÍÁ½¹Í”¹ÝÉ¥Ñ•!•… ÈÀÀ°ì€‰½¹Ñ•¹ÐµQåÁ”ˆèÑåÁ•Ím•áÑ¹…µ”¡™¥±”¥tñð€‰…ÁÁ±¥…Ñ¥½¸½½Ñ•ÐµÍÑÉ•…´ˆ°€‰…¡”µ½¹ÑÉ½°ˆè€‰¹¼µÍÑ½É”ˆ°€‰`µ½¹Ñ•¹ÐµQåÁ”µ=ÁÑ¥½¹Ìˆè€‰¹½Í¹¥™˜ˆô¤ì(€€€É•ÍÁ½¹Í”¹•¹¡…Ý…¥ÐÉ•…‘¥±”¡™¥±”¤¤ì(€ô…Ñ ì(€€€É•ÍÁ½¹Í”¹ÝÉ¥Ñ•!•… ÐÀÐ°ì€‰½¹Ñ•¹ÐµQåÁ”ˆè€‰Ñ•áÐ½Á±…¥¸ì¡…ÉÍ•ÐõÕÑ˜´àˆô¤ì(€€€É•ÍÁ½¹Í”¹•¹ ‰9½Ð™½Õ¹ˆ¤ì(€ô)ô()½¹ÍÐÁ½ÉÐ€ô9Õµ‰•È¡ÁÉ½•ÍÌ¹•¹Ø¹A=IPñð€ÐÄÜÌ¤ì)½¹ÍÐ•ÉÐ€ôÁÉ½•ÍÌ¹•¹Ø¹M9}Q1M}IPì)½¹ÍÐ­•ä€ôÁÉ½•ÍÌ¹•¹Ø¹M9}Q1M}-dì)½¹ÍÐÍ•ÉÙ•È€ô•ÉÐ€˜˜­•ä(€€ü¡ÑÑÁÌ¹É•…Ñ•M•ÉÙ•È¡ì•ÉÐè…Ý…¥ÐÉ•…‘¥±”¡•ÉÐ¤°­•äè…Ý…¥ÐÉ•…‘¥±”¡­•ä¤ô°¡…¹‘±•È¤(€€è¡ÑÑÀ¹É•…Ñ•M•ÉÙ•È¡¡…¹‘±•È¤ì)Í•ÉÙ•È¹±¥ÍÑ•¸¡Á½ÉÐ°€ˆÀ¸À¸À¸Àˆ°€ ¤€ôø½¹Í½±”¹±½œ¡€‘í•ÉÐ€˜˜­•ä€ü€‰¡ÑÑÁÌˆ€è€‰¡ÑÑÀ‰ôè¼½±½…±¡½ÍÐè‘íÁ½ÉÑõ€¤¤ì
+import http from "node:http";
+import https from "node:https";
+import { readFile, stat } from "node:fs/promises";
+import { extname, resolve, sep } from "node:path";
+import { fileURLToPath } from "node:url";
+
+const root = resolve(fileURLToPath(new URL("..", import.meta.url)));
+const types = { ".html": "text/html; charset=utf-8", ".js": "text/javascript; charset=utf-8", ".mjs": "text/javascript; charset=utf-8", ".css": "text/css; charset=utf-8", ".json": "application/json", ".webmanifest": "application/manifest+json", ".pdf": "application/pdf" };
+
+async function handler(request, response) {
+  try {
+    const pathname = decodeURIComponent(new URL(request.url, "http://localhost").pathname);
+    let file = resolve(root, `.${pathname}`);
+    if (!file.startsWith(`${root}${sep}`) && file !== root) throw new Error("Invalid path");
+    if ((await stat(file)).isDirectory()) file = resolve(file, "index.html");
+    response.writeHead(200, { "Content-Type": types[extname(file)] || "application/octet-stream", "Cache-Control": "no-store", "X-Content-Type-Options": "nosniff" });
+    response.end(await readFile(file));
+  } catch {
+    response.writeHead(404, { "Content-Type": "text/plain; charset=utf-8" });
+    response.end("Not found");
+  }
+}
+
+const port = Number(process.env.PORT || 4173);
+const cert = process.env.SCAN_TLS_CERT;
+const key = process.env.SCAN_TLS_KEY;
+const server = cert && key
+  ? https.createServer({ cert: await readFile(cert), key: await readFile(key) }, handler)
+  : http.createServer(handler);
+server.listen(port, "0.0.0.0", () => console.log(`${cert && key ? "https" : "http"}://localhost:${port}`));

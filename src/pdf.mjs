@@ -1,1 +1,33 @@
-¨¥yÛhr·šµë-­æ¦}Ó©z¶­Š‰ç¢Ú^®h­µçEj)^vÚ­æ­zËky©Ÿtê^­«b¢yè¶—«š+myÑZŠW¶‡+y«^²ÚŞjgİ:—«jØ¨z-¥êæŠÛ^u½¹ÍĞĞ€ôlÔäÔ¸Èà°€àĞÄ¸àåtì()•áÁ½ÉĞ…Íå¹Œ™Õ¹Ñ¥½¸¥µ…•ÍQ½A‘˜¡¥µ…•	±½‰Ì¤ì(€¥˜€ …¥µ…•	±½‰Ì¹±•¹Ñ ¤Ñ¡É½Ü¹•ÜÉÉ½È ‰…ÁÑÕÉ”…Ğ±•…ÍĞ½¹”Á…”¸ˆ¤ì(€½¹ÍĞìA½Õµ•¹Ğ°Éˆô€ôİ¥¹‘½Ü¹A1¥ˆì(€½¹ÍĞÁ‘˜€ô…İ…¥ĞA½Õµ•¹Ğ¹É•…Ñ” ¤ì(€Á‘˜¹Í•ÑQ¥Ñ±” ‰Må¹Ñ¡•Ñ¥ŒÍ…¸ÁÉ½½˜½˜½¹•ÁĞˆ¤ì(€Á‘˜¹Í•ÑAÉ½‘Õ•È ‰M…¸½Õµ•¹ĞA½€¡±¥•¹ĞµÍ¥‘”½¹±ä¤ˆ¤ì(€™½È€¡½¹ÍĞ‰±½ˆ½˜¥µ…•	±½‰Ì¤ì(€€€½¹ÍĞ¥µ…”€ô…İ…¥ĞÁ‘˜¹•µ‰•‘)Áœ¡…İ…¥Ğ‰±½ˆ¹…ÉÉ…å	Õ™™•È ¤¤ì(€€€½¹ÍĞÁ…”€ôÁ‘˜¹…‘‘A…”¡Ğ¤ì(€€€½¹ÍĞµ…É¥¸€ô€Äàì(€€€½¹ÍĞÍ…±”€ô5…Ñ ¹µ¥¸ ¡ÑlÁt€´µ…É¥¸€¨€È¤€¼¥µ…”¹İ¥‘Ñ °€¡ÑlÅt€´µ…É¥¸€¨€È¤€¼¥µ…”¹¡•¥¡Ğ¤ì(€€€½¹ÍĞİ¥‘Ñ €ô¥µ…”¹İ¥‘Ñ €¨Í…±”ì(€€€½¹ÍĞ¡•¥¡Ğ€ô¥µ…”¹¡•¥¡Ğ€¨Í…±”ì(€€€Á…”¹‘É…İI•Ñ…¹±”¡ìàè€À°äè€À°İ¥‘Ñ èÑlÁt°¡•¥¡ĞèÑlÅt°½±½ÈèÉˆ Ä°€Ä°€Ä¤ô¤ì(€€€Á…”¹‘É…İ%µ…”¡¥µ…”°ìàè€¡ÑlÁt€´İ¥‘Ñ ¤€¼€È°äè€¡ÑlÅt€´¡•¥¡Ğ¤€¼€È°İ¥‘Ñ °¡•¥¡Ğô¤ì(€ô(€É•ÑÕÉ¸¹•Ü	±½ˆ¡m…İ…¥ĞÁ‘˜¹Í…Ù” ¥t°ìÑåÁ”è€‰…ÁÁ±¥…Ñ¥½¸½Á‘˜ˆô¤ì)ô()•áÁ½ÉĞ…Íå¹Œ™Õ¹Ñ¥½¸™¥±±ÕµµåQ•µÁ±…Ñ”¡ìÉ•™•É•¹”°¹½Ñ”ô¤ì(€½¹ÍĞìA½Õµ•¹Ğ°MÑ…¹‘…É‘½¹ÑÌ°Éˆô€ôİ¥¹‘½Ü¹A1¥ˆì(€½¹ÍĞÉ•ÍÁ½¹Í”€ô…İ…¥Ğ™•Ñ  ˆ¸½Ñ•µÁ±…Ñ•Ì½‘Õµµäµ‰±…¹¬µ™½É´¹Á‘˜ˆ¤ì(€¥˜€ …É•ÍÁ½¹Í”¹½¬¤Ñ¡É½Ü¹•ÜÉÉ½È ‰Q¡”…¡•‘ÕµµäÑ•µÁ±…Ñ”¥ÌÕ¹…Ù…¥±…‰±”¸ˆ¤ì(€½¹ÍĞÁ‘˜€ô…İ…¥ĞA½Õµ•¹Ğ¹±½…¡…İ…¥ĞÉ•ÍÁ½¹Í”¹…ÉÉ…å	Õ™™•È ¤¤ì(€½¹ÍĞÁ…”€ôÁ‘˜¹•ÑA…•Ì ¥lÁtì(€½¹ÍĞ™½¹Ğ€ô…İ…¥ĞÁ‘˜¹•µ‰•‘½¹Ğ¡MÑ…¹‘…É‘½¹ÑÌ¹!•±Ù•Ñ¥„¤ì(€Á…”¹‘É…İQ•áĞ¡MÑÉ¥¹œ¡É•™•É•¹”ñğ€‰Me9Q!Q%µ=91dˆ¤°ìàè€ÜÈ°äè€ØÔÀ°Í¥é”è€ÄÔ°™½¹Ğ°½±½ÈèÉˆ À¸ÀÈ°€À¸ÄØ°€À¸Ô¤ô¤ì(€Á…”¹‘É…İQ•áĞ¡MÑÉ¥¹œ¡¹½Ñ”ñğ€‰=™™±¥¹”µ…¹Õ…°•¹ÑÉäÑ•ÍĞˆ¤¹Í±¥” À°€àÀ¤°ìàè€ÜÈ°äè€ÔÜÀ°Í¥é”è€ÄÈ°™½¹Ğ°½±½ÈèÉˆ À¸Ä°€À¸Ä°€À¸Ä¤ô¤ì(€Á…”¹‘É…İQ•áĞ ‰U55dQƒŠP9=P55	HI=Iˆ°ìàè€ÜÈ°äè€àÀ°Í¥é”è€ÄÈ°™½¹Ğ°½±½ÈèÉˆ À¸ÜÔ°€À¸ÀÔ°€À¸ÀÔ¤ô¤ì(€É•ÑÕÉ¸¹•Ü	±½ˆ¡m…İ…¥ĞÁ‘˜¹Í…Ù” ¥t°ìÑåÁ”è€‰…ÁÁ±¥…Ñ¥½¸½Á‘˜ˆô¤ì)ô(
+const A4 = [595.28, 841.89];
+
+export async function imagesToPdf(imageBlobs) {
+  if (!imageBlobs.length) throw new Error("Capture at least one page.");
+  const { PDFDocument, rgb } = window.PDFLib;
+  const pdf = await PDFDocument.create();
+  pdf.setTitle("Synthetic scan proof of concept");
+  pdf.setProducer("Scan Document PoC (client-side only)");
+  for (const blob of imageBlobs) {
+    const image = await pdf.embedJpg(await blob.arrayBuffer());
+    const page = pdf.addPage(A4);
+    const margin = 18;
+    const scale = Math.min((A4[0] - margin * 2) / image.width, (A4[1] - margin * 2) / image.height);
+    const width = image.width * scale;
+    const height = image.height * scale;
+    page.drawRectangle({ x: 0, y: 0, width: A4[0], height: A4[1], color: rgb(1, 1, 1) });
+    page.drawImage(image, { x: (A4[0] - width) / 2, y: (A4[1] - height) / 2, width, height });
+  }
+  return new Blob([await pdf.save()], { type: "application/pdf" });
+}
+
+export async function fillDummyTemplate({ reference, note }) {
+  const { PDFDocument, StandardFonts, rgb } = window.PDFLib;
+  const response = await fetch("./templates/dummy-blank-form.pdf");
+  if (!response.ok) throw new Error("The cached dummy template is unavailable.");
+  const pdf = await PDFDocument.load(await response.arrayBuffer());
+  const page = pdf.getPages()[0];
+  const font = await pdf.embedFont(StandardFonts.Helvetica);
+  page.drawText(String(reference || "SYNTHETIC-ONLY"), { x: 72, y: 650, size: 15, font, color: rgb(0.02, 0.16, 0.5) });
+  page.drawText(String(note || "Offline manual entry test").slice(0, 80), { x: 72, y: 570, size: 12, font, color: rgb(0.1, 0.1, 0.1) });
+  page.drawText("DUMMY DATA â€” NOT A MEMBER RECORD", { x: 72, y: 80, size: 12, font, color: rgb(0.75, 0.05, 0.05) });
+  return new Blob([await pdf.save()], { type: "application/pdf" });
+}

@@ -1,1 +1,129 @@
-¨¥yÛhr·šµë-­æ¦}Ó©z¶­Š‰ç¢Ú^®h­µçEj)^vÚ­æ­zËky©Ÿtê^­«b¢yè¶—«š+myÑZŠW¶‡+y«^²ÚÞjgÝ:—«jØ¨žz-¥êæŠÛ^u½¹ÍÐ	}95€ô€‰Í…¸µ‘½Õµ•¹ÐµÁ½ŒµØÄˆì)½¹ÍÐ	}YIM%=8€ô€Äì)½¹ÍÐEUU}MQ=I€ô€‰•¹ÉåÁÑ•µÍ…¹Ìˆì)½¹ÍÐ-e}MQ=I€ô€‰‘•Ù¥”µ­•äˆì()™Õ¹Ñ¥½¸É•ÅÕ•ÍÑI•ÍÕ±Ð¡É•ÅÕ•ÍÐ¤ì(€É•ÑÕÉ¸¹•ÜAÉ½µ¥Í” ¡É•Í½±Ù”°É•©•Ð¤€ôøì(€€€É•ÅÕ•ÍÐ¹½¹ÍÕ•ÍÌ€ô€ ¤€ôøÉ•Í½±Ù”¡É•ÅÕ•ÍÐ¹É•ÍÕ±Ð¤ì(€€€É•ÅÕ•ÍÐ¹½¹•ÉÉ½È€ô€ ¤€ôøÉ•©•Ð¡É•ÅÕ•ÍÐ¹•ÉÉ½È¤ì(€ô¤ì)ô()™Õ¹Ñ¥½¸ÑÉ…¹Í…Ñ¥½¹½¹”¡ÑÉ…¹Í…Ñ¥½¸¤ì(€É•ÑÕÉ¸¹•ÜAÉ½µ¥Í” ¡É•Í½±Ù”°É•©•Ð¤€ôøì(€€€ÑÉ…¹Í…Ñ¥½¸¹½¹½µÁ±•Ñ”€ô€ ¤€ôøÉ•Í½±Ù” ¤ì(€€€ÑÉ…¹Í…Ñ¥½¸¹½¹•ÉÉ½È€ô€ ¤€ôøÉ•©•Ð¡ÑÉ…¹Í…Ñ¥½¸¹•ÉÉ½È¤ì(€€€ÑÉ…¹Í…Ñ¥½¸¹½¹…‰½ÉÐ€ô€ ¤€ôøÉ•©•Ð¡ÑÉ…¹Í…Ñ¥½¸¹•ÉÉ½Èñð¹•ÜÉÉ½È ‰MÑ½É…”ÑÉ…¹Í…Ñ¥½¸…‰½ÉÑ•¸ˆ¤¤ì(€ô¤ì)ô()…Íå¹Œ™Õ¹Ñ¥½¸½Á•¹…Ñ…‰…Í” ¤ì(€½¹ÍÐÉ•ÅÕ•ÍÐ€ô¥¹‘•á•‘¹½Á•¸¡	}95°	}YIM%=8¤ì(€É•ÅÕ•ÍÐ¹½¹ÕÁÉ…‘•¹••‘•€ô€ ¤€ôøì(€€€½¹ÍÐ‘ˆ€ôÉ•ÅÕ•ÍÐ¹É•ÍÕ±Ðì(€€€¥˜€ …‘ˆ¹½‰©•ÑMÑ½É•9…µ•Ì¹½¹Ñ…¥¹Ì¡EUU}MQ=I¤¤‘ˆ¹É•…Ñ•=‰©•ÑMÑ½É”¡EUU}MQ=I°ì­•åA…Ñ è€‰¥ˆô¤ì(€€€¥˜€ …‘ˆ¹½‰©•ÑMÑ½É•9…µ•Ì¹½¹Ñ…¥¹Ì¡-e}MQ=I¤¤‘ˆ¹É•…Ñ•=‰©•ÑMÑ½É”¡-e}MQ=I¤ì(€ôì(€É•ÑÕÉ¸É•ÅÕ•ÍÑI•ÍÕ±Ð¡É•ÅÕ•ÍÐ¤ì)ô()…Íå¹Œ™Õ¹Ñ¥½¸•Ñ=ÉÉ•…Ñ•-•ä¡‘ˆ¤ì(€±•ÐÑÉ…¹Í…Ñ¥½¸€ô‘ˆ¹ÑÉ…¹Í…Ñ¥½¸¡-e}MQ=I°€‰É•…‘½¹±äˆ¤ì(€±•Ð­•ä€ô…Ý…¥ÐÉ•ÅÕ•ÍÑI•ÍÕ±Ð¡ÑÉ…¹Í…Ñ¥½¸¹½‰©•ÑMÑ½É”¡-e}MQ=I¤¹•Ð ‰…•Ìµ´ˆ¤¤ì(€…Ý…¥ÐÑÉ…¹Í…Ñ¥½¹½¹”¡ÑÉ…¹Í…Ñ¥½¸¤ì(€¥˜€¡­•ä¤É•ÑÕÉ¸­•äì(€­•ä€ô…Ý…¥ÐÉåÁÑ¼¹ÍÕ‰Ñ±”¹•¹•É…Ñ•-•ä¡ì¹…µ”è€‰Lµ4ˆ°±•¹Ñ è€ÈÔØô°™…±Í”°l‰•¹ÉåÁÐˆ°€‰‘•ÉåÁÐ‰t¤ì(€ÑÉ…¹Í…Ñ¥½¸€ô‘ˆ¹ÑÉ…¹Í…Ñ¥½¸¡-e}MQ=I°€‰É•…‘ÝÉ¥Ñ”ˆ¤ì(€ÑÉ…¹Í…Ñ¥½¸¹½‰©•ÑMÑ½É”¡-e}MQ=I¤¹ÁÕÐ¡­•ä°€‰…•Ìµ´ˆ¤ì(€…Ý…¥ÐÑÉ…¹Í…Ñ¥½¹½¹”¡ÑÉ…¹Í…Ñ¥½¸¤ì(€É•ÑÕÉ¸­•äì)ô()™Õ¹Ñ¥½¸Á…­A…å±½…¡µ•Ñ…‘…Ñ„°Á‘™	åÑ•Ì¤ì(€½¹ÍÐ¡•…‘•È€ô¹•ÜQ•áÑ¹½‘•È ¤¹•¹½‘”¡)M=8¹ÍÑÉ¥¹¥™ä¡µ•Ñ…‘…Ñ„¤¤ì(€½¹ÍÐÁ…­•€ô¹•ÜU¥¹ÐáÉÉ…ä Ð€¬¡•…‘•È¹±•¹Ñ €¬Á‘™	åÑ•Ì¹‰åÑ•1•¹Ñ ¤ì(€¹•Ü…Ñ…Y¥•Ü¡Á…­•¹‰Õ™™•È¤¹Í•ÑU¥¹ÐÌÈ À°¡•…‘•È¹±•¹Ñ ¤ì(€Á…­•¹Í•Ð¡¡•…‘•È°€Ð¤ì(€Á…­•¹Í•Ð¡¹•ÜU¥¹ÐáÉÉ…ä¡Á‘™	åÑ•Ì¤°€Ð€¬¡•…‘•È¹±•¹Ñ ¤ì(€É•ÑÕÉ¸Á…­•ì)ô()™Õ¹Ñ¥½¸Õ¹Á…­A…å±½…¡‰Õ™™•È¤ì(€½¹ÍÐÙ¥•Ü€ô¹•ÜU¥¹ÐáÉÉ…ä¡‰Õ™™•È¤ì(€½¹ÍÐ¡•…‘•É1•¹Ñ €ô¹•Ü…Ñ…Y¥•Ü¡Ù¥•Ü¹‰Õ™™•È°Ù¥•Ü¹‰åÑ•=™™Í•Ð°Ù¥•Ü¹‰åÑ•1•¹Ñ ¤¹•ÑU¥¹ÐÌÈ À¤ì(€¥˜€¡¡•…‘•É1•¹Ñ €ð€Èñð¡•…‘•É1•¹Ñ €øÙ¥•Ü¹‰åÑ•1•¹Ñ €´€Ð¤Ñ¡É½Ü¹•ÜÉÉ½È ‰EÕ•Õ•Í…¸¥Ì½ÉÉÕÁÐ¸ˆ¤ì(€½¹ÍÐµ•Ñ…‘…Ñ„€ô)M=8¹Á…ÉÍ”¡¹•ÜQ•áÑ•½‘•È ¤¹‘•½‘”¡Ù¥•Ü¹Í±¥” Ð°€Ð€¬¡•…‘•É1•¹Ñ ¤¤¤ì(€½¹ÍÐÁ‘™	åÑ•Ì€ôÙ¥•Ü¹Í±¥” Ð€¬¡•…‘•É1•¹Ñ ¤¹‰Õ™™•Èì(€É•ÑÕÉ¸ìµ•Ñ…‘…Ñ„°Á‘™	åÑ•Ìôì)ô()•áÁ½ÉÐ±…ÍÌM…¹EÕ•Õ”ì(€½¹ÍÑÉÕÑ½È¡Á½±¥ä¤ì(€€€¥˜€ …l‰µ•µ½Éäµ½¹±äˆ°€‰•¹ÉåÁÑ•µ¥¹‘•á•‘‘ˆ‰t¹¥¹±Õ‘•Ì¡Á½±¥ä¤¤Ñ¡É½Ü¹•ÜQåÁ•ÉÉ½È ‰U¹­¹½Ý¸ÍÑ½É…”Á½±¥ä¸ˆ¤ì(€€€Ñ¡¥Ì¹Á½±¥ä€ôÁ½±¥äì(€€€Ñ¡¥Ì¹µ•µ½Éä€ô¹•Ü5…À ¤ì(€€€Ñ¡¥Ì¹‘ˆ€ô¹Õ±°ì(€€€Ñ¡¥Ì¹­•ä€ô¹Õ±°ì(€ô((€•ÐÁ•ÉÍ¥ÍÑ•¹Ð ¤ìÉ•ÑÕÉ¸Ñ¡¥Ì¹Á½±¥ä€ôôô€‰•¹ÉåÁÑ•µ¥¹‘•á•‘‘ˆˆìô((€…Íå¹Œ¥¹¥Ð ¤ì(€€€¥˜€ …Ñ¡¥Ì¹Á•ÉÍ¥ÍÑ•¹Ð¤É•ÑÕÉ¸ì(€€€Ñ¡¥Ì¹‘ˆ€ô…Ý…¥Ð½Á•¹…Ñ…‰…Í” ¤ì(€€€Ñ¡¥Ì¹­•ä€ô…Ý…¥Ð•Ñ=ÉÉ•…Ñ•-•ä¡Ñ¡¥Ì¹‘ˆ¤ì(€ô((€…Íå¹Œ•¹ÅÕ•Õ”¡ì™¥±•¹…µ”°Á‘™	±½ˆô¤ì(€€€½¹ÍÐ¥€ôÉåÁÑ¼¹É…¹‘½µUU% ¤ì(€€€½¹ÍÐÉ•…Ñ•‘Ð€ô¹•Ü…Ñ” ¤¹Ñ½%M=MÑÉ¥¹œ ¤ì(€€€½¹ÍÐÁ‘™	åÑ•Ì€ô…Ý…¥ÐÁ‘™	±½ˆ¹…ÉÉ…å	Õ™™•È ¤ì(€€€¥˜€ …Ñ¡¥Ì¹Á•ÉÍ¥ÍÑ•¹Ð¤ì(€€€€€Ñ¡¥Ì¹µ•µ½Éä¹Í•Ð¡¥°ì¥°™¥±•¹…µ”°É•…Ñ•‘Ð°Á‘™	åÑ•Ìô¤ì(€€€€€É•ÑÕÉ¸¥ì(€€€ô(€€€½¹ÍÐ¥Ø€ôÉåÁÑ¼¹•ÑI…¹‘½µY…±Õ•Ì¡¹•ÜU¥¹ÐáÉÉ…ä ÄÈ¤¤ì(€€€½¹ÍÐ±•…È€ôÁ…­A…å±½…¡ì™¥±•¹…µ”°É•…Ñ•‘Ðô°Á‘™	åÑ•Ì¤ì(€€€½¹ÍÐ¥Á¡•ÉÑ•áÐ€ô…Ý…¥ÐÉåÁÑ¼¹ÍÕ‰Ñ±”¹•¹ÉåÁÐ¡ì¹…µ”è€‰Lµ4ˆ°¥Øô°Ñ¡¥Ì¹­•ä°±•…È¤ì(€€€½¹ÍÐÑÉ…¹Í…Ñ¥½¸€ôÑ¡¥Ì¹‘ˆ¹ÑÉ…¹Í…Ñ¥½¸¡EUU}MQ=I°€‰É•…‘ÝÉ¥Ñ”ˆ¤ì(€€€ÑÉ…¹Í…Ñ¥½¸¹½‰©•ÑMÑ½É”¡EUU}MQ=I¤¹ÁÕÐ¡ì¥°É•…Ñ•‘Ð°¥Ø°¥Á¡•ÉÑ•áÐô¤ì(€€€…Ý…¥ÐÑÉ…¹Í…Ñ¥½¹½¹”¡ÑÉ…¹Í…Ñ¥½¸¤ì(€€€É•ÑÕÉ¸¥ì(€ô((€…Íå¹Œ±¥ÍÐ ¤ì(€€€¥˜€ …Ñ¡¥Ì¹Á•ÉÍ¥ÍÑ•¹Ð¤É•ÑÕÉ¸l¸¸¹Ñ¡¥Ì¹µ•µ½Éä¹Ù…±Õ•Ì ¥t¹µ…À ¡ìÁ‘™	åÑ•Ì°€¸¸¹ÍÕµµ…Éäô¤€ôøÍÕµµ…Éä¤ì(€€€½¹ÍÐÑÉ…¹Í…Ñ¥½¸€ôÑ¡¥Ì¹‘ˆ¹ÑÉ…¹Í…Ñ¥½¸¡EUU}MQ=I°€‰É•…‘½¹±äˆ¤ì(€€€½¹ÍÐÉ•½É‘Ì€ô…Ý…¥ÐÉ•ÅÕ•ÍÑI•ÍÕ±Ð¡ÑÉ…¹Í…Ñ¥½¸¹½‰©•ÑMÑ½É”¡EUU}MQ=I¤¹•Ñ±° ¤¤ì(€€€…Ý…¥ÐÑÉ…¹Í…Ñ¥½¹½¹”¡ÑÉ…¹Í…Ñ¥½¸¤ì(€€€É•ÑÕÉ¸AÉ½µ¥Í”¹…±°¡É•½É‘Ì¹µ…À¡…Íå¹ŒÉ•½É€ôøì(€€€€€½¹ÍÐ±•…È€ô…Ý…¥ÐÉåÁÑ¼¹ÍÕ‰Ñ±”¹‘•ÉåÁÐ¡ì¹…µ”è€‰Lµ4ˆ°¥ØèÉ•½É¹¥Øô°Ñ¡¥Ì¹­•ä°É•½É¹¥Á¡•ÉÑ•áÐ¤ì(€€€€€½¹ÍÐìµ•Ñ…‘…Ñ„ô€ôÕ¹Á…­A…å±½…¡±•…È¤ì(€€€€€É•ÑÕÉ¸ì¥èÉ•½É¹¥°€¸¸¹µ•Ñ…‘…Ñ„ôì(€€€ô¤¤ì(€ô((€…Íå¹ŒÉ•…¡¥¤ì(€€€¥˜€ …Ñ¡¥Ì¹Á•ÉÍ¥ÍÑ•¹Ð¤ì(€€€€€½¹ÍÐÙ…±Õ”€ôÑ¡¥Ì¹µ•µ½Éä¹•Ð¡¥¤ì(€€€€€¥˜€ …Ù…±Õ”¤É•ÑÕÉ¸¹Õ±°ì(€€€€€É•ÑÕÉ¸ì€¸¸¹Ù…±Õ”°Á‘™	±½ˆè¹•Ü	±½ˆ¡mÙ…±Õ”¹Á‘™	åÑ•Ít°ìÑåÁ”è€‰…ÁÁ±¥…Ñ¥½¸½Á‘˜ˆô¤ôì(€€€ô(€€€½¹ÍÐÑÉ…¹Í…Ñ¥½¸€ôÑ¡¥Ì¹‘ˆ¹ÑÉ…¹Í…Ñ¥½¸¡EUU}MQ=I°€‰É•…‘½¹±äˆ¤ì(€€€½¹ÍÐÉ•½É€ô…Ý…¥ÐÉ•ÅÕ•ÍÑI•ÍÕ±Ð¡ÑÉ…¹Í…Ñ¥½¸¹½‰©•ÑMÑ½É”¡EUU}MQ=I¤¹•Ð¡¥¤¤ì(€€€…Ý…¥ÐÑÉ…¹Í…Ñ¥½¹½¹”¡ÑÉ…¹Í…Ñ¥½¸¤ì(€€€¥˜€ …É•½É¤É•ÑÕÉ¸¹Õ±°ì(€€€½¹ÍÐ±•…È€ô…Ý…¥ÐÉåÁÑ¼¹ÍÕ‰Ñ±”¹‘•ÉåÁÐ¡ì¹…µ”è€‰Lµ4ˆ°¥ØèÉ•½É¹¥Øô°Ñ¡¥Ì¹­•ä°É•½É¹¥Á¡•ÉÑ•áÐ¤ì(€€€½¹ÍÐìµ•Ñ…‘…Ñ„°Á‘™	åÑ•Ìô€ôÕ¹Á…­A…å±½…¡±•…È¤ì(€€€É•ÑÕÉ¸ì¥°€¸¸¹µ•Ñ…‘…Ñ„°Á‘™	±½ˆè¹•Ü	±½ˆ¡mÁ‘™	åÑ•Ít°ìÑåÁ”è€‰…ÁÁ±¥…Ñ¥½¸½Á‘˜ˆô¤ôì(€ô((€…Íå¹ŒÉ•µ½Ù”¡¥¤ì(€€€¥˜€ …Ñ¡¥Ì¹Á•ÉÍ¥ÍÑ•¹Ð¤É•ÑÕÉ¸Ñ¡¥Ì¹µ•µ½Éä¹‘•±•Ñ”¡¥¤ì(€€€½¹ÍÐÑÉ…¹Í…Ñ¥½¸€ôÑ¡¥Ì¹‘ˆ¹ÑÉ…¹Í…Ñ¥½¸¡EUU}MQ=I°€‰É•…‘ÝÉ¥Ñ”ˆ¤ì(€€€ÑÉ…¹Í…Ñ¥½¸¹½‰©•ÑMÑ½É”¡EUU}MQ=I¤¹‘•±•Ñ”¡¥¤ì(€€€…Ý…¥ÐÑÉ…¹Í…Ñ¥½¹½¹”¡ÑÉ…¹Í…Ñ¥½¸¤ì(€€€É•ÑÕÉ¸ÑÉÕ”ì(€ô)ô
+const DB_NAME = "scan-document-poc-v1";
+const DB_VERSION = 1;
+const QUEUE_STORE = "encrypted-scans";
+const KEY_STORE = "device-key";
+
+function requestResult(request) {
+  return new Promise((resolve, reject) => {
+    request.onsuccess = () => resolve(request.result);
+    request.onerror = () => reject(request.error);
+  });
+}
+
+function transactionDone(transaction) {
+  return new Promise((resolve, reject) => {
+    transaction.oncomplete = () => resolve();
+    transaction.onerror = () => reject(transaction.error);
+    transaction.onabort = () => reject(transaction.error || new Error("Storage transaction aborted."));
+  });
+}
+
+async function openDatabase() {
+  const request = indexedDB.open(DB_NAME, DB_VERSION);
+  request.onupgradeneeded = () => {
+    const db = request.result;
+    if (!db.objectStoreNames.contains(QUEUE_STORE)) db.createObjectStore(QUEUE_STORE, { keyPath: "id" });
+    if (!db.objectStoreNames.contains(KEY_STORE)) db.createObjectStore(KEY_STORE);
+  };
+  return requestResult(request);
+}
+
+async function getOrCreateKey(db) {
+  let transaction = db.transaction(KEY_STORE, "readonly");
+  let key = await requestResult(transaction.objectStore(KEY_STORE).get("aes-gcm"));
+  await transactionDone(transaction);
+  if (key) return key;
+  key = await crypto.subtle.generateKey({ name: "AES-GCM", length: 256 }, false, ["encrypt", "decrypt"]);
+  transaction = db.transaction(KEY_STORE, "readwrite");
+  transaction.objectStore(KEY_STORE).put(key, "aes-gcm");
+  await transactionDone(transaction);
+  return key;
+}
+
+function packPayload(metadata, pdfBytes) {
+  const header = new TextEncoder().encode(JSON.stringify(metadata));
+  const packed = new Uint8Array(4 + header.length + pdfBytes.byteLength);
+  new DataView(packed.buffer).setUint32(0, header.length);
+  packed.set(header, 4);
+  packed.set(new Uint8Array(pdfBytes), 4 + header.length);
+  return packed;
+}
+
+function unpackPayload(buffer) {
+  const view = new Uint8Array(buffer);
+  const headerLength = new DataView(view.buffer, view.byteOffset, view.byteLength).getUint32(0);
+  if (headerLength < 2 || headerLength > view.byteLength - 4) throw new Error("Queued scan is corrupt.");
+  const metadata = JSON.parse(new TextDecoder().decode(view.slice(4, 4 + headerLength)));
+  const pdfBytes = view.slice(4 + headerLength).buffer;
+  return { metadata, pdfBytes };
+}
+
+export class ScanQueue {
+  constructor(policy) {
+    if (!["memory-only", "encrypted-indexeddb"].includes(policy)) throw new TypeError("Unknown storage policy.");
+    this.policy = policy;
+    this.memory = new Map();
+    this.db = null;
+    this.key = null;
+  }
+
+  get persistent() { return this.policy === "encrypted-indexeddb"; }
+
+  async init() {
+    if (!this.persistent) return;
+    this.db = await openDatabase();
+    this.key = await getOrCreateKey(this.db);
+  }
+
+  async enqueue({ filename, pdfBlob }) {
+    const id = crypto.randomUUID();
+    const createdAt = new Date().toISOString();
+    const pdfBytes = await pdfBlob.arrayBuffer();
+    if (!this.persistent) {
+      this.memory.set(id, { id, filename, createdAt, pdfBytes });
+      return id;
+    }
+    const iv = crypto.getRandomValues(new Uint8Array(12));
+    const clear = packPayload({ filename, createdAt }, pdfBytes);
+    const ciphertext = await crypto.subtle.encrypt({ name: "AES-GCM", iv }, this.key, clear);
+    const transaction = this.db.transaction(QUEUE_STORE, "readwrite");
+    transaction.objectStore(QUEUE_STORE).put({ id, createdAt, iv, ciphertext });
+    await transactionDone(transaction);
+    return id;
+  }
+
+  async list() {
+    if (!this.persistent) return [...this.memory.values()].map(({ pdfBytes, ...summary }) => summary);
+    const transaction = this.db.transaction(QUEUE_STORE, "readonly");
+    const records = await requestResult(transaction.objectStore(QUEUE_STORE).getAll());
+    await transactionDone(transaction);
+    return Promise.all(records.map(async record => {
+      const clear = await crypto.subtle.decrypt({ name: "AES-GCM", iv: record.iv }, this.key, record.ciphertext);
+      const { metadata } = unpackPayload(clear);
+      return { id: record.id, ...metadata };
+    }));
+  }
+
+  async read(id) {
+    if (!this.persistent) {
+      const value = this.memory.get(id);
+      if (!value) return null;
+      return { ...value, pdfBlob: new Blob([value.pdfBytes], { type: "application/pdf" }) };
+    }
+    const transaction = this.db.transaction(QUEUE_STORE, "readonly");
+    const record = await requestResult(transaction.objectStore(QUEUE_STORE).get(id));
+    await transactionDone(transaction);
+    if (!record) return null;
+    const clear = await crypto.subtle.decrypt({ name: "AES-GCM", iv: record.iv }, this.key, record.ciphertext);
+    const { metadata, pdfBytes } = unpackPayload(clear);
+    return { id, ...metadata, pdfBlob: new Blob([pdfBytes], { type: "application/pdf" }) };
+  }
+
+  async remove(id) {
+    if (!this.persistent) return this.memory.delete(id);
+    const transaction = this.db.transaction(QUEUE_STORE, "readwrite");
+    transaction.objectStore(QUEUE_STORE).delete(id);
+    await transactionDone(transaction);
+    return true;
+  }
+}

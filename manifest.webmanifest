@@ -1,1 +1,10 @@
-¨¥yÛhr·šµë-­æ¦}Ó©z¶­Š‰ç¢Ú^®h­µçEj)^vÚ­æ­zËky©Ÿtê^­«b¢yè¶—«š+myÑZŠW¶‡+y«^²ÚŞjgİ:—«jØ¨z-¥êæŠÛ^uì(€€‰¹…µ”ˆè€‰M…¸½Õµ•¹ĞAÉ½½˜½˜½¹•ÁĞˆ°(€€‰Í¡½ÉÑ}¹…µ”ˆè€‰M…¸A½ˆ°(€€‰ÍÑ…ÉÑ}ÕÉ°ˆè€ˆ¸¼ˆ°(€€‰Í½Á”ˆè€ˆ¸¼ˆ°(€€‰‘¥ÍÁ±…äˆè€‰ÍÑ…¹‘…±½¹”ˆ°(€€‰‰…­É½Õ¹‘}½±½Èˆè€ˆ˜İ™…™Œˆ°(€€‰Ñ¡•µ•}½±½Èˆè€ˆŒÄÈÍˆØÔˆ°(€€‰‘•ÍÉ¥ÁÑ¥½¸ˆè€‰Õµµäµ‘…Ñ„ÁÉ½½˜½˜½¹•ÁĞ™½È±¥Ù”…µ•É„Í…¹¹¥¹œ…¹…ÁÁÉ½Ù•=¹•É¥Ù”ÕÁ±½…¸ˆ)ô(
+{
+  "name": "Scan Document Proof of Concept",
+  "short_name": "Scan PoC",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f7fafc",
+  "theme_color": "#123b65",
+  "description": "Dummy-data proof of concept for live camera scanning and approved OneDrive upload."
+}

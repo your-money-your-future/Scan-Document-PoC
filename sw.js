@@ -1,1 +1,27 @@
-¨¥yÛhr·šµë-­æ¦}Ó©z¶­Š‰ç¢Ú^®h­µçEj)^vÚ­æ­zËky©Ÿtê^­«b¢yè¶—«š+myÑZŠW¶‡+y«^²ÚŞjgİ:—«jØ¨z-¥êæŠÛ^u½¹ÍĞ!€ô€‰Í…¸µ‘½Õµ•¹ĞµÁ½ŒµÍ¡•±°µØÄˆì)½¹ÍĞM!10€ôl(€€ˆ¸¼ˆ°€ˆ¸½¥¹‘•à¹¡Ñµ°ˆ°€ˆ¸½ÍÑå±•Ì¹ÍÌˆ°€ˆ¸½µ…¹¥™•ÍĞ¹İ•‰µ…¹¥™•ÍĞˆ°€ˆ¸½½¹™¥œ¹©Ìˆ°(€€ˆ¸½Ù•¹‘½È½Á‘˜µ±¥ˆ¹µ¥¸¹©Ìˆ°€ˆ¸½ÍÉŒ½…ÁÀ¹µ©Ìˆ°€ˆ¸½ÍÉŒ½…ÕÑ ¹µ©Ìˆ°€ˆ¸½ÍÉŒ½½É”¹µ©Ìˆ°(€€ˆ¸½ÍÉŒ½Á‘˜¹µ©Ìˆ°€ˆ¸½ÍÉŒ½ÅÕ•Õ”¹µ©Ìˆ°€ˆ¸½Ñ•µÁ±…Ñ•Ì½‘Õµµäµ‰±…¹¬µ™½É´¹Á‘˜ˆ)tì()Í•±˜¹…‘‘Ù•¹Ñ1¥ÍÑ•¹•È ‰¥¹ÍÑ…±°ˆ°•Ù•¹Ğ€ôøì(€•Ù•¹Ğ¹İ…¥ÑU¹Ñ¥°¡…¡•Ì¹½Á•¸¡!¤¹Ñ¡•¸¡…¡”€ôø…¡”¹…‘‘±°¡M!10¤¤¹Ñ¡•¸  ¤€ôøÍ•±˜¹Í­¥Á]…¥Ñ¥¹œ ¤¤¤ì)ô¤ì)Í•±˜¹…‘‘Ù•¹Ñ1¥ÍÑ•¹•È ‰…Ñ¥Ù…Ñ”ˆ°•Ù•¹Ğ€ôøì(€•Ù•¹Ğ¹İ…¥ÑU¹Ñ¥°¡…¡•Ì¹­•åÌ ¤¹Ñ¡•¸¡­•åÌ€ôøAÉ½µ¥Í”¹…±°¡­•åÌ¹™¥±Ñ•È¡­•ä€ôø­•ä€„ôô!¤¹µ…À¡­•ä€ôø…¡•Ì¹‘•±•Ñ”¡­•ä¤¤¤¤¹Ñ¡•¸  ¤€ôøÍ•±˜¹±¥•¹ÑÌ¹±…¥´ ¤¤¤ì)ô¤ì)Í•±˜¹…‘‘Ù•¹Ñ1¥ÍÑ•¹•È ‰™•Ñ ˆ°•Ù•¹Ğ€ôøì(€¥˜€¡•Ù•¹Ğ¹É•ÅÕ•ÍĞ¹µ•Ñ¡½€„ôô€‰Pˆñğ¹•ÜUI0¡•Ù•¹Ğ¹É•ÅÕ•ÍĞ¹ÕÉ°¤¹½É¥¥¸€„ôôÍ•±˜¹±½…Ñ¥½¸¹½É¥¥¸¤É•ÑÕÉ¸ì(€¥˜€¡¹•ÜUI0¡•Ù•¹Ğ¹É•ÅÕ•ÍĞ¹ÕÉ°¤¹Á…Ñ¡¹…µ”¹•¹‘Í]¥Ñ  ˆ½½¹™¥œ¹©Ìˆ¤¤ì(€€€•Ù•¹Ğ¹É•ÍÁ½¹‘]¥Ñ ¡™•Ñ ¡•Ù•¹Ğ¹É•ÅÕ•ÍĞ¤¹Ñ¡•¸¡É•ÍÁ½¹Í”€ôøì(€€€€€¥˜€¡É•ÍÁ½¹Í”¹½¬¤…¡•Ì¹½Á•¸¡!¤¹Ñ¡•¸¡…¡”€ôø…¡”¹ÁÕĞ¡•Ù•¹Ğ¹É•ÅÕ•ÍĞ°É•ÍÁ½¹Í”¹±½¹” ¤¤¤ì(€€€€€É•ÑÕÉ¸É•ÍÁ½¹Í”ì(€€€ô¤¹…Ñ   ¤€ôø…¡•Ì¹µ…Ñ ¡•Ù•¹Ğ¹É•ÅÕ•ÍĞ¤¤¤ì(€€€É•ÑÕÉ¸ì(€ô(€•Ù•¹Ğ¹É•ÍÁ½¹‘]¥Ñ ¡…¡•Ì¹µ…Ñ ¡•Ù•¹Ğ¹É•ÅÕ•ÍĞ¤¹Ñ¡•¸¡…¡•€ôø…¡•ñğ™•Ñ ¡•Ù•¹Ğ¹É•ÅÕ•ÍĞ¤¹Ñ¡•¸¡É•ÍÁ½¹Í”€ôøì(€€€¥˜€¡É•ÍÁ½¹Í”¹½¬¤…¡•Ì¹½Á•¸¡!¤¹Ñ¡•¸¡…¡”€ôø…¡”¹ÁÕĞ¡•Ù•¹Ğ¹É•ÅÕ•ÍĞ°É•ÍÁ½¹Í”¹±½¹” ¤¤¤ì(€€€É•ÑÕÉ¸É•ÍÁ½¹Í”ì(€ô¤¤¤ì)ô¤ì(
+const CACHE = "scan-document-poc-shell-v1";
+const SHELL = [
+  "./", "./index.html", "./styles.css", "./manifest.webmanifest", "./config.js",
+  "./vendor/pdf-lib.min.js", "./src/app.mjs", "./src/auth.mjs", "./src/core.mjs",
+  "./src/pdf.mjs", "./src/queue.mjs", "./templates/dummy-blank-form.pdf"
+];
+
+self.addEventListener("install", event => {
+  event.waitUntil(caches.open(CACHE).then(cache => cache.addAll(SHELL)).then(() => self.skipWaiting()));
+});
+self.addEventListener("activate", event => {
+  event.waitUntil(caches.keys().then(keys => Promise.all(keys.filter(key => key !== CACHE).map(key => caches.delete(key)))).then(() => self.clients.claim()));
+});
+self.addEventListener("fetch", event => {
+  if (event.request.method !== "GET" || new URL(event.request.url).origin !== self.location.origin) return;
+  if (new URL(event.request.url).pathname.endsWith("/config.js")) {
+    event.respondWith(fetch(event.request).then(response => {
+      if (response.ok) caches.open(CACHE).then(cache => cache.put(event.request, response.clone()));
+      return response;
+    }).catch(() => caches.match(event.request)));
+    return;
+  }
+  event.respondWith(caches.match(event.request).then(cached => cached || fetch(event.request).then(response => {
+    if (response.ok) caches.open(CACHE).then(cache => cache.put(event.request, response.clone()));
+    return response;
+  })));
+});

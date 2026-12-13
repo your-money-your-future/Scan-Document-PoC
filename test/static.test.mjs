@@ -1,1 +1,35 @@
-¨¥yÛhr·šµë-­æ¦}Ó©z¶­Š‰ç¢Ú^®h­µçEj)^vÚ­æ­zËky©Ÿtê^­«b¢yè¶—«š+myÑZŠW¶‡+y«^²ÚÞjgÝ:—«jØ¨žz-¥êæŠÛ^u¥µÁ½ÉÐÑ•ÍÐ™É½´€‰¹½‘”éÑ•ÍÐˆì)¥µÁ½ÉÐ…ÍÍ•ÉÐ™É½´€‰¹½‘”é…ÍÍ•ÉÐ½ÍÑÉ¥Ðˆì)¥µÁ½ÉÐìÉ•…‘¥±”ô™É½´€‰¹½‘”é™Ì½ÁÉ½µ¥Í•Ìˆì()½¹ÍÐÉ•…€ôÁ…Ñ €ôøÉ•…‘¥±”¡¹•ÜUI0¡€¸¸¼‘íÁ…Ñ¡õ€°¥µÁ½ÉÐ¹µ•Ñ„¹ÕÉ°¤°€‰ÕÑ˜àˆ¤ì()Ñ•ÍÐ ‰U$¡…Ì„±¥Ù”…µ•É„‰ÕÐ¹¼™¥±”Á¥­•È½È‘½Ý¹±½…Ý½É­™±½Üˆ°…Íå¹Œ€ ¤€ôøì(€½¹ÍÐm¡Ñµ°°…ÁÁt€ô…Ý…¥ÐAÉ½µ¥Í”¹…±°¡mÉ•… ‰¥¹‘•à¹¡Ñµ°ˆ¤°É•… ‰ÍÉŒ½…ÁÀ¹µ©Ìˆ¥t¤ì(€…ÍÍ•ÉÐ¹µ…Ñ ¡…ÁÀ°€½•ÑUÍ•É5•‘¥„¼¤ì(€…ÍÍ•ÉÐ¹µ…Ñ ¡…ÁÀ°€½™…¥¹5½‘”èqì¥‘•…°è€‰•¹Ù¥É½¹µ•¹Ðˆqô¼¤ì(€…ÍÍ•ÉÐ¹‘½•Í9½Ñ5…Ñ ¡¡Ñµ°°€½ÑåÁ”õlˆu™¥±•lˆt½¤¤ì(€…ÍÍ•ÉÐ¹‘½•Í9½Ñ5…Ñ ¡€‘í¡Ñµ±õq¸‘í…ÁÁõ€°€½p¹‘½Ý¹±½…‘qÌ¨õñÍ¡½ÝM…Ù•¥±•A¥­•ÉñÍ¡½Ý=Á•¹¥±•A¥­•È¼¤ì)ô¤ì()Ñ•ÍÐ ‰‘½‰”µÍÑå±”Í•¹µ„µ½ÁäÕÍ•Ì™•…ÑÕÉ”µ¡•­•¹…Ñ¥Ù”AÍ¡…É¥¹œˆ°…Íå¹Œ€ ¤€ôøì(€½¹ÍÐm¡Ñµ°°…ÁÁt€ô…Ý…¥ÐAÉ½µ¥Í”¹…±°¡mÉ•… ‰¥¹‘•à¹¡Ñµ°ˆ¤°É•… ‰ÍÉŒ½…ÁÀ¹µ©Ìˆ¥t¤ì(€…ÍÍ•ÉÐ¹µ…Ñ ¡¡Ñµ°°€½¥ô‰Í•¹µ½Áäˆ¼¤ì(€…ÍÍ•ÉÐ¹µ…Ñ ¡…ÁÀ°€½¹…Ù¥…Ñ½Ép¹…¹M¡…É•pýp¹p¡qì™¥±•Ìèqm™¥±•qtqõp¤¼¤ì(€…ÍÍ•ÉÐ¹µ…Ñ ¡…ÁÀ°€½¹…Ù¥…Ñ½Ép¹Í¡…É•p¡qì™¥±•Ìèqm™¥±•qt¼¤ì(€…ÍÍ•ÉÐ¹µ…Ñ ¡…ÁÀ°€½M•¹ÐÑ¼Ñ¡”Á¡½¹—ŠeÌÍ¡…É”Í¡••Ð¼¤ì)ô¤ì()Ñ•ÍÐ ‰Í•ÉÙ¥”Ý½É­•È…¡•ÌÑ¡”Íå¹Ñ¡•Ñ¥Œ‰±…¹¬Ñ•µÁ±…Ñ”…¹±½…°…ÁÀÍ¡•±°ˆ°…Íå¹Œ€ ¤€ôøì(€½¹ÍÐÝ½É­•È€ô…Ý…¥ÐÉ•… ‰ÍÜ¹©Ìˆ¤ì(€…ÍÍ•ÉÐ¹µ…Ñ ¡Ý½É­•È°€½Ñ•µÁ±…Ñ•Íp½‘Õµµäµ‰±…¹¬µ™½Éµp¹Á‘˜¼¤ì(€…ÍÍ•ÉÐ¹µ…Ñ ¡Ý½É­•È°€½Ù•¹‘½Ép½Á‘˜µ±¥‰p¹µ¥¹p¹©Ì¼¤ì(€…ÍÍ•ÉÐ¹‘½•Í9½Ñ5…Ñ ¡Ý½É­•È°€½É…Á¡p¹µ¥É½Í½™Ññ±½¥¹p¹µ¥É½Í½™Ð¼¤ì)ô¤ì()Ñ•ÍÐ ‰Í…™”‘•™…Õ±ÑÌ±½¬ÕÁ±½……¹‘¥Í…‰±”Á•ÉÍ¥ÍÑ•¹ÐÍÑ½É…”ˆ°…Íå¹Œ€ ¤€ôøì(€½¹ÍÐ½¹™¥œ€ô…Ý…¥ÐÉ•… ‰½¹™¥œ¹©Ìˆ¤ì(€…ÍÍ•ÉÐ¹µ…Ñ ¡½¹™¥œ°€½Ñ…É•ÑAÉ½•ÍÍ½Èè€‰U9=9%I5ˆ¼¤ì(€…ÍÍ•ÉÐ¹µ…Ñ ¡½¹™¥œ°€½ÍÑ½É…•A½±¥äè€‰µ•µ½Éäµ½¹±äˆ¼¤ì(€…ÍÍ•ÉÐ¹µ…Ñ ¡½¹™¥œ°€½Ñ•¹…¹Ñ%è€ˆˆ¼¤ì)ô¤ì
+import test from "node:test";
+import assert from "node:assert/strict";
+import { readFile } from "node:fs/promises";
+
+const read = path => readFile(new URL(`../${path}`, import.meta.url), "utf8");
+
+test("UI has a live camera but no file picker or download workflow", async () => {
+  const [html, app] = await Promise.all([read("index.html"), read("src/app.mjs")]);
+  assert.match(app, /getUserMedia/);
+  assert.match(app, /facingMode: \{ ideal: "environment" \}/);
+  assert.doesNotMatch(html, /type=["']file["']/i);
+  assert.doesNotMatch(`${html}\n${app}`, /\.download\s*=|showSaveFilePicker|showOpenFilePicker/);
+});
+
+test("Adobe-style send-a-copy uses feature-checked native PDF sharing", async () => {
+  const [html, app] = await Promise.all([read("index.html"), read("src/app.mjs")]);
+  assert.match(html, /id="send-copy"/);
+  assert.match(app, /navigator\.canShare\?\.\(\{ files: \[file\] \}\)/);
+  assert.match(app, /navigator\.share\(\{ files: \[file\]/);
+  assert.match(app, /Sent to the phoneâ€™s share sheet/);
+});
+
+test("service worker caches the synthetic blank template and local app shell", async () => {
+  const worker = await read("sw.js");
+  assert.match(worker, /templates\/dummy-blank-form\.pdf/);
+  assert.match(worker, /vendor\/pdf-lib\.min\.js/);
+  assert.doesNotMatch(worker, /graph\.microsoft|login\.microsoft/);
+});
+
+test("safe defaults lock upload and disable persistent storage", async () => {
+  const config = await read("config.js");
+  assert.match(config, /targetProcessor: "UNCONFIRMED"/);
+  assert.match(config, /storagePolicy: "memory-only"/);
+  assert.match(config, /tenantId: ""/);
+});

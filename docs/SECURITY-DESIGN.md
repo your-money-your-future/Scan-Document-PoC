@@ -1,1 +1,42 @@
-¨¥yÛhr·šµë-­æ¦}Ó©z¶­Š‰ç¢Ú^®h­µçEj)^vÚ­æ­zËky©Ÿtê^­«b¢yè¶—«š+myÑZŠW¶‡+y«^²ÚŞjgİ:—«jØ¨z-¥êæŠÛ^tŒM•ÕÉ¥Ñä…¹ÁÉ¥Ù…ä‘•Í¥¸((ŒŒ…Ñ„™±½Ü((Ä¸Må¹Ñ¡•Ñ¥Œµ•Ñ…‘…Ñ„ÍÑ…åÌ¥¸=4µ•µ½Éä¸(È¸•ÑUÍ•É5•‘¥…€ÍÕÁÁ±¥•Ì„±¥Ù”‰É½İÍ•È…µ•É„ÍÑÉ•…´ì™É…µ•Ì…É”½Á¥•Ñ¼…¸¥¸µµ•µ½Éä…¹Ù…Ì…¹)A	±½‰€¸(Ì¸Á‘˜µ±¥ˆÉ•…Ñ•Ì„A	±½‰€¥¸µ‰É½İÍ•È¸(Ğ¸]¥Ñ …¸…•ÍÌÑ½­•¸¡•±¥¸µ•µ½Éä°Ñ¡”‰É½İÍ•È¡•­ÌÑ¡”™¥á•…ÁÁÉ½Ù•™½±‘•ÈÁ…Ñ °É•…Ñ•Ì„™…¥°µ½¸µ½¹™±¥ĞÕÁ±½…Í•ÍÍ¥½¸°Ñ¡•¸Í•¹‘ÌÑ¡”AÑ¼Ñ¡”5¥É½Í½™Ğµ¥ÍÍÕ•ÕÁ±½…UI0¸(Ô¸Q¡”…ÁÀ‘¥ÍÁ±…åÌ€¨©M…Ù•Ñ¼=¹•É¥Ù”¨¨½¹±äİ¡•¸Ñ¡”™¥¹…°É•ÍÁ½¹Í”¥¹±Õ‘•Ì…¸¥Ñ•´%…¹Ñ¡”•á…ĞÉ•ÅÕ•ÍÑ•¹…µ”¸()Q¡•É”¥Ì¹¼…ÁÀÍ•ÉÙ•È°…¹…±åÑ¥Ì•¹‘Á½¥¹Ğ°É•µ½Ñ”Ñ•µÁ±…Ñ”™•Ñ °™¥±”¥¹ÁÕĞ°‘½İ¹±½…±¥¹¬°™¥±•ÍåÍÑ•´A$½ÈA¡½Ñ½ÌA$¸Q¡”½ÁÑ¥½¹…°€¨©M•¹„½Áä¨¨Á…Ñ ¥ÌÑ¡”Í½±”]•ˆM¡…É”…±°è…™Ñ•È„ÕÍ•È‰ÕÑÑ½¸ÁÉ•ÍÌ°¥ĞÁ…ÍÍ•ÌÑ¡”½µÁ±•Ñ•AÑ¼Ñ¡”Á¡½¹”Ì¹…Ñ¥Ù”Í¡…É”Í¡••Ğ¸Q¡…ĞÁ…Ñ µ…ä•áÁ½Í”¹½¸µ=¹•É¥Ù”Ñ…É•ÑÌ…¹…¹¹½ĞÁÉ½Ù”Ñ¡”É••¥Ù¥¹œ…ÁÀ½µÁ±•Ñ•„Í…Ù”¸%Ğ¥Ì„½¹Ù•¹¥•¹”Á…Ñ °¹½Ğ•ÅÕ¥Ù…±•¹ĞÑ¼Ñ¡”½¹™¥Éµ•É…Á ÕÁ±½…Á…Ñ ¸((ŒŒQÉÕÍĞ‰½Õ¹‘…É¥•Ì((´ÁÀÍ¡•±°½É¥¥¸èµÕÍĞ‰”„‘•‘¥…Ñ•!QQAL½É¥¥¸°¹½ĞÑ¡”ÕÉÉ•¹ĞÁÉ½•ÍÍ½È½É¥¥¸¸%ÑÌÍ•ÉÙ¥”İ½É­•ÈÍ½Á”…¹%¹‘•á•‘…É”Ñ¡•É•™½É”¥Í½±…Ñ•¸(´¹ÑÉ„%è…ÕÑ¡•¹Ñ¥…Ñ•ÌÑ¡”ÍÑ…™˜µ•µ‰•ÈÑ¡É½Õ …ÕÑ¡½É¥é…Ñ¥½¸½‘”€¬A-¸	É½İÍ•È…ÁÁÌµÕÍĞ¹•Ù•È½¹Ñ…¥¸„±¥•¹ĞÍ•É•Ğ¸(´5¥É½Í½™ĞÉ…Á €¼=¹•É¥Ù”èÉ••¥Ù•ÌÑ¡”AÕ¹‘•È‘•±•…Ñ•ÕÍ•È…ÕÑ¡½É¥Ñä¸Q•¹…¹ĞÁ½±¥ä‘•Ñ•Éµ¥¹•Ìİ¡•Ñ¡•ÈÑ¡”‰É½İÍ•È½…ÁÀ¥Ì…•ÁÑ•¸(´•Ù¥”‰É½İÍ•ÈÍÑ½É…”è½ÁÑ¥½¹…°…¹Õ¹ÑÉÕÍÑ•Õ¹Ñ¥°½É…¹¥é…Ñ¥½¸Á½±¥ä•áÁ±¥¥Ñ±äÁ•Éµ¥ÑÌ¥Ğ¸((ŒŒMÑ½É…”µ½‘•Ì()µ•µ½Éäµ½¹±å€¥ÌÑ¡”‘•™…Õ±Ğ…¹Í…™•ÍĞÕ¹…ÁÁÉ½Ù•Á½ÍÑÕÉ”¸EÕ•Õ•‰±½‰Ì±¥Ù”¥¸„)…Ù…MÉ¥ÁĞ5…Á€°Í¼¹…Ù¥…Ñ¥½¸°ÁÉ½•ÍÌ•Ù¥Ñ¥½¸½È±½Í¥¹œ…¸‘•ÍÑÉ½äÑ¡•´¸()•¹ÉåÁÑ•µ¥¹‘•á•‘‘‰€ÍÑ½É•Ì½¹”¹½¸µ•áÑÉ…Ñ…‰±”Lµ4­•ä…Ì„ÍÑÉÕÑÕÉ•µ±½¹•ÉåÁÑ½-•å€¸… É•½É•ÑÌ„É…¹‘½´€äØµ‰¥Ğ%X¸¥±•¹…µ”°Ñ¥µ•ÍÑ…µÀ…¹A‰åÑ•Ì…É”•¹ÉåÁÑ•Ñ½•Ñ¡•ÈìÑ¡”±•…ÈÉ•½É½¹Ñ…¥¹Ì½¹±ä„É…¹‘½´UU%°É•…Ñ¥½¸Ñ¥µ”°%X…¹¥Á¡•ÉÑ•áĞ¸%ĞÁÉ•Ù•¹ÑÌ…ÍÕ…°Á±…¥¹Ñ•áĞ¥¹ÍÁ•Ñ¥½¸‰ÕĞ…¹¹½ĞÉ•Í¥ÍĞÍ…µ”µ½É¥¥¸ÍÉ¥ÁĞ•á•ÕÑ¥½¸½È„½µÁÉ½µ¥Í•‘•Ù¥”½Í•ÍÍ¥½¸¸()9¼Í•ÉÙ¥”µİ½É­•È‰…­É½Õ¹Íå¹Œ¥ÌÉ•¥ÍÑ•É•¸ÍÑ…™˜µ•µ‰•ÈµÕÍĞÉ•½Á•¸°É•ÍÑ½É”½¹¹•Ñ¥Ù¥Ñä°Í¥¸¥¸…¹É•ÑÉä¸•±•Ñ¥½¸½ÕÉÌ½¹±ä…™Ñ•È…¸•á…ĞÍÕ•ÍÍ™Õ°=¹•É¥Ù”É•ÍÁ½¹Í”¸((ŒŒUÁ±½…½±±¥Í¥½¸¡…¹‘±¥¹œ((´á…ĞµÁ…Ñ PÁÉ•Ù•¹ÑÌ½É‘¥¹…Éä…¥‘•¹Ñ…°É•Á±…•µ•¹Ğ¸(´UÁ±½…µÍ•ÍÍ¥½¸É•…Ñ¥½¸É•ÅÕ•ÍÑÌµ¥É½Í½™Ğ¹É…Á ¹½¹™±¥Ñ	•¡…Ù¥½Èè™…¥±€¸(´€ĞÀå€½¹…µ•±É•…‘åá¥ÍÑÍ€¥Ì‘¥ÍÁ±…å•…Ì„‘ÕÁ±¥…Ñ”ìÑ¡”±¥•¹Ğ¹•¥Ñ¡•ÈÉ•Á±…•Ì¹½ÈÉ•¹…µ•Ì¸(´¹•Ñİ½É¬±½ÍÌ‘ÕÉ¥¹œÑ¡”™¥¹…°AUP¥Ì…µ‰¥Õ½ÕÌ¸Q¡”±¥•¹Ğ‘½•Ì¹½Ğ…±°¥ĞÍÕ•ÍÌ…¹‘½•Ì¹½Ğ‰±¥¹‘±ä…ÕÑ¼µÉ•ÑÉä°‰•…ÕÍ”Ñ¡”Í•ÉÙ•Èµ¥¡Ğ…±É•…‘ä¡…Ù”½µµ¥ÑÑ•Ñ¡”‰åÑ•Ì¸(´½¹ÕÉÉ•¹Ğµ‘•Ù¥”…Ñ½µ¥¥Ñä…¹±½ÍĞµÉ•ÍÁ½¹Í”É•½¹¥±¥…Ñ¥½¸…É”Ñ•¹…¹ĞÑ•ÍĞ¥Ñ•µÌì5¥É½Í½™ÓŠeÌÁÕ‰±¥Œµ•Ñ¡½Á…”‘½•Ì¹½ĞÁÉ½Ù¥‘”„½µÁ±•Ñ”™½Éµ…°½¹ÕÉÉ•¹ä½¹ÑÉ…Ğ¸((ŒŒ½¹Ñ•¹ĞM•ÕÉ¥ÑäA½±¥ä()Q¡”Á…”‰±½­Ì…É‰¥ÑÉ…ÉäÍÉ¥ÁÑÌ°™É…µ•Ì°½‰©•ÑÌ°‰…Í”UI1Ì°™½É´ÍÕ‰µ¥ÍÍ¥½¹Ì°µ¥É½Á¡½¹”…¹Õ¹É•±…Ñ•‘•Ù¥”…Á…‰¥±¥Ñ¥•Ì¸½¹¹•Ñ¥½¹Ì…É”É•ÍÑÉ¥Ñ•Ñ¼Í…µ”µ½É¥¥¸°5¥É½Í½™ĞÍ¥¸µ¥¸°É…Á …¹5¥É½Í½™ĞÕÁ±½…¡½ÍÑÌ¸Q•¹…¹ĞÑ•ÍÑ¥¹œµÕÍĞ…ÁÑÕÉ”Ñ¡”É•…°ÕÁ±½…¡½ÍĞì¹…ÉÉ½ÜÑ¡”İ¥±‘…É±¥ÍĞ¥˜Ñ¡”Ñ•¹…¹ĞÁÉ½Ù¥‘•ÌÍÑ…‰±”¡½ÍÑ¹…µ•Ì¸((ŒŒ%¹Ñ•É…Ñ¥½¸½¹ÍÑÉ…¥¹ÑÌ()9•Ù•ÈÁ±…”„Á•ÉÍ¥ÍÑ•¹ĞÍ…¸ÅÕ•Õ”½¸Ñ¡”•á¥ÍÑ¥¹œU¹¥Ñ•½ÌAÉ½•ÍÍ½È¥Ñ!ÕˆA…•Ì½É¥¥¸¸%˜…ÁÁÉ½Ù•±…Ñ•È°‘•Á±½äÑ¡¥Ìµ½‘Õ±”Õ¹‘•È„‘•‘¥…Ñ•É•Ù¥•İ•½É¥¥¸½ÈÉ•Ñ…¥¸µ•µ½Éäµ½¹±äµ½‘”¸¼¹½Ğ¥µÁ½ÉĞÉ•…°™½ÉµÌ½Èµ•µ‰•Èµ…ÁÁ¥¹ÌÕ¹Ñ¥°Ñ¡”Ñ…É•ĞÁÉ½•ÍÍ½È¥Ì½¹™¥Éµ•¸
+# Security and privacy design
+
+## Data flow
+
+1. Synthetic metadata stays in DOM memory.
+2. `getUserMedia` supplies a live browser camera stream; frames are copied to an in-memory canvas and JPEG `Blob`.
+3. pdf-lib creates a PDF `Blob` in-browser.
+4. With an access token held in memory, the browser checks the fixed approved folder path, creates a fail-on-conflict upload session, then sends the PDF to the Microsoft-issued upload URL.
+5. The app displays **Saved to OneDrive** only when the final response includes an item ID and the exact requested name.
+
+There is no app server, analytics endpoint, remote template fetch, file input, download link, filesystem API or Photos API. The optional **Send a copy** path is the sole Web Share call: after a user button press, it passes the completed PDF to the phone's native share sheet. That path may expose non-OneDrive targets and cannot prove the receiving app completed a save. It is a convenience path, not equivalent to the confirmed Graph upload path.
+
+## Trust boundaries
+
+- App shell origin: must be a dedicated HTTPS origin, not the current processor origin. Its service worker scope and IndexedDB are therefore isolated.
+- Entra ID: authenticates the staff member through authorization code + PKCE. Browser apps must never contain a client secret.
+- Microsoft Graph / OneDrive: receives the PDF under delegated user authority. Tenant policy determines whether the browser/app is accepted.
+- Device browser storage: optional and untrusted until organization policy explicitly permits it.
+
+## Storage modes
+
+`memory-only` is the default and safest unapproved posture. Queued blobs live in a JavaScript `Map`, so navigation, process eviction or closing can destroy them.
+
+`encrypted-indexeddb` stores one non-extractable AES-GCM key as a structured-cloned `CryptoKey`. Each record gets a random 96-bit IV. Filename, timestamp and PDF bytes are encrypted together; the clear record contains only a random UUID, creation time, IV and ciphertext. It prevents casual plaintext inspection but cannot resist same-origin script execution or a compromised device/session.
+
+No service-worker background sync is registered. A staff member must reopen, restore connectivity, sign in and retry. Deletion occurs only after an exact successful OneDrive response.
+
+## Upload collision handling
+
+- Exact-path GET prevents ordinary accidental replacement.
+- Upload-session creation requests `@microsoft.graph.conflictBehavior: fail`.
+- `409`/`nameAlreadyExists` is displayed as a duplicate; the client neither replaces nor renames.
+- A network loss during the final PUT is ambiguous. The client does not call it success and does not blindly auto-retry, because the server might already have committed the bytes.
+- Concurrent-device atomicity and lost-response reconciliation are tenant test items; Microsoftâ€™s public method page does not provide a complete formal concurrency contract.
+
+## Content Security Policy
+
+The page blocks arbitrary scripts, frames, objects, base URLs, form submissions, microphone and unrelated device capabilities. Connections are restricted to same-origin, Microsoft sign-in, Graph and Microsoft upload hosts. Tenant testing must capture the real upload host; narrow the wildcard list if the tenant provides stable hostnames.
+
+## Integration constraints
+
+Never place a persistent scan queue on the existing United Docs Processor GitHub Pages origin. If approved later, deploy this module under a dedicated reviewed origin or retain memory-only mode. Do not import real forms or member mappings until the target processor is confirmed.

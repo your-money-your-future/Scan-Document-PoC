@@ -1,1 +1,117 @@
-¨¥yÛhr·šµë-­æ¦}Ó©z¶­Š‰ç¢Ú^®h­µçEj)^vÚ­æ­zËky©Ÿtê^­«b¢yè¶—«š+myÑZŠW¶‡+y«^²ÚŞjgİ:—«jØ¨z-¥êæŠÛ^tŒÕµµäµ‘…Ñ„‘•Ù¥”…¹Ñ•¹…¹ĞÑ•ÍĞÁ±…¸()I•½ÉÍÉ••¹Í¡½ÑÌ…¹É•ÍÕ±ÑÌİ¥Ñ¡½ÕĞÉ•…°µ•µ‰•È¥¹™½Éµ…Ñ¥½¸¸UÍ”Ñ¡”Íå¹Ñ¡•Ñ¥Œ¥‘•¹Ñ¥Ñä€ÄÈÌĞÔØÜàä€¼Q•ÍĞ5•µ‰•É€…¹„‘Õµµä‘½Õµ•¹ĞÑåÁ”¸((ŒŒAÉ•½¹‘¥Ñ¥½¹Ì…¹ÍÑ½À…Ñ•Ì()¼¹½ĞÍÑ…ÉĞ„Ñ•¹…¹Ğµ½¹¹•Ñ•Ñ•ÍĞÕ¹Ñ¥°…±°…É”É•½É‘•è((´Ñ…É•Ğè‰ÕÌ°5•‘¥„MÕÁ•È°½È‰½Ñ ì(´…ÁÁÉ½Ù•=¹•É¥Ù”½M¡…É•A½¥¹Ğ‘É¥Ù”…¹™½±‘•È¥Ñ•´%Ìì(´…ÕÑ¡½É¥é•¹ÑÉ„MA±¥•¹Ğ…¹•á…Ğ!QQALÉ•‘¥É•ĞUI$ì(´‘•±•…Ñ•Á•Éµ¥ÍÍ¥½¸…¹½¹‘¥Ñ¥½¹…°•ÍÌ…ÁÁÉ½Ù…°ì(´ÍÑ½É…”‘•¥Í¥½¸èµ•µ½Éäµ½¹±ä½È•¹ÉåÁÑ•%¹‘•á•‘ì(´É•Ñ•¹Ñ¥½¸½‘•±•Ñ¥½¸•áÁ•Ñ…Ñ¥½¸™½È™…¥±•…¹…µ‰¥Õ½ÕÌÕÁ±½…‘Ì¸((ŒŒ•Ù¥”µ…ÑÉ¥à()IÕ¸•Ù•ÉäÍ•¹…É¥¼¥¸è((Ä¸¡É½µ”½¸„µ…¹…•¹‘É½¥Á¡½¹”ì(È¸¡É½µ”½¸Ñ¡”İ½É¬¥A¡½¹”ì(Ì¸µ…¹…•‘”½¸Ñ¡”İ½É¬¥A¡½¹”¥˜¡É½µ”Í¥¸µ¥¸°É…Á …•ÍÌ½ÈÁÀAÉ½Ñ•Ñ¥½¸¥Ì‘•¹¥•ì(Ğ¸¥¹ÍÑ…±±•A]µ½‘”İ¡•É”½É…¹¥é…Ñ¥½¸Á½±¥ä…±±½İÌ¥Ğ°¥¸…‘‘¥Ñ¥½¸Ñ¼¹½Éµ…°‰É½İÍ•Èµ½‘”¸()I•½É=L½‰É½İÍ•ÈÙ•ÉÍ¥½¹Ì°µ…¹…•ÍÑ…ÑÕÌ°İ¡•Ñ¡•ÈÑ¡”Ñ•ÍĞÉ…¸¥¸‰É½İÍ•È½È¥¹ÍÑ…±±•µ½‘”°…¹Ñ¡”½¹‘¥Ñ¥½¹…°•ÍÌ½ÉÉ•±…Ñ¥½¸½É•ÅÕ•ÍĞ%™½È™…¥±ÕÉ•Ì¸((ŒŒM•¹…É¥½Ì((ŒŒŒ¸Qİ¼µÁ…”±¥Ù”…ÁÑÕÉ”((Ä¸=Á•¸Ñ¡”!QQAL…ÁÀ…¹…±±½Ü…µ•É„…•ÍÌ¸(È¸½¹™¥É´Ñ¡”ÁÉ•Ù¥•Ü¥Ì±¥Ù”…¹¥¹¥Ñ¥…±±äÁÉ•™•ÉÌÑ¡”É•…È…µ•É„¸(Ì¸…ÁÑÕÉ”Ñİ¼Í¡••ÑÌµ…É­•U55dA€Å€…¹U55dA€É€¸(Ğ¸AÉ•Ù¥•Ü‰½Ñ ìÉ•Ñ…­”Á…”€Äì½¹™¥É´Ñ¡”É•Á±…•µ•¹Ğ¥Ì¥¸Á½Í¥Ñ¥½¸€Ä¸(Ô¸	Õ¥±Ñ¡”A…¹Ù•É¥™äÑİ¼É•…‘…‰±”Á…•Ì¥¸Ñ¡”½ÉÉ•Ğ½É‘•È…™Ñ•È=¹•É¥Ù”ÕÁ±½…¸(Ø¸½¹™¥É´¹¼A¡½Ñ½Ì•¹ÑÉä°¥±•Ì•¹ÑÉä°½İ¹±½…‘Ì•¹ÑÉä°…µ•É„µÉ½±°Ñ¡Õµ‰¹…¥°°Í¡…É”Í¡••Ğ½È•áÑ•É¹…°…µ•É„…ÁÀ…Ñ¥Ù¥Ñäİ…ÌÉ•…Ñ•¸()A…ÍÌè½¹”É•…‘…‰±”Ñİ¼µÁ…”A°¹¼‘•Ù¥”µ±¥‰É…Éä…ÉÑ¥™…Ğ°¹¼µ•µ‰•È‘…Ñ„ÑÉ…¹Íµ¥ÑÑ•…¹åİ¡•É”•á•ÁĞÑ¡”…ÁÁÉ½Ù•ÕÁ±½…¸((ŒŒŒ¸á…Ğ™¥±•¹…µ”…¹İ½É­™±½ÜÁ…ÉÍ¥¹œ()áÁ•Ñ•¹…µ”è()€ÄÈÌĞÔØÜàä€´Q•ÍĞ5•µ‰•È€´ÕµµäÍ¥¹•™½É´¹Á‘™€((Ä¸Y•É¥™äÑ¡”Ñİ¼ÍÁ…•Ì…É½Õ¹•… ½˜Ñ¡”Ñİ¼Í•Á…É…Ñ½È¡åÁ¡•¹Ì¸(È¸IÕ¸Ñ¡”A½İ•ÈÕÑ½µ…Ñ”Ñ•ÍĞ™±½Ü……¥¹ÍĞÑ¡”‘Õµµä™¥±”¸(Ì¸½¹™¥É´Ñ¡”Ñ¡É•”Á…ÉÍ•Ù…±Õ•Ì•á…Ñ±äµ…Ñ Ñ¡”¥¹ÁÕÑÌ¸(Ğ¸¹Ñ•ÈQ•ÍĞµ5•µ‰•É€ì½¹™¥É´Ñ¡”…ÁÀ‰±½­Ì¥Ğ‰•™½É”…µ•É„½ÕÁ±½…¸(Ô¸QÉä±•…‘¥¹œ½ÑÉ…¥±¥¹œ…¹É•Á•…Ñ•ÍÁ…•Ìì½¹™¥É´½¹±ä¥¹Ñ•É¹…°İ¡¥Ñ•ÍÁ…”¹½Éµ…±¥é…Ñ¥½¸½ÕÉÌ¸((ŒŒŒÈ¸‘½‰”µÍÑå±”M•¹„½Áä((Ä¸	Õ¥±„Ñİ¼µÁ…”Íå¹Ñ¡•Ñ¥ŒA…¹Ñ…À€¨©M•¹„½Áä¨¨¸(È¸½¹™¥É´Ñ¡”¹…Ñ¥Ù”Í¡…É”Í¡••Ğ½Á•¹Ì…¹=¹•É¥Ù”¥Ì½™™•É•½¸Ñ¡”µ…¹…•Á¡½¹”¸(Ì¸M•±•Ğ=¹•É¥Ù”°¡½½Í”Ñ¡”‘ÕµµäµÑ•ÍĞ™½±‘•È…¹½¹™¥É´Ñ¡”•á…Ğ™¥±•¹…µ”¥ÌÁÉ•Í•ÉÙ•¸(Ğ¸½¹™¥É´Ñ¡”İ•ˆ…ÁÀÉ•Á½ÉÑÌ½¹±ä€¨©M•¹ĞÑ¼Ñ¡”Á¡½¹”ÌÍ¡…É”Í¡••Ğ¨¨°¹•Ù•È€¨©M…Ù•Ñ¼=¹•É¥Ù”¨¨¸(Ô¸…¹•°Ñ¡”Í¡…É”Í¡••Ğ…¹½¹™¥É´Ñ¡”¥¸µ‰É½İÍ•ÈAÉ•µ…¥¹Ì…Ù…¥±…‰±”¸(Ø¸I•½Éİ¡•Ñ¡•ÈÑ¡”=L½È=¹•É¥Ù”É•…Ñ•Ì„Ñ•µÁ½É…Éä½ÈÉ••¹Ğµ¥Ñ•´ÑÉ…”Õ¹‘•È½É…¹¥é…Ñ¥½¹…°Á½±¥ä¸((ŒŒŒ¸ÕÁ±¥…Ñ”…¹½±±¥Í¥½¸((Ä¸UÁ±½…Ñ¡”•áÁ•Ñ•‘Õµµä™¥±•¹…µ”½¹”¸(È¸	Õ¥±„‘¥™™•É•¹ĞÑİ¼µÁ…”Aİ¥Ñ Ñ¡”Í…µ”µ•Ñ…‘…Ñ„…¹ÕÁ±½…¥Ğ¸(Ì¸½¹™¥É´Ñ¡”…ÁÀÉ•Á½ÉÑÌ„‘ÕÁ±¥…Ñ”…¹Ñ¡”™¥ÉÍĞ™¥±—ŠeÌ¥Ñ•´%°Í¥é”…¹½¹Ñ•¹ÑÌ…É”Õ¹¡…¹•¸(Ğ¸É½´Ñİ¼‘•Ù¥•Ì°É•±•…Í”Ñ¡”Í…µ”ÕÁ±½……Ì±½Í”Ñ½•Ñ¡•È…ÌÁ½ÍÍ¥‰±”¸(Ô¸½¹™¥É´…Ğµ½ÍĞ½¹”™¥¹…°™¥±”¥ÌÁÉ•Í•¹Ğ°¹•¥Ñ¡•È±¥•¹ĞÍ¥±•¹Ñ±äÉ•¹…µ•Ì¥Ğ°…¹¹¼±¥•¹ĞÉ•Á½ÉÑÌÍÕ•ÍÌİ¥Ñ¡½ÕĞ…¸•á…Ğµ…Ñ¡¥¹œÉ•ÍÁ½¹Í”¸()¹ä…ÕÑ½µ…Ñ¥ŒÉ•¹…µ”½ÈÉ•Á±…•µ•¹Ğ¥Ì„™…¥°…¹‰±½­Ì¥¹Ñ•É…Ñ¥½¸¸((ŒŒŒ¸…¥±•…¹…µ‰¥Õ½ÕÌÕÁ±½…((Ä¸	•¥¸ÕÁ±½…°Ñ¡•¸É•µ½Ù”½¹¹•Ñ¥Ù¥Ñä‰•™½É”Ñ¡”ÕÁ±½…µÍ•ÍÍ¥½¸É•ÅÕ•ÍĞ½µÁ±•Ñ•Ì¸½¹™¥É´€¨©EÕ•Õ•½¸Ñ¡¥ÌÁ¡½¹”¨¨Õ¹‘•ÈÑ¡”…ÁÁÉ½Ù•Á½±¥ä¸(È¸	•¥¸ÕÁ±½…°Ñ¡•¸É•µ½Ù”½¹¹•Ñ¥Ù¥Ñä…™Ñ•È‰åÑ•ÌÍÑ…ÉĞÑÉ…¹Í™•ÉÉ¥¹œ‰ÕĞ‰•™½É”½¹™¥Éµ…Ñ¥½¸É•ÑÕÉ¹Ì¸½¹™¥É´€¨©ÕÁ±½…É•ÍÕ±ĞÕ¹•ÉÑ…¥¸¨¨°¹½ĞÅÕ•Õ•½É•ÑÉ¥•…ÕÑ½µ…Ñ¥…±±ä…¹¹½ĞÍ¡½İ¸…ÌÍ…Ù•¸(Ì¸%¹ÍÁ•ĞÑ¡”™½±‘•È‰•™½É”…¹äµ…¹Õ…°É•ÑÉä¸%˜Ñ¡”™¥±”•á¥ÍÑÌ°½µÁ…É”¥ÑÌ•á…Ğ¹…µ”°Í¥é”…¹É•…‘…‰±”Á…”½Õ¹Ğì¥˜¹½Ğ°É•ÑÉä½¹”¸(Ğ¸½¹™¥É´¹¼A¡½Ñ½Ì°¥±•Ì½È½İ¹±½…‘Ì½Áä•á¥ÍÑÌ…™Ñ•È•… ™…¥±ÕÉ”¸((ŒŒŒ¸¥ÉÁ±…¹”µµ½‘”É•½Á•¸…¹Íå¹Œ()IÕ¸Ñİ¥”°½¹”Á•ÈÁ½±¥ä‘•¥Í¥½¸¸()5•µ½Éäµ½¹±äè((Ä¸1½…½¹”½¹±¥¹”°•¹Ñ•È…¥ÉÁ±…¹”µ½‘”…¹É•½Á•¸¸(È¸½¹™¥É´…µ•É„…¹Ñ¡”…¡•‘Õµµäµ…¹Õ…°Ñ•µÁ±…Ñ”İ½É¬¸(Ì¸½¹™¥É´M…±•Í™½É”A…ÍÑ”¥ÌÕ¹…Ù…¥±…‰±”¸(Ğ¸EÕ•Õ”„Aì™Õ±±ä±½Í”Ñ¡”‰É½İÍ•È½…ÁÀìÉ•½Á•¸…¹½¹™¥É´Ñ¡”İ…É¹¥¹œİ…Ì…ÕÉ…Ñ—ŠQÑ¡”Í…¸¥Ì¹½ĞÁÉ½µ¥Í•Ñ¼ÍÕÉÙ¥Ù”¸()¹ÉåÁÑ•%¹‘•á•‘€¡½¹±ä¥˜…ÁÁÉ½Ù•¤è((Ä¸1½…½¹”½¹±¥¹”°…ÁÑÕÉ”…¹ÅÕ•Õ”½™™±¥¹”°Ñ¡•¸™Õ±±ä±½Í”¸(È¸I•½Á•¸½™™±¥¹”…¹½¹™¥É´Ñ¡”•¹ÉåÁÑ•ÅÕ•Õ•¥Ñ•´…¸‰”±¥ÍÑ•¸(Ì¸I•ÍÑ½É”Í•ÉÙ¥”°Í¥¸¥¸¥¹Ñ•É…Ñ¥Ù•±ä°ÁÉ•ÍÌÉ•ÑÉä…¹½¹™¥É´€¨©M…Ù•Ñ¼=¹•É¥Ù”¨¨¸(Ğ¸%¹ÍÁ•Ğ%¹‘•á•‘…¹½¹™¥É´Ñ¡”ÅÕ•Õ”É•½Éİ…ÌÉ•µ½Ù•½¹±ä…™Ñ•ÈÍ•ÉÙ•È½¹™¥Éµ…Ñ¥½¸¸(Ô¸±•…È‰É½İÍ•È½Í¥Ñ”‘…Ñ„…¹½¹™¥É´Ñ¡”…ÁÀ‘½•Ì¹½Ğ±…¥´ÅÕ•Õ•‘…Ñ„¥ÌÉ•½Ù•É…‰±”¸((ŒŒŒ¸]½É¬…ÕÑ¡•¹Ñ¥…Ñ¥½¸…¹µ…¹…•‘”™…±±‰…¬((Ä¸%¸¥A¡½¹”¡É½µ”°Í¥¸¥¸İ¥Ñ Ñ¡”…ÁÁÉ½Ù•İ½É¬…½Õ¹Ğ¸(È¸I•½Éİ¡•Ñ¡•È½¹‘¥Ñ¥½¹…°•ÍÌ…±±½İÌÑ¡”MA…¹É…Á ÕÁ±½…¸(Ì¸½¹™¥É´Ñ¡”É•‘¥É•ĞÉ•ÑÕÉ¹ÌÑ¼Ñ¡”•á…Ğ!QQAL½É¥¥¸…¹¹¼Ñ½­•¸¥ÌÁÉ•Í•¹Ğ¥¸UI0¡¥ÍÑ½Éä¸(Ğ¸Õ±±ä±½Í”½É•½Á•¸ì½¹™¥É´É•…ÕÑ¡•¹Ñ¥…Ñ¥½¸¥ÌÉ•ÅÕ¥É•É…Ñ¡•ÈÑ¡…¸É•±å¥¹œ½¸‰…­É½Õ¹ÕÁ±½…¸(Ô¸%˜¡É½µ”¥Ì‰±½­•°É•Á•…Ğ¥¸µ…¹…•‘”¸I•½ÉÑ¡”Á½±¥äµ•ÍÍ…”…¹É•ÅÕ•ÍĞ½½ÉÉ•±…Ñ¥½¸%¸(Ø¸Í¬Ñ¡”Ñ•¹…¹Ğ…‘µ¥¸Ñ¼½¹™¥É´Ñ¡”¥¹Ñ•¹‘•ÁÀAÉ½Ñ•Ñ¥½¸‘…Ñ„µÑÉ…¹Í™•ÈÉÕ±•Ì°…ÁÁÉ½Ù•‰É½İÍ•ÈÉ•ÅÕ¥É•µ•¹Ğ°Í¥¸µ¥¸™É•ÅÕ•¹ä…¹=¹•É¥Ù”½M¡…É•A½¥¹ĞÑ…É•ĞÍ½Á”¸((ŒŒŒ¸M•ÕÉ¥Ñä…¹ÁÉ¥Ù…ä((Ä¸UÍ”‰É½İÍ•È‘•Ù•±½Á•ÈÑ½½±Ì½¹•Ñİ½É¬¥¹ÍÁ•Ñ¥½¸½¸„Íå¹Ñ¡•Ñ¥ŒÉÕ¸¸áÁ•Ñ•‘•ÍÑ¥¹…Ñ¥½¹Ì…É”½¹±äÑ¡”…ÁÀ½É¥¥¸°5¥É½Í½™ĞÍ¥¸µ¥¸°5¥É½Í½™ĞÉ…Á …¹Ñ¡”É…Á µ¥ÍÍÕ•=¹•É¥Ù”½M¡…É•A½¥¹ĞÕÁ±½…UI0¸(È¸½¹™¥É´Ñ¡•É”…É”¹¼…¹…±åÑ¥Ì°É•µ½Ñ”™½¹ÑÌ°±½Ì½¹Ñ…¥¹¥¹œ™½É´Ù…±Õ•Ì°É•µ½Ñ”Ñ•µÁ±…Ñ•Ì½È•áÑ•É¹…°¥µ…”É•ÅÕ•ÍÑÌ¸(Ì¸•¹ä…µ•É„Á•Éµ¥ÍÍ¥½¸¸½¹™¥É´¹¼Á¡½Ñ¼Á¥­•È™…±±‰…¬…ÁÁ•…ÉÌ¸(Ğ¸AÕĞÑ¡”…ÁÀ¥¸Ñ¡”‰…­É½Õ¹İ¡¥±”Ñ¡”…µ•É„¥Ì½Á•¸ìÉ•ÑÕÉ¸…¹Ù•É¥™ä…µ•É„ÍÑ…Ñ”½Á•Éµ¥ÍÍ¥½¸‰•¡…Ù¥½È½¸•… ‘•Ù¥”¸(Ô¸1½¬½Õ¹±½¬Ñ¡”‘•Ù¥”İ¥Ñ …¸¥¸µµ•µ½Éä…¹€¡¥˜…ÁÁÉ½Ù•¤ÅÕ•Õ•Í…¸ìÙ•É¥™ä½É…¹¥é…Ñ¥½¹…°•áÁ•Ñ…Ñ¥½¹Ì¸(Ø¸Q•ÍĞ‰É½İÍ•ÈÍÑ½É…”•Ù¥Ñ¥½¸½±•…Èµ‘…Ñ„‰•¡…Ù¥½È…¹‘½Õµ•¹ĞÑ¡…Ğ•¹ÉåÁÑ•ÅÕ•Õ•Ì…É”¹½Ğ‰…­ÕÁÌ¸((ŒŒ•ÁÑ…¹”‰½Õ¹‘…Éä()A…ÍÍ¥¹œ±½…°…ÕÑ½µ…Ñ•Ñ•ÍÑÌ¥Ì¹½Ğ…ÁÁÉ½Ù…°Ñ¼¥¹Ñ•É…Ñ”¸%¹Ñ•É…Ñ¥½¸É•ÅÕ¥É•Ì•Ù•Éäµ…¹‘…Ñ½ÉäÁ¡åÍ¥…°µ‘•Ù¥”Í•¹…É¥¼…‰½Ù”°Í•ÕÉ¥ÑäÍ¥¸µ½™˜½¸ÍÑ½É…”°Ñ•¹…¹Ğµ…‘µ¥¸½¹™¥Éµ…Ñ¥½¸°…¹•áÁ±¥¥Ğ…ÁÁÉ½Ù…°Ñ¼¡…¹”•… ±¥Ù”ÁÉ½•ÍÍ½È½É•Á½Í¥Ñ½Éä½½É¥¥¸¸
+# Dummy-data device and tenant test plan
+
+Record screenshots and results without real member information. Use the synthetic identity `123456789 / Test Member` and a dummy document type.
+
+## Preconditions and stop gates
+
+Do not start a tenant-connected test until all are recorded:
+
+- target: Cbus, Media Super, or both;
+- approved OneDrive/SharePoint drive and folder item IDs;
+- authorized Entra SPA client and exact HTTPS redirect URI;
+- delegated permission and Conditional Access approval;
+- storage decision: memory-only or encrypted IndexedDB;
+- retention/deletion expectation for failed and ambiguous uploads.
+
+## Device matrix
+
+Run every scenario in:
+
+1. Chrome on a managed Android phone;
+2. Chrome on the work iPhone;
+3. managed Edge on the work iPhone if Chrome sign-in, Graph access or App Protection is denied;
+4. installed PWA mode where organization policy allows it, in addition to normal browser mode.
+
+Record OS/browser versions, managed status, whether the test ran in browser or installed mode, and the Conditional Access correlation/request ID for failures.
+
+## Scenarios
+
+### A. Two-page live capture
+
+1. Open the HTTPS app and allow camera access.
+2. Confirm the preview is live and initially prefers the rear camera.
+3. Capture two sheets marked `DUMMY PAGE 1` and `DUMMY PAGE 2`.
+4. Preview both; retake page 1; confirm the replacement is in position 1.
+5. Build the PDF and verify two readable pages in the correct order after OneDrive upload.
+6. Confirm no Photos entry, Files entry, Downloads entry, camera-roll thumbnail, share sheet or external Camera app activity was created.
+
+Pass: one readable two-page PDF, no device-library artifact, no member data transmitted anywhere except the approved upload.
+
+### B. Exact filename and workflow parsing
+
+Expected name:
+
+`123456789 - Test Member - Dummy signed form.pdf`
+
+1. Verify the two spaces around each of the two separator hyphens.
+2. Run the Power Automate test flow against the dummy file.
+3. Confirm the three parsed values exactly match the inputs.
+4. Enter `Test-Member`; confirm the app blocks it before camera/upload.
+5. Try leading/trailing and repeated spaces; confirm only internal whitespace normalization occurs.
+
+### B2. Adobe-style Send a copy
+
+1. Build a two-page synthetic PDF and tap **Send a copy**.
+2. Confirm the native share sheet opens and OneDrive is offered on the managed phone.
+3. Select OneDrive, choose the dummy-test folder and confirm the exact filename is preserved.
+4. Confirm the web app reports only **Sent to the phone's share sheet**, never **Saved to OneDrive**.
+5. Cancel the share sheet and confirm the in-browser PDF remains available.
+6. Record whether the OS or OneDrive creates a temporary or recent-item trace under organizational policy.
+
+### C. Duplicate and collision
+
+1. Upload the expected dummy filename once.
+2. Build a different two-page PDF with the same metadata and upload it.
+3. Confirm the app reports a duplicate and the first fileâ€™s item ID, size and contents are unchanged.
+4. From two devices, release the same upload as close together as possible.
+5. Confirm at most one final file is present, neither client silently renames it, and no client reports success without an exact matching response.
+
+Any automatic rename or replacement is a fail and blocks integration.
+
+### D. Failed and ambiguous upload
+
+1. Begin upload, then remove connectivity before the upload-session request completes. Confirm **Queued on this phone** under the approved policy.
+2. Begin upload, then remove connectivity after bytes start transferring but before confirmation returns. Confirm **upload result uncertain**, not queued/retried automatically and not shown as saved.
+3. Inspect the folder before any manual retry. If the file exists, compare its exact name, size and readable page count; if not, retry once.
+4. Confirm no Photos, Files or Downloads copy exists after each failure.
+
+### E. Airplane-mode reopen and sync
+
+Run twice, once per policy decision.
+
+Memory-only:
+
+1. Load once online, enter airplane mode and reopen.
+2. Confirm camera and the cached dummy manual template work.
+3. Confirm Salesforce Paste is unavailable.
+4. Queue a PDF; fully close the browser/app; reopen and confirm the warning was accurateâ€”the scan is not promised to survive.
+
+Encrypted IndexedDB (only if approved):
+
+1. Load once online, capture and queue offline, then fully close.
+2. Reopen offline and confirm the encrypted queued item can be listed.
+3. Restore service, sign in interactively, press retry and confirm **Saved to OneDrive**.
+4. Inspect IndexedDB and confirm the queue record was removed only after server confirmation.
+5. Clear browser/site data and confirm the app does not claim queued data is recoverable.
+
+### F. Work authentication and managed Edge fallback
+
+1. In iPhone Chrome, sign in with the approved work account.
+2. Record whether Conditional Access allows the SPA and Graph upload.
+3. Confirm the redirect returns to the exact HTTPS origin and no token is present in URL history.
+4. Fully close/reopen; confirm reauthentication is required rather than relying on background upload.
+5. If Chrome is blocked, repeat in managed Edge. Record the policy message and request/correlation ID.
+6. Ask the tenant admin to confirm the intended App Protection data-transfer rules, approved browser requirement, sign-in frequency and OneDrive/SharePoint target scope.
+
+### G. Security and privacy
+
+1. Use browser developer tools/network inspection on a synthetic run. Expected destinations are only the app origin, Microsoft sign-in, Microsoft Graph and the Graph-issued OneDrive/SharePoint upload URL.
+2. Confirm there are no analytics, remote fonts, logs containing form values, remote templates or external image requests.
+3. Deny camera permission. Confirm no photo picker fallback appears.
+4. Put the app in the background while the camera is open; return and verify camera state/permission behavior on each device.
+5. Lock/unlock the device with an in-memory and (if approved) queued scan; verify organizational expectations.
+6. Test browser storage eviction/clear-data behavior and document that encrypted queues are not backups.
+
+## Acceptance boundary
+
+Passing local automated tests is not approval to integrate. Integration requires every mandatory physical-device scenario above, security sign-off on storage, tenant-admin confirmation, and explicit approval to change each live processor/repository/origin.

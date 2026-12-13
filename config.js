@@ -1,1 +1,14 @@
-¨¥yÛhr·šµë-­æ¦}Ó©z¶­Š‰ç¢Ú^®h­µçEj)^vÚ­æ­zËky©Ÿtê^­«b¢yè¶—«š+myÑZŠW¶‡+y«^²ÚŞjgİ:—«jØ¨z-¥êæŠÛ^t¼¼M…™”ÁÉ½½˜µ½˜µ½¹•ÁĞ‘•™…Õ±ÑÌ¸=¹•É¥Ù”ÕÁ±½…É•µ…¥¹Ì±½­•Õ¹Ñ¥°½¹™¥ÕÉ•¸)İ¥¹‘½Ü¹M9}=9%€ô=‰©•Ğ¹™É••é”¡ì(€Ñ•¹…¹Ñ%è€ˆˆ°(€±¥•¹Ñ%è€ˆˆ°(€‘É¥Ù•%è€ˆˆ°(€™½±‘•É%Ñ•µ%è€ˆˆ°(€Ñ…É•ÑAÉ½•ÍÍ½Èè€‰U9=9%I5ˆ°(€ÍÑ½É…•A½±¥äè€‰µ•µ½Éäµ½¹±äˆ°(€…±±½İ•‘½Õµ•¹ÑQåÁ•Ìèl(€€€€‰Õµµä¥‘•¹Ñ¥Ñä‘½Õµ•¹Ğˆ°(€€€€‰ÕµµäÍÕÁÁ½ÉÑ¥¹œ‘½Õµ•¹Ğˆ°(€€€€‰ÕµµäÍ¥¹•™½É´ˆ(€t)ô¤ì(
+// Safe proof-of-concept defaults. OneDrive upload remains locked until configured.
+window.SCAN_CONFIG = Object.freeze({
+  tenantId: "",
+  clientId: "",
+  driveId: "",
+  folderItemId: "",
+  targetProcessor: "UNCONFIRMED",
+  storagePolicy: "memory-only",
+  allowedDocumentTypes: [
+    "Dummy identity document",
+    "Dummy supporting document",
+    "Dummy signed form"
+  ]
+});

@@ -1,1 +1,80 @@
-¨¥yÛhr·šµë-­æ¦}Ó©z¶­Š‰ç¢Ú^®h­µçEj)^vÚ­æ­zËky©Ÿtê^­«b¢yè¶—«š+myÑZŠW¶‡+y«^²ÚŞjgİ:—«jØ¨z-¥êæŠÛ^u½¹ÍĞUQ!=I%i}	M€ô€‰¡ÑÑÁÌè¼½±½¥¸¹µ¥É½Í½™Ñ½¹±¥¹”¹½´ˆì)½¹ÍĞIA!}M=A€ô€‰½Á•¹¥ÁÉ½™¥±”¥±•Ì¹I•…‘]É¥Ñ”ˆì()™Õ¹Ñ¥½¸‰åÑ•ÍQ½	…Í”ØÑUÉ°¡‰åÑ•Ì¤ì(€±•ĞÑ•áĞ€ô€ˆˆì(€™½È€¡½¹ÍĞ‰åÑ”½˜‰åÑ•Ì¤Ñ•áĞ€¬ôMÑÉ¥¹œ¹™É½µ¡…É½‘”¡‰åÑ”¤ì(€É•ÑÕÉ¸‰Ñ½„¡Ñ•áĞ¤¹É•Á±…” ½p¬½Ô°€ˆ´ˆ¤¹É•Á±…” ½p¼½Ô°€‰|ˆ¤¹É•Á±…” ¼ô¬½Ô°€ˆˆ¤ì)ô()…Íå¹Œ™Õ¹Ñ¥½¸Í¡„ÈÔØ¡Ù…±Õ”¤ì(€É•ÑÕÉ¸¹•ÜU¥¹ĞáÉÉ…ä¡…İ…¥ĞÉåÁÑ¼¹ÍÕ‰Ñ±”¹‘¥•ÍĞ ‰M!´ÈÔØˆ°¹•ÜQ•áÑ¹½‘•È ¤¹•¹½‘”¡Ù…±Õ”¤¤¤ì)ô()™Õ¹Ñ¥½¸É…¹‘½µQ½­•¸¡‰åÑ•1•¹Ñ €ô€ÌÈ¤ì(€É•ÑÕÉ¸‰åÑ•ÍQ½	…Í”ØÑUÉ°¡ÉåÁÑ¼¹•ÑI…¹‘½µY…±Õ•Ì¡¹•ÜU¥¹ĞáÉÉ…ä¡‰åÑ•1•¹Ñ ¤¤¤ì)ô()•áÁ½ÉĞ±…ÍÌ]½É­½Õ¹ÑÕÑ ì(€½¹ÍÑÉÕÑ½È¡ìÑ•¹…¹Ñ%°±¥•¹Ñ%°™•Ñ¡%µÁ°€ô™•Ñ ô¤ì(€€€Ñ¡¥Ì¹Ñ•¹…¹Ñ%€ôMÑÉ¥¹œ¡Ñ•¹…¹Ñ%ñğ€ˆˆ¤¹ÑÉ¥´ ¤ì(€€€Ñ¡¥Ì¹±¥•¹Ñ%€ôMÑÉ¥¹œ¡±¥•¹Ñ%ñğ€ˆˆ¤¹ÑÉ¥´ ¤ì(€€€Ñ¡¥Ì¹™•Ñ¡%µÁ°€ô™•Ñ¡%µÁ°ì(€€€Ñ¡¥Ì¹…•ÍÍQ½­•¸€ô€ˆˆì(€ô((€•Ğ½¹™¥ÕÉ• ¤ìÉ•ÑÕÉ¸	½½±•…¸¡Ñ¡¥Ì¹Ñ•¹…¹Ñ%€˜˜Ñ¡¥Ì¹±¥•¹Ñ%¤ìô(€•ĞÉ•‘¥É•ÑUÉ¤ ¤ìÉ•ÑÕÉ¸€‘í±½…Ñ¥½¸¹½É¥¥¹ô‘í±½…Ñ¥½¸¹Á…Ñ¡¹…µ•õ€ìô((€…Íå¹Œ‰•¥¹M¥¹%¸ ¤ì(€€€¥˜€ …Ñ¡¥Ì¹½¹™¥ÕÉ•¤Ñ¡É½Ü¹•ÜÉÉ½È ‰5¥É½Í½™ĞÍ¥¸µ¥¸¥Ì±½­•Õ¹Ñ¥°Ñ•¹…¹Ğ…¹…ÁÀ¥‘•¹Ñ¥™¥•ÉÌ…É”…ÁÁÉ½Ù•¸ˆ¤ì(€€€½¹ÍĞÙ•É¥™¥•È€ôÉ…¹‘½µQ½­•¸ ØĞ¤ì(€€€½¹ÍĞÍÑ…Ñ”€ôÉ…¹‘½µQ½­•¸ ÌÈ¤ì(€€€Í•ÍÍ¥½¹MÑ½É…”¹Í•Ñ%Ñ•´ ‰Í…¸¹…ÕÑ ¹Ù•É¥™¥•Èˆ°Ù•É¥™¥•È¤ì(€€€Í•ÍÍ¥½¹MÑ½É…”¹Í•Ñ%Ñ•´ ‰Í…¸¹…ÕÑ ¹ÍÑ…Ñ”ˆ°ÍÑ…Ñ”¤ì(€€€½¹ÍĞ¡…±±•¹”€ô‰åÑ•ÍQ½	…Í”ØÑUÉ°¡…İ…¥ĞÍ¡„ÈÔØ¡Ù•É¥™¥•È¤¤ì(€€€½¹ÍĞÁ…É…µÌ€ô¹•ÜUI1M•…É¡A…É…µÌ¡ì(€€€€€±¥•¹Ñ}¥èÑ¡¥Ì¹±¥•¹Ñ%°(€€€€€É•ÍÁ½¹Í•}ÑåÁ”è€‰½‘”ˆ°(€€€€€É•‘¥É•Ñ}ÕÉ¤èÑ¡¥Ì¹É•‘¥É•ÑUÉ¤°(€€€€€É•ÍÁ½¹Í•}µ½‘”è€‰ÅÕ•Éäˆ°(€€€€€Í½Á”èIA!}M=A°(€€€€€ÍÑ…Ñ”°(€€€€€½‘•}¡…±±•¹”è¡…±±•¹”°(€€€€€½‘•}¡…±±•¹•}µ•Ñ¡½è€‰LÈÔØˆ°(€€€€€ÁÉ½µÁĞè€‰Í•±•Ñ}…½Õ¹Ğˆ(€€€ô¤ì(€€€±½…Ñ¥½¸¹…ÍÍ¥¸¡€‘íUQ!=I%i}	Mô¼‘í•¹½‘•UI%½µÁ½¹•¹Ğ¡Ñ¡¥Ì¹Ñ•¹…¹Ñ%¥ô½½…ÕÑ È½ØÈ¸À½…ÕÑ¡½É¥é”ü‘íÁ…É…µÍõ€¤ì(€ô((€…Íå¹Œ™¥¹¥Í¡I•‘¥É•Ğ ¤ì(€€€½¹ÍĞÁ…É…µÌ€ô¹•ÜUI1M•…É¡A…É…µÌ¡±½…Ñ¥½¸¹Í•…É ¤ì(€€€¥˜€ …Á…É…µÌ¹¡…Ì ‰½‘”ˆ¤€˜˜€…Á…É…µÌ¹¡…Ì ‰•ÉÉ½Èˆ¤¤É•ÑÕÉ¸™…±Í”ì(€€€¥˜€¡Á…É…µÌ¹¡…Ì ‰•ÉÉ½Èˆ¤¤Ñ¡É½Ü¹•ÜÉÉ½È¡Á…É…µÌ¹•Ğ ‰•ÉÉ½É}‘•ÍÉ¥ÁÑ¥½¸ˆ¤ñğÁ…É…µÌ¹•Ğ ‰•ÉÉ½Èˆ¤¤ì(€€€½¹ÍĞ•áÁ•Ñ•‘MÑ…Ñ”€ôÍ•ÍÍ¥½¹MÑ½É…”¹•Ñ%Ñ•´ ‰Í…¸¹…ÕÑ ¹ÍÑ…Ñ”ˆ¤ì(€€€½¹ÍĞÙ•É¥™¥•È€ôÍ•ÍÍ¥½¹MÑ½É…”¹•Ñ%Ñ•´ ‰Í…¸¹…ÕÑ ¹Ù•É¥™¥•Èˆ¤ì(€€€¥˜€ …•áÁ•Ñ•‘MÑ…Ñ”ñğÁ…É…µÌ¹•Ğ ‰ÍÑ…Ñ”ˆ¤€„ôô•áÁ•Ñ•‘MÑ…Ñ”ñğ€…Ù•É¥™¥•È¤ì(€€€€€Ñ¡É½Ü¹•ÜÉÉ½È ‰5¥É½Í½™ĞÍ¥¸µ¥¸ÍÑ…Ñ”½Õ±¹½Ğ‰”Ù•É¥™¥•¸ˆ¤ì(€€€ô(€€€½¹ÍĞ‰½‘ä€ô¹•ÜUI1M•…É¡A…É…µÌ¡ì(€€€€€±¥•¹Ñ}¥èÑ¡¥Ì¹±¥•¹Ñ%°(€€€€€É…¹Ñ}ÑåÁ”è€‰…ÕÑ¡½É¥é…Ñ¥½¹}½‘”ˆ°(€€€€€½‘”èÁ…É…µÌ¹•Ğ ‰½‘”ˆ¤°(€€€€€É•‘¥É•Ñ}ÕÉ¤èÑ¡¥Ì¹É•‘¥É•ÑUÉ¤°(€€€€€½‘•}Ù•É¥™¥•ÈèÙ•É¥™¥•È°(€€€€€Í½Á”èIA!}M=A(€€€ô¤ì(€€€½¹ÍĞÉ•ÍÁ½¹Í”€ô…İ…¥ĞÑ¡¥Ì¹™•Ñ¡%µÁ°¡€‘íUQ!=I%i}	Mô¼‘í•¹½‘•UI%½µÁ½¹•¹Ğ¡Ñ¡¥Ì¹Ñ•¹…¹Ñ%¥ô½½…ÕÑ È½ØÈ¸À½Ñ½­•¹€°ì(€€€€€µ•Ñ¡½è€‰A=MPˆ°(€€€€€¡•…‘•ÉÌèì€‰½¹Ñ•¹ĞµQåÁ”ˆè€‰…ÁÁ±¥…Ñ¥½¸½àµİİÜµ™½É´µÕÉ±•¹½‘•ˆô°(€€€€€‰½‘ä(€€€ô¤ì(€€€½¹ÍĞÁ…å±½…€ô…İ…¥ĞÉ•ÍÁ½¹Í”¹©Í½¸ ¤ì(€€€¥˜€ …É•ÍÁ½¹Í”¹½¬ñğ€…Á…å±½…¹…•ÍÍ}Ñ½­•¸¤Ñ¡É½Ü¹•ÜÉÉ½È¡Á…å±½…¹•ÉÉ½É}‘•ÍÉ¥ÁÑ¥½¸ñğ€‰5¥É½Í½™ĞÍ¥¸µ¥¸™…¥±•¸ˆ¤ì(€€€Ñ¡¥Ì¹…•ÍÍQ½­•¸€ôÁ…å±½…¹…•ÍÍ}Ñ½­•¸ì(€€€Í•ÍÍ¥½¹MÑ½É…”¹É•µ½Ù•%Ñ•´ ‰Í…¸¹…ÕÑ ¹ÍÑ…Ñ”ˆ¤ì(€€€Í•ÍÍ¥½¹MÑ½É…”¹É•µ½Ù•%Ñ•´ ‰Í…¸¹…ÕÑ ¹Ù•É¥™¥•Èˆ¤ì(€€€¡¥ÍÑ½Éä¹É•Á±…•MÑ…Ñ”¡íô°€ˆˆ°Ñ¡¥Ì¹É•‘¥É•ÑUÉ¤¤ì(€€€É•ÑÕÉ¸ÑÉÕ”ì(€ô)ô(
+const AUTHORIZE_BASE = "https://login.microsoftonline.com";
+const GRAPH_SCOPE = "openid profile Files.ReadWrite";
+
+function bytesToBase64Url(bytes) {
+  let text = "";
+  for (const byte of bytes) text += String.fromCharCode(byte);
+  return btoa(text).replace(/\+/gu, "-").replace(/\//gu, "_").replace(/=+$/gu, "");
+}
+
+async function sha256(value) {
+  return new Uint8Array(await crypto.subtle.digest("SHA-256", new TextEncoder().encode(value)));
+}
+
+function randomToken(byteLength = 32) {
+  return bytesToBase64Url(crypto.getRandomValues(new Uint8Array(byteLength)));
+}
+
+export class WorkAccountAuth {
+  constructor({ tenantId, clientId, fetchImpl = fetch }) {
+    this.tenantId = String(tenantId || "").trim();
+    this.clientId = String(clientId || "").trim();
+    this.fetchImpl = fetchImpl;
+    this.accessToken = "";
+  }
+
+  get configured() { return Boolean(this.tenantId && this.clientId); }
+  get redirectUri() { return `${location.origin}${location.pathname}`; }
+
+  async beginSignIn() {
+    if (!this.configured) throw new Error("Microsoft sign-in is locked until tenant and app identifiers are approved.");
+    const verifier = randomToken(64);
+    const state = randomToken(32);
+    sessionStorage.setItem("scan.auth.verifier", verifier);
+    sessionStorage.setItem("scan.auth.state", state);
+    const challenge = bytesToBase64Url(await sha256(verifier));
+    const params = new URLSearchParams({
+      client_id: this.clientId,
+      response_type: "code",
+      redirect_uri: this.redirectUri,
+      response_mode: "query",
+      scope: GRAPH_SCOPE,
+      state,
+      code_challenge: challenge,
+      code_challenge_method: "S256",
+      prompt: "select_account"
+    });
+    location.assign(`${AUTHORIZE_BASE}/${encodeURIComponent(this.tenantId)}/oauth2/v2.0/authorize?${params}`);
+  }
+
+  async finishRedirect() {
+    const params = new URLSearchParams(location.search);
+    if (!params.has("code") && !params.has("error")) return false;
+    if (params.has("error")) throw new Error(params.get("error_description") || params.get("error"));
+    const expectedState = sessionStorage.getItem("scan.auth.state");
+    const verifier = sessionStorage.getItem("scan.auth.verifier");
+    if (!expectedState || params.get("state") !== expectedState || !verifier) {
+      throw new Error("Microsoft sign-in state could not be verified.");
+    }
+    const body = new URLSearchParams({
+      client_id: this.clientId,
+      grant_type: "authorization_code",
+      code: params.get("code"),
+      redirect_uri: this.redirectUri,
+      code_verifier: verifier,
+      scope: GRAPH_SCOPE
+    });
+    const response = await this.fetchImpl(`${AUTHORIZE_BASE}/${encodeURIComponent(this.tenantId)}/oauth2/v2.0/token`, {
+      method: "POST",
+      headers: { "Content-Type": "application/x-www-form-urlencoded" },
+      body
+    });
+    const payload = await response.json();
+    if (!response.ok || !payload.access_token) throw new Error(payload.error_description || "Microsoft sign-in failed.");
+    this.accessToken = payload.access_token;
+    sessionStorage.removeItem("scan.auth.state");
+    sessionStorage.removeItem("scan.auth.verifier");
+    history.replaceState({}, "", this.redirectUri);
+    return true;
+  }
+}

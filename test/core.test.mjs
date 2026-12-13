@@ -1,1 +1,50 @@
-¨¥yÛhr·šµë-­æ¦}Ó©z¶­Š‰ç¢Ú^®h­µçEj)^vÚ­æ­zËky©Ÿtê^­«b¢yè¶—«š+myÑZŠW¶‡+y«^²ÚÞjgÝ:—«jØ¨žz-¥êæŠÛ^u¥µÁ½ÉÐÑ•ÍÐ™É½´€‰¹½‘”éÑ•ÍÐˆì)¥µÁ½ÉÐ…ÍÍ•ÉÐ™É½´€‰¹½‘”é…ÍÍ•ÉÐ½ÍÑÉ¥Ðˆì)¥µÁ½ÉÐìµ‰¥Õ½ÕÍUÁ±½…‘ÉÉ½È°‰Õ¥±‘¥±•¹…µ”°ÕÁ±¥…Ñ•¥±•ÉÉ½È°=¹•É¥Ù•UÁ±½…‘•È°Á…ÉÍ•¥±•¹…µ”ô™É½´€ˆ¸¸½ÍÉŒ½½É”¹µ©Ìˆì()Ñ•ÍÐ ‰‰Õ¥±‘Ì…¹Á…ÉÍ•ÌÑ¡”•á…ÐÑ¡É•”µÁ…ÉÐ™¥±•¹…µ”ˆ°€ ¤€ôøì(€½¹ÍÐ™¥±•¹…µ”€ô‰Õ¥±‘¥±•¹…µ”¡ìµ•µ‰•É9Õµ‰•Èè€ˆÄÈÌÐÔØÜàäˆ°µ•µ‰•É9…µ”è€‰Q•ÍÐ5•µ‰•Èˆ°‘½Õµ•¹Ñ9…µ”è€‰ÕµµäÍ¥¹•™½É´ˆô¤ì(€…ÍÍ•ÉÐ¹•ÅÕ…°¡™¥±•¹…µ”°€ˆÄÈÌÐÔØÜàä€´Q•ÍÐ5•µ‰•È€´ÕµµäÍ¥¹•™½É´¹Á‘˜ˆ¤ì(€…ÍÍ•ÉÐ¹‘••ÁÅÕ…°¡Á…ÉÍ•¥±•¹…µ”¡™¥±•¹…µ”¤°ìµ•µ‰•É9Õµ‰•Èè€ˆÄÈÌÐÔØÜàäˆ°µ•µ‰•É9…µ”è€‰Q•ÍÐ5•µ‰•Èˆ°‘½Õµ•¹Ñ9…µ”è€‰ÕµµäÍ¥¹•™½É´ˆô¤ì)ô¤ì()Ñ•ÍÐ ‰¹½Éµ…±¥é•ÌÝ¡¥Ñ•ÍÁ…”‰ÕÐÁÉ•Í•ÉÙ•ÌÑ¡”É•ÅÕ¥É•Í•Á…É…Ñ½ÉÌˆ°€ ¤€ôøì(€…ÍÍ•ÉÐ¹•ÅÕ…°¡‰Õ¥±‘¥±•¹…µ”¡ìµ•µ‰•É9Õµ‰•Èè€ˆ€ÄÈÌÐÔ€ˆ°µ•µ‰•É9…µ”è€ˆQ•ÍÐ€€5•µ‰•È€ˆ°‘½Õµ•¹Ñ9…µ”è€ˆÕµµä€‘½Õµ•¹Ð€ˆô¤°€ˆÄÈÌÐÔ€´Q•ÍÐ5•µ‰•È€´Õµµä‘½Õµ•¹Ð¹Á‘˜ˆ¤ì)ô¤ì()Ñ•ÍÐ ‰É•©•ÑÌ•µ‰•‘‘•¡åÁ¡•¹Ì…¹=¹•É¥Ù”µ¥¹Ù…±¥¡…É…Ñ•ÉÌˆ°€ ¤€ôøì(€…ÍÍ•ÉÐ¹Ñ¡É½ÝÌ  ¤€ôø‰Õ¥±‘¥±•¹…µ”¡ìµ•µ‰•É9Õµ‰•Èè€ˆÄÈÌÐÔˆ°µ•µ‰•É9…µ”è€‰Q•ÍÐµ5•µ‰•Èˆ°‘½Õµ•¹Ñ9…µ”è€‰Õµµäˆô¤°€½…¹¹½Ð½¹Ñ…¥¸„¡åÁ¡•¸¼¤ì(€…ÍÍ•ÉÐ¹Ñ¡É½ÝÌ  ¤€ôø‰Õ¥±‘¥±•¹…µ”¡ìµ•µ‰•É9Õµ‰•Èè€ˆÄÈÌÐÔˆ°µ•µ‰•É9…µ”è€‰Q•ÍÐ5•µ‰•Èˆ°‘½Õµ•¹Ñ9…µ”è€‰Õµµä½½É´ˆô¤°€½=¹•É¥Ù”¼¤ì)ô¤ì()Ñ•ÍÐ ‰‘½•Ì¹½ÐÕÁ±½…Ý¡•¸Ñ¡”•á…Ð‘•ÍÑ¥¹…Ñ¥½¸…±É•…‘ä•á¥ÍÑÌˆ°…Íå¹Œ€ ¤€ôøì(€½¹ÍÐÕÁ±½…‘•È€ô¹•Ü=¹•É¥Ù•UÁ±½…‘•È¡ì‘É¥Ù•%è€‰‘É¥Ù”ˆ°™½±‘•É%Ñ•µ%è€‰™½±‘•Èˆ°™•Ñ¡%µÁ°è…Íå¹Œ€ ¤€ôø¹•ÜI•ÍÁ½¹Í” ‰íôˆ°ìÍÑ…ÑÕÌè€ÈÀÀô¤ô¤ì(€…Ý…¥Ð…ÍÍ•ÉÐ¹É•©•ÑÌ  ¤€ôøÕÁ±½…‘•È¹ÕÁ±½…¡ì…•ÍÍQ½­•¸è€‰Ñ½­•¸ˆ°™¥±•¹…µ”è€ˆÄÈÌÐÔ€´Q•ÍÐ5•µ‰•È€´Õµµä¹Á‘˜ˆ°Á‘™	±½ˆè¹•Ü	±½ˆ¡l‰Á‘˜‰t°ìÑåÁ”è€‰…ÁÁ±¥…Ñ¥½¸½Á‘˜ˆô¤ô¤°ÕÁ±¥…Ñ•¥±•ÉÉ½È¤ì)ô¤ì()Ñ•ÍÐ ‰ÕÍ•Ì™…¥°µ½¸µ½¹™±¥ÐÍ•ÍÍ¥½¸…¹½¹™¥ÉµÌ•á…ÐÉ•ÍÕ±Ðˆ°…Íå¹Œ€ ¤€ôøì(€½¹ÍÐÉ•ÅÕ•ÍÑÌ€ômtì(€½¹ÍÐ™•Ñ¡%µÁ°€ô…Íå¹Œ€¡ÕÉ°°½ÁÑ¥½¹Ì€ôíô¤€ôøì(€€€É•ÅÕ•ÍÑÌ¹ÁÕÍ ¡ìÕÉ°°½ÁÑ¥½¹Ìô¤ì(€€€¥˜€¡É•ÅÕ•ÍÑÌ¹±•¹Ñ €ôôô€Ä¤É•ÑÕÉ¸¹•ÜI•ÍÁ½¹Í”¡)M=8¹ÍÑÉ¥¹¥™ä¡ì•ÉÉ½Èèì½‘”è€‰¥Ñ•µ9½Ñ½Õ¹ˆôô¤°ìÍÑ…ÑÕÌè€ÐÀÐô¤ì(€€€¥˜€¡É•ÅÕ•ÍÑÌ¹±•¹Ñ €ôôô€È¤É•ÑÕÉ¸¹•ÜI•ÍÁ½¹Í”¡)M=8¹ÍÑÉ¥¹¥™ä¡ìÕÁ±½…‘UÉ°è€‰¡ÑÑÁÌè¼½ÕÁ±½…¹•á…µÁ±”½Í•ÍÍ¥½¸ˆô¤°ìÍÑ…ÑÕÌè€ÈÀÀô¤ì(€€€É•ÑÕÉ¸¹•ÜI•ÍÁ½¹Í”¡)M=8¹ÍÑÉ¥¹¥™ä¡ì¥è€‰¥Ñ•´µ¥ˆ°¹…µ”è€ˆÄÈÌÐÔ€´Q•ÍÐ5•µ‰•È€´Õµµä¹Á‘˜ˆô¤°ìÍÑ…ÑÕÌè€ÈÀÄô¤ì(€ôì(€½¹ÍÐÕÁ±½…‘•È€ô¹•Ü=¹•É¥Ù•UÁ±½…‘•È¡ì‘É¥Ù•%è€‰‘É¥Ù”ˆ°™½±‘•É%Ñ•µ%è€‰™½±‘•Èˆ°™•Ñ¡%µÁ°ô¤ì(€½¹ÍÐÉ•ÍÕ±Ð€ô…Ý…¥ÐÕÁ±½…‘•È¹ÕÁ±½…¡ì…•ÍÍQ½­•¸è€‰Ñ½­•¸ˆ°™¥±•¹…µ”è€ˆÄÈÌÐÔ€´Q•ÍÐ5•µ‰•È€´Õµµä¹Á‘˜ˆ°Á‘™	±½ˆè¹•Ü	±½ˆ¡lˆ•A‰t°ìÑåÁ”è€‰…ÁÁ±¥…Ñ¥½¸½Á‘˜ˆô¤ô¤ì(€…ÍÍ•ÉÐ¹•ÅÕ…°¡É•ÍÕ±Ð¹¥°€‰¥Ñ•´µ¥ˆ¤ì(€…ÍÍ•ÉÐ¹µ…Ñ ¡É•ÅÕ•ÍÑÍlÅt¹½ÁÑ¥½¹Ì¹‰½‘ä°€¼‰µ¥É½Í½™Ð¹É…Á ¹½¹™±¥Ñ	•¡…Ù¥½Èˆè‰™…¥°ˆ¼¤ì(€…ÍÍ•ÉÐ¹•ÅÕ…°¡É•ÅÕ•ÍÑÍlÉt¹½ÁÑ¥½¹Ì¹¡•…‘•ÉÍl‰½¹Ñ•¹ÐµI…¹”‰t°€‰‰åÑ•Ì€À´Ì¼Ðˆ¤ì)ô¤ì()Ñ•ÍÐ ‰ÑÉ•…ÑÌ„±½ÍÐ™¥¹…°É•ÍÁ½¹Í”…Ì…µ‰¥Õ½ÕÌ¥¹ÍÑ•…½˜…ÕÑ¼µÉ•ÑÉå¥¹œˆ°…Íå¹Œ€ ¤€ôøì(€±•Ð…±°€ô€Àì(€½¹ÍÐ™•Ñ¡%µÁ°€ô…Íå¹Œ€ ¤€ôøì(€€€…±°€¬ô€Äì(€€€¥˜€¡…±°€ôôô€Ä¤É•ÑÕÉ¸¹•ÜI•ÍÁ½¹Í” ‰íôˆ°ìÍÑ…ÑÕÌè€ÐÀÐô¤ì(€€€¥˜€¡…±°€ôôô€È¤É•ÑÕÉ¸¹•ÜI•ÍÁ½¹Í”¡)M=8¹ÍÑÉ¥¹¥™ä¡ìÕÁ±½…‘UÉ°è€‰¡ÑÑÁÌè¼½ÕÁ±½…¹•á…µÁ±”½Í•ÍÍ¥½¸ˆô¤°ìÍÑ…ÑÕÌè€ÈÀÀô¤ì(€€€Ñ¡É½Ü¹•ÜQåÁ•ÉÉ½È ‰¹•ÑÝ½É¬±½ÍÐˆ¤ì(€ôì(€½¹ÍÐÕÁ±½…‘•È€ô¹•Ü=¹•É¥Ù•UÁ±½…‘•È¡ì‘É¥Ù•%è€‰‘É¥Ù”ˆ°™½±‘•É%Ñ•µ%è€‰™½±‘•Èˆ°™•Ñ¡%µÁ°ô¤ì(€…Ý…¥Ð…ÍÍ•ÉÐ¹É•©•ÑÌ  ¤€ôøÕÁ±½…‘•È¹ÕÁ±½…¡ì…•ÍÍQ½­•¸è€‰Ñ½­•¸ˆ°™¥±•¹…µ”è€ˆÄÈÌÐÔ€´Q•ÍÐ5•µ‰•È€´Õµµä¹Á‘˜ˆ°Á‘™	±½ˆè¹•Ü	±½ˆ¡lˆ•A‰t°ìÑåÁ”è€‰…ÁÁ±¥…Ñ¥½¸½Á‘˜ˆô¤ô¤°µ‰¥Õ½ÕÍUÁ±½…‘ÉÉ½È¤ì)ô¤ì(
+import test from "node:test";
+import assert from "node:assert/strict";
+import { AmbiguousUploadError, buildFilename, DuplicateFileError, OneDriveUploader, parseFilename } from "../src/core.mjs";
+
+test("builds and parses the exact three-part filename", () => {
+  const filename = buildFilename({ memberNumber: "123456789", memberName: "Test Member", documentName: "Dummy signed form" });
+  assert.equal(filename, "123456789 - Test Member - Dummy signed form.pdf");
+  assert.deepEqual(parseFilename(filename), { memberNumber: "123456789", memberName: "Test Member", documentName: "Dummy signed form" });
+});
+
+test("normalizes whitespace but preserves the required separators", () => {
+  assert.equal(buildFilename({ memberNumber: " 12345 ", memberName: " Test   Member ", documentName: " Dummy  document " }), "12345 - Test Member - Dummy document.pdf");
+});
+
+test("rejects embedded hyphens and OneDrive-invalid characters", () => {
+  assert.throws(() => buildFilename({ memberNumber: "12345", memberName: "Test-Member", documentName: "Dummy" }), /cannot contain a hyphen/);
+  assert.throws(() => buildFilename({ memberNumber: "12345", memberName: "Test Member", documentName: "Dummy/Form" }), /OneDrive/);
+});
+
+test("does not upload when the exact destination already exists", async () => {
+  const uploader = new OneDriveUploader({ driveId: "drive", folderItemId: "folder", fetchImpl: async () => new Response("{}", { status: 200 }) });
+  await assert.rejects(() => uploader.upload({ accessToken: "token", filename: "12345 - Test Member - Dummy.pdf", pdfBlob: new Blob(["pdf"], { type: "application/pdf" }) }), DuplicateFileError);
+});
+
+test("uses fail-on-conflict session and confirms exact result", async () => {
+  const requests = [];
+  const fetchImpl = async (url, options = {}) => {
+    requests.push({ url, options });
+    if (requests.length === 1) return new Response(JSON.stringify({ error: { code: "itemNotFound" } }), { status: 404 });
+    if (requests.length === 2) return new Response(JSON.stringify({ uploadUrl: "https://upload.example/session" }), { status: 200 });
+    return new Response(JSON.stringify({ id: "item-id", name: "12345 - Test Member - Dummy.pdf" }), { status: 201 });
+  };
+  const uploader = new OneDriveUploader({ driveId: "drive", folderItemId: "folder", fetchImpl });
+  const result = await uploader.upload({ accessToken: "token", filename: "12345 - Test Member - Dummy.pdf", pdfBlob: new Blob(["%PDF"], { type: "application/pdf" }) });
+  assert.equal(result.id, "item-id");
+  assert.match(requests[1].options.body, /"@microsoft.graph.conflictBehavior":"fail"/);
+  assert.equal(requests[2].options.headers["Content-Range"], "bytes 0-3/4");
+});
+
+test("treats a lost final response as ambiguous instead of auto-retrying", async () => {
+  let call = 0;
+  const fetchImpl = async () => {
+    call += 1;
+    if (call === 1) return new Response("{}", { status: 404 });
+    if (call === 2) return new Response(JSON.stringify({ uploadUrl: "https://upload.example/session" }), { status: 200 });
+    throw new TypeError("network lost");
+  };
+  const uploader = new OneDriveUploader({ driveId: "drive", folderItemId: "folder", fetchImpl });
+  await assert.rejects(() => uploader.upload({ accessToken: "token", filename: "12345 - Test Member - Dummy.pdf", pdfBlob: new Blob(["%PDF"], { type: "application/pdf" }) }), AmbiguousUploadError);
+});
